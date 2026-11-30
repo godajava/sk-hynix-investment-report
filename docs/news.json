@@ -1,137 +1,127 @@
 {
- "fetchedAt": "2026-11-30 09:08 KST",
+ "fetchedAt": "2026-11-30 15:53 KST",
  "query": "SK하이닉스 when:7d",
  "source": "Google News RSS",
  "items": [
   {
-   "title": "[상생 IN사이드] 73만 개 다회용기로 지역 일자리까지… SK하이닉스가 만든 이천의 자원순환 기반",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9qQVBkZUhabU1FMElic0tQczlJQ0xjWklpYWFXSWZFR0s5c2JRRjQxSml4eUJURy1vWTFuSm1FNVktMmszUWRZQ0hvLWF2Z183X2tTZTYyVUxNSTMtc0pWUDlR?oc=5",
-   "source": "SK hynix",
+   "title": "금감원, 삼성전자·SK하이닉스 연계 ELS 손실 위험 점검…금융소비자 보호 강화",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5qb1UxbTg3RTRVX0p5NHh6NFN5MFgtM2pwYmZDYXluTWVyc1RKRGlLYnh6Zy1qTnd5aHZqdWc2dWVCRkF4bDUwNV8tc1hOa2pLZF84UmtlQzk4cFNJMU5VckhJRGZwWUVfdmlMcDJR?oc=5",
+   "source": "폴리뉴스 Polinews",
    "date": "2026-11-30",
-   "datetime": "2026-11-30 08:58 KST",
+   "datetime": "2026-11-30 15:34 KST",
    "signal": {
     "cls": "flat",
     "label": "중립",
     "emoji": "⚪"
-   },
-   "summary": "SK하이닉스 뉴스룸이 이천에서 다회용기 73만 개를 활용한 자원순환 사업으로 지역 일자리까지 만든 사례를 소개한 기사(11/30 08:58, 사회공헌 소식으로 실적·판정 요인과 무관)."
+   }
   },
   {
-   "title": "SK하이닉스, 모노리식3D 美ITC 쟁점특허 12건 모두 재심사 청구",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1SMzNxcGV3U2pHWVdmUkFNaElVYXRzbGtUMFFscENXSzJSOVZuNm9xOENkemdDTEc2ZzJRYWRKRXFiODdleERoU3JGZ2lUdG1VTGZ0Uk93?oc=5",
-   "source": "지디넷코리아",
+   "title": "[속보] 코스피 6.21% 급등한 5221.17 마감...삼성전자 7%, SK하이닉스 11% 폭등",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNMllCaHlSbTBqM2F4bUg4Uk9WSkJ0a2FzU09uSm8zblI2dGY5UkpsVUotMmNBenZYXzRHUGxxelB0YXJZOTZkYnVyb0lyblhHdk05NmIxQjd6NzdiM1BMOERaX1VFNzFYWEZ4VXlKZUVBT2phMTJIOXRab1B3Q1hXaWh1SV9xWncy0gGcAUFVX3lxTE1DOW5UZ2xwRTJiQTFILUtLLUZ6d21NQVRwQkdQbmlFam1ranhnSTV3eEk4RkZiV3NhSlc3d19uWjBaakYxZnB4c0RBVEt4aHA5UzRMNXJuREhEZ3pmeHhzMWpMdDh3MWtrLW1NdU1RTjRhRWY0NEJSeUl0QThjVnN1aDVmbFJnYWxYV3RkeTExbzFlTVJvWDhVNWpsXw?oc=5",
+   "source": "Chosunbiz",
    "date": "2026-11-30",
-   "datetime": "2026-11-30 08:36 KST",
+   "datetime": "2026-11-30 15:34 KST",
+   "signal": {
+    "cls": "up",
+    "label": "호재",
+    "emoji": "🟢"
+   }
+  },
+  {
+   "title": "\"SK하이닉스는 강화학습 시대의 엔비디아\"...월가의 이단아가 찍은 이유는",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNQjRYMFE2VGtaN1BnQnNGQzFDRGZJN2FvNTZJN3lkLWhaTlh4dmVQY2t6M2VqU0lUZGZzMTdGaFJudUt3ZGU3VVhualpYUlZaTkpmN21ROUtjNXJ4WUNtNVdUMkNpc0k1R3U3ZDE5a0hMX3pDOTNpTkhpdVp4ZmxjUXJ4Yw?oc=5",
+   "source": "조선일보",
+   "date": "2026-11-30",
+   "datetime": "2026-11-30 14:54 KST",
    "signal": {
     "cls": "flat",
     "label": "중립",
     "emoji": "⚪"
-   },
-   "summary": "SK하이닉스가 美 ITC 특허 분쟁에서 모노리식3D가 문제 삼은 쟁점 특허 12건 전부에 재심사를 청구했다는 지디넷코리아 기사(11/30 08:36, 제목 기준, ITC 판정 일정은 원문 미확인)."
+   }
   },
   {
-   "title": "KB증권 “삼성전자·SK하이닉스, 공급과잉 우려 과도…고객사 2028~2029년 물량 확보”",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1ON3BUb245Ym9YbzdGdnVzcDFNZ2pYUFVoZkxvc21UYzlyMkMzUVAzV3pEajZTRFF5UkQ0cDBMck15UGRwbDV6UzVIeDJDbXpfb2c0RU1GQXREYWFWRENOa1lqd3lwUVJXYl9GQXlB0gFyQVVfeXFMTU5rRk1VeHZMaUpaLVJEQS1CSnFBYmJsUmNPSURRX21sdTQ0MGF2YmwyOGtDTkhIYzE3ay1JOXVGU3pNVzlINzBFU1ZsbVBpNW51Rm5palRiSkdVd2hUTlhYTzdhUHN2NVFaX2JGeEJxdTBR?oc=5",
-   "source": "팝콘뉴스",
+   "title": "SK하이닉스, HBM 개발조직 보강 나서나…패키징·美 기술인력 확대 주목",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8tRk1tNUZ4WXY5UVgzVVk1SXFsZGlIUXIxRkpTdDAtWUs0U2h1OHZ6RV93MERqdEhDTVo4am5zWi0wT1lfNFpRVlVSNUZ4RWd2MmMyQWNkU3REQ3N0bTdiczNDZlBWRUZy?oc=5",
+   "source": "녹색경제신문",
    "date": "2026-11-30",
-   "datetime": "2026-11-30 08:18 KST",
+   "datetime": "2026-11-30 14:40 KST",
    "signal": {
-    "cls": "down",
-    "label": "악재",
-    "emoji": "🔴"
-   },
-   "summary": "KB증권이 메모리 공급과잉 우려는 과도하며 고객사들이 2028~2029년 물량까지 확보하고 있다고 분석했다는 팝콘뉴스 기사(11/30 08:18, 제목 기준). 신호등은 ‘우려’ 키워드로 부정 분류됐지만 내용은 업황 긍정 해석입니다."
+    "cls": "flat",
+    "label": "중립",
+    "emoji": "⚪"
+   }
   },
   {
-   "title": "마이크론·SK하이닉스, AI 메모리 경쟁 가속…기업가치 차이 주목",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9kbm1EbHZrU2s4Qk80X3JLYTFNQjVneXF5MnJNSUVGLWRfUVNHLWhaVG9UQjVlYmxTME1WOWtYc3dqVEtSSWVjTTRzdWROSFlDM0YyaEJnVHhCazJuc0dzMjBfVHZLZw?oc=5",
+   "title": "삼성전자·SK하이닉스, 낸드 적층 뛰어넘는다...AI 데이터 처리 무한경쟁",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE02b2UzZHJ0NWJJbm8zdld5a0RUNVNqY01SdWlvSE4tMEJxTUl3MEhlR2ZyeEZmM0Rkb1R5cUoyemhPT2dJNHZSbWdHMmlHOW5OQzNWb2J1b3laUTNHSkVzYmpXWkV6NlpuWG5wZ19R?oc=5",
+   "source": "서울이코노미뉴스",
+   "date": "2026-11-30",
+   "datetime": "2026-11-30 14:25 KST",
+   "signal": {
+    "cls": "flat",
+    "label": "중립",
+    "emoji": "⚪"
+   }
+  },
+  {
+   "title": "KB증권 “메모리 공급과잉 우려 과도”…삼성전자·SK하이닉스 반등 기대",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5zd1N1N1V0Y3AzM2NjRWtod3d3Q2wyamVyVFlNd0lTb0FOWnh0NlBST21KdWVkdW41cmxoTGNfM3lWeWN2bkVNbmJ1ZEphekZSTDVTdmtWZnpiN0FxdWJqMEV3SVY?oc=5",
+   "source": "디지털데일리",
+   "date": "2026-11-30",
+   "datetime": "2026-11-30 11:09 KST",
+   "signal": {
+    "cls": "up",
+    "label": "호재",
+    "emoji": "🟢"
+   }
+  },
+  {
+   "title": "SK하이닉스 용인 팹 건설 속도…동일하이빌 파크밸리 2단지도 흥행 도전",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5ENkV4Y3dvcUVlVlZVNEpBanJwSlNJT1RVUlJoQWVoYm9xSlgzd2syc1RiRlpCdkFENmxMSGprcDhER0w5TkZJalg0Y2xOcUkxRTI5R3prVkZ1M2FYS3RqQlppQU5iZEw4eXRaZmxxdw?oc=5",
+   "source": "뉴스퀘스트",
+   "date": "2026-11-30",
+   "datetime": "2026-11-30 11:00 KST",
+   "signal": {
+    "cls": "flat",
+    "label": "중립",
+    "emoji": "⚪"
+   }
+  },
+  {
+   "title": "SK하이닉스 주가 장중 7%대 삼성전자 4%대 상승, 미국 반도체주 훈풍 영향",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5saVA5SmM2elhjU2tlRWtaU1hPeWVKVEpQMURmTEdodnl1S2ZIUHUtOVVBcUpYR3NSaWp6WEt1MFdpT1MtNXphV3VnNTFfNS1BMjJaWGRIS3ZmQ1lhTmVLeTc2dXJlTjdGeU5Va2xQMkpaY1k?oc=5",
+   "source": "비즈니스포스트",
+   "date": "2026-11-30",
+   "datetime": "2026-11-30 10:26 KST",
+   "signal": {
+    "cls": "up",
+    "label": "호재",
+    "emoji": "🟢"
+   }
+  },
+  {
+   "title": "[개장시황] SK하이닉스 7%대…코스피 5000선 되찾았다",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE42SVV0bnpOaEhWa2EzNXc2bUlpY1N4N2E5Z2FldnNvOVU5MXBqemtpWjJXWU1iRlhMUHVmQ2pXUi02LVlDVk1iZ25aM1RkdmtzcWRiNXNPT0ZWa0MtRnhqZTFnWHB4ZG8?oc=5",
+   "source": "자본시장뉴스",
+   "date": "2026-11-30",
+   "datetime": "2026-11-30 10:12 KST",
+   "signal": {
+    "cls": "flat",
+    "label": "중립",
+    "emoji": "⚪"
+   }
+  },
+  {
+   "title": "SK하이닉스, 장 초반 7%대 급등…자사주 매입 확대에 반등 탄력",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1LNDd1RU9GNkNIVWdLamNaaUVHeVN2NDFOSGRLazJOOG1zMXBHRFBseF8xMTUzYXpZUTc3ZXdIcG9hX0h4Z0hqSHNBSnZpS3FCV1dUSEd2eE9mQmttUDRJM044T09yZw?oc=5",
    "source": "제민일보",
    "date": "2026-11-30",
-   "datetime": "2026-11-30 07:04 KST",
+   "datetime": "2026-11-30 09:46 KST",
    "signal": {
-    "cls": "flat",
-    "label": "중립",
-    "emoji": "⚪"
-   },
-   "summary": "마이크론과 SK하이닉스의 AI 메모리 경쟁이 빨라지는 가운데 두 회사의 기업가치(밸류에이션) 차이에 주목한다는 제민일보 기사(11/30 07:04, 제목 기준, 비교 수치는 원문 미확인)."
-  },
-  {
-   "title": "HBM 다음은 차세대 메모리…SK하이닉스, AI 주도권 겨냥 조직개편 촉각",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9saENlTjRyTDZzVVFXSVg1UHFCV2I1enpzV1dCS1E2a2xQR1k1TTFCT016bWVLQ1NOUW1hZ2tla2hOQWtXa2pIN0tCSm1Yd1h0YTloMGFKYWZ2by10TjRMa0d4Wk56VGZENkVVZQ?oc=5",
-   "source": "뉴시안",
-   "date": "2026-11-30",
-   "datetime": "2026-11-30 06:43 KST",
-   "signal": {
-    "cls": "flat",
-    "label": "중립",
-    "emoji": "⚪"
-   },
-   "summary": "HBM 이후 차세대 메모리 주도권을 겨냥한 SK하이닉스 연말 조직개편에 관심이 쏠린다는 뉴시안 기사(11/30 06:43, 제목 기준, 개편 내용·시기는 확인 불가)."
-  },
-  {
-   "title": "[주간수급리포트] 개미·외인·기관 모두가 외면…SK하이닉스 1.9조 순매도",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9vbGVGN2kzVjlqSTBQY1dLbXR6V3REai1hOE1ydS13dGhrLU15TnF3VmVLdG5jeG5sMWpmTk5Ga0VJXzZ2ZF9Jd0lLTEpRanF3d2xmZw?oc=5",
-   "source": "이투데이",
-   "date": "2026-11-30",
-   "datetime": "2026-11-30 06:00 KST",
-   "signal": {
-    "cls": "down",
-    "label": "악재",
-    "emoji": "🔴"
-   },
-   "summary": "지난주(11/23~11/27) SK하이닉스가 개인·외국인·기관 모두에게 외면받아 주간 1.9조원 순매도를 기록했다는 이투데이 주간 수급 리포트(11/30 06:00, 제목 기준, 집계 주체별 금액은 원문 미확인). 11/27 하루 외국인 대규모 순매수와는 대비되는 주간 집계입니다."
-  },
-  {
-   "title": "메모리 부족은 그대로인데, SK하이닉스는 왜 고점에서 62% 내렸을까",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNZlcwbVFjaUlGd2dPZHJ0SG9iQkRtTGFOQ2lsY2ROd2FXTXpGcERpMUdkNmNOc2ozcGVMN0VoU3d2NnJ3WXVpYlZ2bGUzdjMyZzF2OThocm11SUdxTWhjN3N4TUVFZzd1WFBQODB4dTFBdUotOWY1d1ZYcERUcmRBamlXOE5XYVpKUjY0dnl5UUdaUQ?oc=5",
-   "source": "네이버 프리미엄콘텐츠",
-   "date": "2026-11-30",
-   "datetime": "2026-11-30 03:40 KST",
-   "signal": {
-    "cls": "flat",
-    "label": "중립",
-    "emoji": "⚪"
-   },
-   "summary": "메모리 부족이 이어지는데도 SK하이닉스 주가가 고점 대비 62% 내린 이유를 분석한 네이버 프리미엄콘텐츠 글(11/30 03:40, 제목 기준). 고점 기준 시점은 원문 미확인이며 사상 최고가 기준으로 보입니다(저장소 20일 고점 기준 낙폭은 약 -21~-25%)."
-  },
-  {
-   "title": "삼성은 개발 지휘체계 단순화…SK하이닉스 조직개편에 쏠리는 눈 - https://www.sisaworld.kr/",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE92T211WlBKRFl4T2RCd0RXMy1HcV9aYkNVcG5kcGtiSGV3V0lnMGNZcDlsVlFNdXVJUDV3Z1V3WWg5TzdDTGxkSlFxTGdfbjFuMUdrOVhPNVVTSGtST2lnT0RXRWRwczIxbEE?oc=5",
-   "source": "https://www.sisaworld.kr/",
-   "date": "2026-11-30",
-   "datetime": "2026-11-30 00:26 KST",
-   "signal": {
-    "cls": "flat",
-    "label": "중립",
-    "emoji": "⚪"
-   },
-   "summary": "삼성전자가 반도체 개발 지휘체계를 단순화한 데 이어 SK하이닉스 조직개편에도 관심이 쏠린다는 시사월드 기사(11/30 00:26, 제목 기준, 개편 내용은 확인 불가)."
-  },
-  {
-   "title": "[THE COMPASS] ‘HBM 대박ʼ 난 SK하이닉스, 다음 승부수가 낸드인 결정적 이유",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBnOUNaX0tySEtSaDIwaGJHZWxwVnc0T05YczJsRTdKOWdmYmEwS2dSc3N3NHduSlFTV0lvY1ZTZmxJZXc5Xy1lMmxHVnc3T0h5N0lUXzl1MjZncXdicy03VzBmejhna1htcUFTZjRhT3dlRmRXcFhHNXRXXzg?oc=5",
-   "source": "한국금융신문",
-   "date": "2026-11-30",
-   "datetime": "2026-11-30 00:00 KST",
-   "signal": {
-    "cls": "flat",
-    "label": "중립",
-    "emoji": "⚪"
-   },
-   "summary": "HBM으로 큰 성과를 낸 SK하이닉스의 다음 승부수가 낸드인 이유를 다룬 한국금융신문 분석 기사(11/30 00:00, 제목 기준, 근거 수치는 원문 미확인)."
-  },
-  {
-   "title": "[ZD브리핑] SK하이닉스·엔비디아 미래는?",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5nQ190SzdvTlNyNGtfbFF6N01ZdlNvT1BCTS11TDBZYzNIVTM0VnVJejh3c253OEc0N3JzamhjSlRWdU53V2dmWlpGZHdJZFVnWXFGSjRR?oc=5",
-   "source": "지디넷코리아",
-   "date": "2026-11-29",
-   "datetime": "2026-11-29 17:30 KST",
-   "signal": {
-    "cls": "flat",
-    "label": "중립",
-    "emoji": "⚪"
-   },
-   "summary": "SK하이닉스·엔비디아 관련 이번 주 관전 포인트를 정리한 지디넷코리아 주간 브리핑(11/29 17:30, 제목 기준)."
+    "cls": "up",
+    "label": "호재",
+    "emoji": "🟢"
+   }
   }
  ]
 }
