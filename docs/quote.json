@@ -1,12 +1,12 @@
 {
  "symbol": "000660.KS",
- "price": 1212000.0,
+ "price": 1202000.0,
  "previousClose": 1110000.0,
  "previousCloseSource": "yahoo-daily+tradingview-ok",
- "change": 102000,
- "changePercent": 9.19,
- "marketTime": "2026-11-30 14:24 KST",
- "fetchedAt": "2026-11-30 14:44 KST",
+ "change": 92000,
+ "changePercent": 8.29,
+ "marketTime": "2026-11-30 15:15 KST",
+ "fetchedAt": "2026-11-30 15:35 KST",
  "days": [
   {
    "date": "2026-11-27",
@@ -14,22 +14,22 @@
    "high": 1110000.0,
    "low": 1022000.0,
    "close": 1110000.0,
-   "volume": 2872424
+   "volume": 3034278
   },
   {
    "date": "2026-11-30",
    "open": 1165000.0,
    "high": 1219000.0,
    "low": 1153000.0,
-   "close": 1212000.0,
-   "volume": 3330756
+   "close": 1202000.0,
+   "volume": 3726051
   }
  ],
  "indicators": {
   "macd": {
-   "macd": -79081,
-   "signal": -91094,
-   "hist": 12013,
+   "macd": -79878,
+   "signal": -91254,
+   "hist": 11375,
    "read": "상승 모멘텀 (MACD > 시그널)"
   },
   "atr": {
@@ -44,19 +44,16 @@
    "read": "추세 형성 중 · -DI 우위(하락)"
   },
   "kdj": {
-   "k": 49.8,
-   "d": 31.4,
-   "j": 86.6,
+   "k": 48.1,
+   "d": 30.8,
+   "j": 82.6,
    "read": "중립 구간 · K > D (단기 상승 우위)"
   },
   "volume": {
-   "today": 3330756,
+   "today": 3726051,
    "ma20": 3793976,
-   "ratio": 0.88,
-   "read": "20일 평균 대비 0.9배 — 평균 수준(개장 324분 누적)"
+   "ratio": 0.98,
+   "read": "20일 평균 대비 1.0배 — 평균 수준"
   }
- },
- "warnings": [
-  "야후 일봉 종가 None 건너뜀: 2026-11-30"
- ]
+ }
 }
