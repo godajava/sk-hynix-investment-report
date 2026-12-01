@@ -1,8 +1,44 @@
 {
- "fetchedAt": "2026-12-01 05:10 KST",
+ "fetchedAt": "2026-12-01 09:08 KST",
  "query": "SK하이닉스 when:7d",
  "source": "Google News RSS",
  "items": [
+  {
+   "title": "[SK하이닉스 개편] ②HBM4 이후 글로벌 전략…미주 R&D·패키징 힘 싣나",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8yVmM3Qm55ZmVBLXdXWkx0S28yS3RWTDNQT1BCcWZCaVllNG5kT1Y2VWtRSzlsNUV3SlB2NVhwc3FfUzZmc0ZnY0ZocjFNTS1XM3hrSHAyc1lWWDBXUEluSW5xTXVUX1RWeGFUWFF3dWlpZTly?oc=5",
+   "source": "대한경제",
+   "date": "2026-12-01",
+   "datetime": "2026-12-01 02:41 KST",
+   "signal": {
+    "cls": "flat",
+    "label": "중립",
+    "emoji": "⚪"
+   }
+  },
+  {
+   "title": "[SK하이닉스 개편] ①HBM 넘어 ‘맞춤형·차세대 AI 메모리’로…개발체계 손질",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE95cnBwU0NYdWNRcTBCRlZPS29JQXZ6a0NwT1M2WlFVajRPNUpSTmo4ZjJabVB6S3NlRFpUSWJBaWNRSHRPQ00tSW14dk9qZG1hNGRna3BRMnM2UmMtRTlzRllVRnROM0phUEd4bnRIQVBXTHZX?oc=5",
+   "source": "대한경제",
+   "date": "2026-12-01",
+   "datetime": "2026-12-01 02:41 KST",
+   "signal": {
+    "cls": "flat",
+    "label": "중립",
+    "emoji": "⚪"
+   }
+  },
+  {
+   "title": "\"하이닉스, 강화 학습시대의 엔비디아\"",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQWXA5Ti0yTE5ac2xhWDdzdUE3azBaaDljZnU5U01pMlBoQnl2RTJha1JhM3hNbHVmOGEwZnNEVE5BbXFheHBRaVBwOVJTMnM2d2lRZHAtandYWllpU2p6eGRub2RGSFpzOTFpaVF1ZFpZbjJkQVdjdG5SNVJINHFpTnQyWQ?oc=5",
+   "source": "조선일보",
+   "date": "2026-12-01",
+   "datetime": "2026-12-01 00:32 KST",
+   "signal": {
+    "cls": "flat",
+    "label": "중립",
+    "emoji": "⚪"
+   }
+  },
   {
    "title": "SK하이닉스, 채용 성차별 의혹 불거져…재직자 \"오퍼레이터는 여자만, 메인트는 남자만\"",
    "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxOVF80ODFzOC01c3lBdlZIa0ZLYUdMMUhqRWFwaTNRV0VCUzZrbTVsODlsd0FrV0l6NzdaS1VCaVBtYm10N2RPUlI4Vm1ialZmWjZnNzM1VG0yc29wbnNTSUlmSHJTMHBBdThSQnlMcHdSczBqcU83YjJzUjBKSW5qY0hpZ01GQ1o2dDVBcURzTXplSHBtMndPSjZKRjdaZ2lLM1hmRDBMNy02N2dDOHJzbXZkMlZtbk1nUkxVQWdBSnBqd1FSaTI4ZzhHcW5HbWFRMlU3MHBsUmF0UTZ2ZzJ2LXhDeG1PQ3NQN0NVM3l1NUl4dy1yWTRyMVN0U2JFTXJrVVZFQVNQQzdVMzlWaklfWnJfc2RYbHZ4dHJib1A2NTEtRFVBbklZamE2UzlvUnhHYXFSTg?oc=5",
@@ -13,6 +49,18 @@
     "cls": "flat",
     "label": "중립",
     "emoji": "⚪"
+   }
+  },
+  {
+   "title": "자사주 매입 한도 완화…SK하이닉스 주문 2배·이달 취득 1조 돌파 - https://www.2news.co.kr/",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE43am5BX3prVjdqYldRWHpXYzktMXBoZktRNTh5WU8wUmFaeXZTX1hEQXlLR0Vya2cxXzMtNlcydERhYVZnR1l5RVVWTk4xbzh5U2tMdWZIcGstMDU3YzlueTNhLUtmeGtt?oc=5",
+   "source": "https://www.2news.co.kr/",
+   "date": "2026-11-30",
+   "datetime": "2026-11-30 18:22 KST",
+   "signal": {
+    "cls": "up",
+    "label": "호재",
+    "emoji": "🟢"
    }
   },
   {
@@ -52,18 +100,6 @@
    }
   },
   {
-   "title": "SK하이닉스, 자사주 일일 매수 주문량 2배 대폭 늘린 까닭은",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBmdzZ4T2xKMVZ3dEYzcWFWVm10d2Zhd0tlaGR5LW41OFJqUEdOaktOUWdVQmgxRmxUcDV5Ql80bk5lLU9IT2k3YW1uQkJoUHp2eWQzTURKc3lfWExqMTBuR9IBeEFVX3lxTE1wRlktb1JkMDIyNHBDSWZGU2pVcHJNaEhkYzA4QkpoTlRNYUlQek1BdXBiTUkzUllOZ3JXX0duUE1XVjZsYWl1MmFRRm5fSjJVTm9YNlVMT2k0WndlNVBRU0lfdEg0Z3JERFV0d3BzVTVOWTNwRGZQeg?oc=5",
-   "source": "뉴시스",
-   "date": "2026-11-30",
-   "datetime": "2026-11-30 16:52 KST",
-   "signal": {
-    "cls": "up",
-    "label": "호재",
-    "emoji": "🟢"
-   }
-  },
-  {
    "title": "SK하이닉스 120만원 탈환…외국인 '사자'에 코스피 5200선 회복",
    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5XbGJIQl93MDRkd05xZjVINkg3Yl9zVXhaTC13QUNsTXdFSU5MM1NpTDh2NjNfckRiRjlvckVDZ0RLbGFNZjVjX1FOMXBub3VZbUc3V2FUVHNkdmRzVnNZN1hLTjJGS3Fsd1E?oc=5",
    "source": "비즈워치",
@@ -76,55 +112,16 @@
    }
   },
   {
-   "title": "[ETF 시황] SK하이닉스 레버리지 20% 폭등…MLCC 테마 8.41%↑",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBtRHhBTHJtM1EwRGROUGVsa3BxSzdZTnNHWmYwb1dub1gzQ1p2Mm9JVnhYc0VQN1Bkak0yNmY3TWZ2dU8tRU1YMksycE4wTnlVWldwWk1LSzA1dFo0?oc=5",
-   "source": "뉴스핌",
+   "title": "SK하이닉스 용인 팹 내년 2월 클린룸 오픈…처인구 거래량 늘어",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE54LUV0b0M1UTM3ejJJbTF5bmZUXzBZSnlEcXYyY1hJOVZaSWJveE5lS1l5TGZvVGNIUkdwSzJjYnMtcFI0VXM3SzRJMzMxMVkwUU1wNFB1UlBrZ3hrWlpkcjd1OFB6WU5FV2tZd3o0NFppOFFWa3p0dHk3Vi0?oc=5",
+   "source": "한국금융신문",
    "date": "2026-11-30",
-   "datetime": "2026-11-30 16:13 KST",
+   "datetime": "2026-11-30 16:21 KST",
    "signal": {
     "cls": "flat",
     "label": "중립",
     "emoji": "⚪"
    }
-  },
-  {
-   "title": "금감원, 삼성전자·SK하이닉스 연계 ELS 손실 위험 점검…금융소비자 보호 강화",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5qb1UxbTg3RTRVX0p5NHh6NFN5MFgtM2pwYmZDYXluTWVyc1RKRGlLYnh6Zy1qTnd5aHZqdWc2dWVCRkF4bDUwNV8tc1hOa2pLZF84UmtlQzk4cFNJMU5VckhJRGZwWUVfdmlMcDJR?oc=5",
-   "source": "폴리뉴스 Polinews",
-   "date": "2026-11-30",
-   "datetime": "2026-11-30 15:34 KST",
-   "signal": {
-    "cls": "flat",
-    "label": "중립",
-    "emoji": "⚪"
-   },
-   "summary": "금융감독원이 삼성전자·SK하이닉스 주가에 연계된 ELS의 손실 위험을 점검하며 금융소비자 보호를 강화한다는 폴리뉴스 기사(11/30 15:34, 제목 기준, 점검 대상 규모는 원문 미확인)."
-  },
-  {
-   "title": "[속보] 코스피 6.21% 급등한 5221.17 마감...삼성전자 7%, SK하이닉스 11% 폭등",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNMllCaHlSbTBqM2F4bUg4Uk9WSkJ0a2FzU09uSm8zblI2dGY5UkpsVUotMmNBenZYXzRHUGxxelB0YXJZOTZkYnVyb0lyblhHdk05NmIxQjd6NzdiM1BMOERaX1VFNzFYWEZ4VXlKZUVBT2phMTJIOXRab1B3Q1hXaWh1SV9xWncy0gGcAUFVX3lxTE1DOW5UZ2xwRTJiQTFILUtLLUZ6d21NQVRwQkdQbmlFam1ranhnSTV3eEk4RkZiV3NhSlc3d19uWjBaakYxZnB4c0RBVEt4aHA5UzRMNXJuREhEZ3pmeHhzMWpMdDh3MWtrLW1NdU1RTjRhRWY0NEJSeUl0QThjVnN1aDVmbFJnYWxYV3RkeTExbzFlTVJvWDhVNWpsXw?oc=5",
-   "source": "Chosunbiz",
-   "date": "2026-11-30",
-   "datetime": "2026-11-30 15:34 KST",
-   "signal": {
-    "cls": "up",
-    "label": "호재",
-    "emoji": "🟢"
-   },
-   "summary": "코스피가 6.21% 급등한 5,221.17로 마감했고 삼성전자 약 7%·SK하이닉스 약 11% 폭등했다는 조선비즈 속보(11/30 15:34; 확정 종가 SK하이닉스 +11.44%·삼성전자 +7.04%)."
-  },
-  {
-   "title": "\"SK하이닉스는 강화학습 시대의 엔비디아\"...월가의 이단아가 찍은 이유는",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNQjRYMFE2VGtaN1BnQnNGQzFDRGZJN2FvNTZJN3lkLWhaTlh4dmVQY2t6M2VqU0lUZGZzMTdGaFJudUt3ZGU3VVhualpYUlZaTkpmN21ROUtjNXJ4WUNtNVdUMkNpc0k1R3U3ZDE5a0hMX3pDOTNpTkhpdVp4ZmxjUXJ4Yw?oc=5",
-   "source": "조선일보",
-   "date": "2026-11-30",
-   "datetime": "2026-11-30 15:00 KST",
-   "signal": {
-    "cls": "flat",
-    "label": "중립",
-    "emoji": "⚪"
-   },
-   "summary": "월가의 한 투자자가 SK하이닉스를 ‘강화학습 시대의 엔비디아’로 지목한 이유를 다룬 조선일보 기사(11/30 14:54, 제목 기준, 인물·근거는 원문 미확인)."
   }
  ]
 }
