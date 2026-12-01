@@ -1,137 +1,127 @@
 {
- "fetchedAt": "2026-12-01 09:08 KST",
+ "fetchedAt": "2026-12-01 15:53 KST",
  "query": "SK하이닉스 when:7d",
  "source": "Google News RSS",
  "items": [
   {
-   "title": "[SK하이닉스 개편] ②HBM4 이후 글로벌 전략…미주 R&D·패키징 힘 싣나",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8yVmM3Qm55ZmVBLXdXWkx0S28yS3RWTDNQT1BCcWZCaVllNG5kT1Y2VWtRSzlsNUV3SlB2NVhwc3FfUzZmc0ZnY0ZocjFNTS1XM3hrSHAyc1lWWDBXUEluSW5xTXVUX1RWeGFUWFF3dWlpZTly?oc=5",
-   "source": "대한경제",
+   "title": "SK하이닉스, 소부장 협력사 기술 양산 라인으로.. '트리니티 팹'·'분석·측정 지원센터' 운영",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1ibnhiOFFnbUgtbGROUkxILVBwMXYwU1RxZjU3UmxOcVY2Rkk3ZVRlNjZTYmVTdF9jRVJIWjhwTG9SQWw3YjltMy16aW5KNmprSFozdW4zYk43ZWVoY0E?oc=5",
+   "source": "한국재난안전뉴스",
    "date": "2026-12-01",
-   "datetime": "2026-12-01 02:41 KST",
-   "signal": {
-    "cls": "flat",
-    "label": "중립",
-    "emoji": "⚪"
-   },
-   "summary": "SK하이닉스 조직 개편 기획 2편으로, HBM4 이후 글로벌 전략에서 미주 R&D·패키징에 힘을 실을지 짚은 대한경제 기사(12/1 02:41, 제목 기준, 확정 발표 아님)."
-  },
-  {
-   "title": "[SK하이닉스 개편] ①HBM 넘어 ‘맞춤형·차세대 AI 메모리’로…개발체계 손질",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE95cnBwU0NYdWNRcTBCRlZPS29JQXZ6a0NwT1M2WlFVajRPNUpSTmo4ZjJabVB6S3NlRFpUSWJBaWNRSHRPQ00tSW14dk9qZG1hNGRna3BRMnM2UmMtRTlzRllVRnROM0phUEd4bnRIQVBXTHZX?oc=5",
-   "source": "대한경제",
-   "date": "2026-12-01",
-   "datetime": "2026-12-01 02:41 KST",
-   "signal": {
-    "cls": "flat",
-    "label": "중립",
-    "emoji": "⚪"
-   },
-   "summary": "SK하이닉스 조직 개편 기획 1편으로, HBM을 넘어 맞춤형·차세대 AI 메모리로 개발 체계를 손질한다는 대한경제 기사(12/1 02:41, 제목 기준, 개편 내용은 원문 미확인)."
-  },
-  {
-   "title": "\"하이닉스, 강화 학습시대의 엔비디아\"",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQWXA5Ti0yTE5ac2xhWDdzdUE3azBaaDljZnU5U01pMlBoQnl2RTJha1JhM3hNbHVmOGEwZnNEVE5BbXFheHBRaVBwOVJTMnM2d2lRZHAtandYWllpU2p6eGRub2RGSFpzOTFpaVF1ZFpZbjJkQVdjdG5SNVJINHFpTnQyWQ?oc=5",
-   "source": "조선일보",
-   "date": "2026-12-01",
-   "datetime": "2026-12-01 00:32 KST",
-   "signal": {
-    "cls": "flat",
-    "label": "중립",
-    "emoji": "⚪"
-   },
-   "summary": "월가의 한 투자자가 SK하이닉스를 ‘강화학습 시대의 엔비디아’로 지목했다는 조선일보 기사(12/1 00:32, 제목 기준, 인물·근거는 원문 미확인)."
-  },
-  {
-   "title": "SK하이닉스, 채용 성차별 의혹 불거져…재직자 \"오퍼레이터는 여자만, 메인트는 남자만\"",
-   "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxOVF80ODFzOC01c3lBdlZIa0ZLYUdMMUhqRWFwaTNRV0VCUzZrbTVsODlsd0FrV0l6NzdaS1VCaVBtYm10N2RPUlI4Vm1ialZmWjZnNzM1VG0yc29wbnNTSUlmSHJTMHBBdThSQnlMcHdSczBqcU83YjJzUjBKSW5qY0hpZ01GQ1o2dDVBcURzTXplSHBtMndPSjZKRjdaZ2lLM1hmRDBMNy02N2dDOHJzbXZkMlZtbk1nUkxVQWdBSnBqd1FSaTI4ZzhHcW5HbWFRMlU3MHBsUmF0UTZ2ZzJ2LXhDeG1PQ3NQN0NVM3l1NUl4dy1yWTRyMVN0U2JFTXJrVVZFQVNQQzdVMzlWaklfWnJfc2RYbHZ4dHJib1A2NTEtRFVBbklZamE2UzlvUnhHYXFSTg?oc=5",
-   "source": "뉴스필드",
-   "date": "2026-11-30",
-   "datetime": "2026-11-30 18:46 KST",
-   "signal": {
-    "cls": "flat",
-    "label": "중립",
-    "emoji": "⚪"
-   },
-   "summary": "SK하이닉스 생산직 채용에서 직무별 성별 구분 의혹이 제기됐다는 뉴스필드 기사(11/30 18:46, 제목 기준, 회사 입장은 원문 미확인; 판정 요인 아님)."
-  },
-  {
-   "title": "자사주 매입 한도 완화…SK하이닉스 주문 2배·이달 취득 1조 돌파 - https://www.2news.co.kr/",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE43am5BX3prVjdqYldRWHpXYzktMXBoZktRNTh5WU8wUmFaeXZTX1hEQXlLR0Vya2cxXzMtNlcydERhYVZnR1l5RVVWTk4xbzh5U2tMdWZIcGstMDU3YzlueTNhLUtmeGtt?oc=5",
-   "source": "https://www.2news.co.kr/",
-   "date": "2026-11-30",
-   "datetime": "2026-11-30 18:22 KST",
+   "datetime": "2026-12-01 15:22 KST",
    "signal": {
     "cls": "up",
     "label": "호재",
     "emoji": "🟢"
-   },
-   "summary": "자사주 매입 한도가 완화돼 SK하이닉스의 자사주 매수 주문이 2배로 늘고 11월 취득액이 1조원을 넘었다는 이투뉴스 기사(11/30 18:22, 제목 기준, 한도 완화 주체·세부는 원문 미확인)."
+   }
   },
   {
-   "title": "엔비디아 다음은 SK하이닉스?…월가서 나온 뜻밖의 전망",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAzT0MzN2pVWmZmVk9pMVppU21Dd3VBYzUxRHlxU2xqWENWYkc5X0pKdEVmNUJ4MTdXa1c2bjdHWmxYNU5OMTFIdE5IZXB3ZUtyRFVUOUxXaVdCZw?oc=5",
+   "title": "SK하이닉스, PCIe 6.0 SSD 생산 준비...내년 하반기 양산 전망",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBMYnBJdkFoVjVFMzZZSnkwSzU5X2R6am1md2lYenBFZHNiaTdFNFE5MkJjekVQTks2X1dRT3U5cTFtWTN5a1ZqWksxY1dsM3g0R0UxWERsWVFIeWpzblZ2NEJtbmg5QQ?oc=5",
+   "source": "디일렉",
+   "date": "2026-12-01",
+   "datetime": "2026-12-01 15:14 KST",
+   "signal": {
+    "cls": "up",
+    "label": "호재",
+    "emoji": "🟢"
+   }
+  },
+  {
+   "title": "SK하이닉스, ‘2026년 지역사회공헌 인정의 날’ 5년 연속 ‘인정기업’ 선정… 장관 표창 · 특별상 수상",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBkS2V5a2V0ZnAwcUFOLTFDT2VIZ2wyMnZ5M2hvMVBYdGlmWUl0d3Zya1NXd2VpczBzajAtc1daODdqcmVBMzhUY0hzX1hiTTV2TTZIWG9vbFlEYjNoSE45c2dVeURBTncxVUp3eGQzSDBXYlNkdkZBVnhHSQ?oc=5",
+   "source": "SK hynix",
+   "date": "2026-12-01",
+   "datetime": "2026-12-01 14:59 KST",
+   "signal": {
+    "cls": "flat",
+    "label": "중립",
+    "emoji": "⚪"
+   }
+  },
+  {
+   "title": "ISTE, SK하이닉스 용인향 풉 클리너 수주",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5ScDV4VWpXNzFYUGVPMlZMVDVjcnlRdm11ZEdtZW53Z1RULW80aEFXZmIwdW1PM29yREJEcC1wNjRvM1V3eUJma1hlelRmZUt2bGNtZUNRaENPQmVkNlVURVhSQlp1QQ?oc=5",
+   "source": "디일렉",
+   "date": "2026-12-01",
+   "datetime": "2026-12-01 14:53 KST",
+   "signal": {
+    "cls": "up",
+    "label": "호재",
+    "emoji": "🟢"
+   }
+  },
+  {
+   "title": "SKMP, SK하이닉스 EUV 신너 공급사 첫 선정... 이엔에프와 2파전",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE91UVBtU0JaSW5YUkRCXzZlM3RXUFdUUkRUem0zYUVSdmtSc2V5Rng5c2VLY0xLTV8xVGQtVkZlUW1LaEhuNTREZGNBWXhpRDlieWNJWnVXeXhNTkdWaFZpajJHcmIxUQ?oc=5",
+   "source": "디일렉",
+   "date": "2026-12-01",
+   "datetime": "2026-12-01 14:50 KST",
+   "signal": {
+    "cls": "flat",
+    "label": "중립",
+    "emoji": "⚪"
+   }
+  },
+  {
+   "title": "아마존 AI칩 외판에 HBM 새 판…삼성·SK하이닉스 공급권 재격돌",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBlVEhLcGlUNmxjODRTc0RONUpNcUN4d21oTmNkNzNobWxUbXJQeDE4ZlBvak5rZnRTNXBaY1lfbmNnLVdYS2FWVHVuZ2JfRHhXOG1lOWROTktCUzNz?oc=5",
+   "source": "뉴스핌",
+   "date": "2026-12-01",
+   "datetime": "2026-12-01 14:36 KST",
+   "signal": {
+    "cls": "flat",
+    "label": "중립",
+    "emoji": "⚪"
+   }
+  },
+  {
+   "title": "[오후시황]반도체 수출 사상 최대…SK하이닉스 3.96%↑, 미래에셋생명 상한가",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE85NEp3c2NBSU9MQnozbHJ0Ql81cTZWY1YwaWFSSklNRE9CMkZTMHo2aDVLTk1ONEM2TkluREhOVk54MXNrN2lNS0sybHhTdklHa1pSeU5aa09lZw?oc=5",
    "source": "한국경제",
-   "date": "2026-11-30",
-   "datetime": "2026-11-30 18:05 KST",
-   "signal": {
-    "cls": "flat",
-    "label": "중립",
-    "emoji": "⚪"
-   },
-   "summary": "월가에서 ‘엔비디아 다음은 SK하이닉스’라는 뜻밖의 전망이 나왔다는 한국경제 기사(11/30 18:05, 제목 기준, 전망 주체는 원문 미확인)."
-  },
-  {
-   "title": "AI 투자 불확실성에도…SK하이닉스, HBM 앞세워 성장세 잇는다",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9mcGZnMTQ2dG9WZkIxZEZldm1zQUpZR1Z5TkRyVVRqTm84b0k3YlFld2ZZcEZOUjV1UzlvZmJ6Z2cwTU0zTkdXR1RZSnFXemtDeHlndkEwQjlPQm5qOXh0cnhuNXE?oc=5",
-   "source": "디지털데일리",
-   "date": "2026-11-30",
-   "datetime": "2026-11-30 17:21 KST",
+   "date": "2026-12-01",
+   "datetime": "2026-12-01 14:34 KST",
    "signal": {
     "cls": "up",
     "label": "호재",
     "emoji": "🟢"
-   },
-   "summary": "AI 투자 불확실성에도 SK하이닉스가 HBM을 앞세워 성장세를 이어간다는 디지털데일리 기사(11/30 17:21, 제목 기준, 근거 수치는 원문 미확인)."
+   }
   },
   {
-   "title": "SK하이닉스, 美 오하이오 D램 팹 연내 착공 추진",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1PS1dWamo4YlplUS1FV2tsUEZOcmR5UXRtdlM0bHRERmt2Z1lDMjhJUFNia3pUNndVTjNHc2JyaDZNdlIxU1FDUy05bzJqdkpOQ1dXcW1B?oc=5",
-   "source": "매일경제",
-   "date": "2026-11-30",
-   "datetime": "2026-11-30 17:01 KST",
+   "title": "이천 부발읍 취약계층에 ‘온기’… SK하이닉스, 지역화폐 500만 원 쾌척",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9sSTlWZ0V1bTNpTjdWcEthYXhKQThxbHlqNDJ3c01lZ3lGY1pKOEFRRldGT1JKMi1ydmo4T3VibldnbHFIQ1RSMGNFZkZDd282aC1yQkctN2V5RFVlQjRLeUpR?oc=5",
+   "source": "경기신문",
+   "date": "2026-12-01",
+   "datetime": "2026-12-01 14:17 KST",
    "signal": {
     "cls": "flat",
     "label": "중립",
     "emoji": "⚪"
-   },
-   "summary": "SK하이닉스가 미국 오하이오에 D램 팹을 연내 착공하는 방안을 추진한다는 매일경제 기사(11/30 17:01, 제목 기준, 투자 규모·일정은 원문 미확인; 인디애나 패키징 팹과는 별개 보도)."
+   }
   },
   {
-   "title": "SK하이닉스 120만원 탈환…외국인 '사자'에 코스피 5200선 회복",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5XbGJIQl93MDRkd05xZjVINkg3Yl9zVXhaTC13QUNsTXdFSU5MM1NpTDh2NjNfckRiRjlvckVDZ0RLbGFNZjVjX1FOMXBub3VZbUc3V2FUVHNkdmRzVnNZN1hLTjJGS3Fsd1E?oc=5",
-   "source": "비즈워치",
-   "date": "2026-11-30",
-   "datetime": "2026-11-30 16:31 KST",
+   "title": "3년 걸리던 양산 검증 30% 단축…SK하이닉스 ’동일 장비·환경’ 개방 승부수 By FinancialPost",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBaYzNkNGJJVDNoNkk5RFNQLWUtMjlodmhoRHR4RWVUWWk0NHZzTkpSajY0V3hGYmZ0U2tRWjVhaFNKeWhQM2hUWjEtMHNoazhMSzA2REEzdXNzNUs4ZkEyZlo0d0J0RGN3aVhTUndSQUk?oc=5",
+   "source": "Investing.com 한국어",
+   "date": "2026-12-01",
+   "datetime": "2026-12-01 13:06 KST",
    "signal": {
     "cls": "up",
     "label": "호재",
     "emoji": "🟢"
-   },
-   "summary": "외국인 순매수에 코스피가 5,200선을 회복하고 SK하이닉스가 120만원을 탈환했다는 비즈워치 마감 기사(11/30 16:31; 확정 종가 123.7만·+11.44%)."
+   }
   },
   {
-   "title": "SK하이닉스 용인 팹 내년 2월 클린룸 오픈…처인구 거래량 늘어",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE54LUV0b0M1UTM3ejJJbTF5bmZUXzBZSnlEcXYyY1hJOVZaSWJveE5lS1l5TGZvVGNIUkdwSzJjYnMtcFI0VXM3SzRJMzMxMVkwUU1wNFB1UlBrZ3hrWlpkcjd1OFB6WU5FV2tZd3o0NFppOFFWa3p0dHk3Vi0?oc=5",
-   "source": "한국금융신문",
-   "date": "2026-11-30",
-   "datetime": "2026-11-30 16:21 KST",
+   "title": "SK하이닉스, 소재 ·부품·장비 협력사 기업과 동반성장 '앞장'",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB3cERuLVQ1MkVRNWdDbVJSMHhyNmQ3RGNYSXpkd29LclQwd2RaX1JCRFAtZU1GMjlvZHZLMTV1WW9GTy1FbFZVcjcyMWcteGpFX0JCTUk5UEV3VUh0eldvMi1NR0hfeUYx?oc=5",
+   "source": "한국NGO신문",
+   "date": "2026-12-01",
+   "datetime": "2026-12-01 12:34 KST",
    "signal": {
-    "cls": "flat",
-    "label": "중립",
-    "emoji": "⚪"
-   },
-   "summary": "SK하이닉스 용인 팹이 내년 2월 클린룸을 열 예정이며 처인구 부동산 거래량이 늘었다는 한국금융신문 기사(11/30 16:21, 제목 기준, 부동산 기사로 판정 요인 아님)."
+    "cls": "up",
+    "label": "호재",
+    "emoji": "🟢"
+   }
   }
  ]
 }
