@@ -1,21 +1,21 @@
 {
-  "fetchedAt": "2026-12-01 18:54 KST",
+  "fetchedAt": "2026-12-01 21:09 KST",
   "note": "night_futures=KRX:K2I1!(트레이딩뷰, 20분 지연). 야간 세션(18:00~익일 06:00) 종료 후에는 야간 종가에 해당. 근사 지표이며 투자 판단은 종가 기준.",
   "night_futures": {
     "symbol": "KRX:K2I1!",
     "name": "KOSPI 200 Futures",
-    "last": 825.55,
-    "changePct": 0.62,
-    "change": 5.05,
+    "last": 833.45,
+    "changePct": 1.58,
+    "change": 12.95,
     "open": 821.75,
-    "high": 825.6,
+    "high": 834.9,
     "low": 821.6,
-    "volume": 1774,
+    "volume": 5361,
     "mode": "delayed_streaming_1200",
-    "perfWPct": 7.23,
-    "perf1MPct": -8.13,
-    "updateTime": 1796118873,
-    "updateTimeKST": "12-01 18:54:33"
+    "perfWPct": 8.25,
+    "perf1MPct": -7.26,
+    "updateTime": 1796126950,
+    "updateTimeKST": "12-01 21:09:10"
   },
   "night_futures_next": null,
   "kospi200_cash": {
@@ -31,8 +31,8 @@
     "mode": "streaming",
     "perfWPct": 8.02,
     "perf1MPct": -9.35,
-    "updateTime": 1796117292,
-    "updateTimeKST": "12-01 18:28:12"
+    "updateTime": 1796124443,
+    "updateTimeKST": "12-01 20:27:23"
   },
   "sox": {
     "symbol": "NASDAQ:SOX",
@@ -133,18 +133,18 @@
   "usdkrw": {
     "symbol": "FX_IDC:USDKRW",
     "name": "U.S. DOLLAR / SOUTH KOREAN WON",
-    "last": 1325.79,
-    "changePct": 0.07,
-    "change": 0.87,
+    "last": 1327.23,
+    "changePct": 0.17,
+    "change": 2.31,
     "open": 1325.61,
-    "high": 1327.31,
+    "high": 1328.18,
     "low": 1322.93,
     "volume": 0,
     "mode": "streaming",
-    "perfWPct": -1.16,
-    "perf1MPct": -1.02,
-    "updateTime": 1796118881,
-    "updateTimeKST": "12-01 18:54:41"
+    "perfWPct": -1.05,
+    "perf1MPct": -0.91,
+    "updateTime": 1796126993,
+    "updateTimeKST": "12-01 21:09:53"
   },
   "sk_hynix": {
     "symbol": "KRX:000660",
@@ -155,12 +155,12 @@
     "open": 1275000.0,
     "high": 1329000.0,
     "low": 1236000.0,
-    "volume": 4876660,
+    "volume": 4912021,
     "mode": "delayed_streaming_1200",
     "perfWPct": 3.96,
     "perf1MPct": -12.74,
-    "updateTime": 1796118879,
-    "updateTimeKST": "12-01 18:54:39"
+    "updateTime": 1796123313,
+    "updateTimeKST": "12-01 20:08:33"
   },
   "samsung": {
     "symbol": "KRX:005930",
@@ -171,12 +171,12 @@
     "open": 194100.0,
     "high": 198700.0,
     "low": 189200.0,
-    "volume": 17480130,
+    "volume": 17640995,
     "mode": "delayed_streaming_1200",
     "perfWPct": 0.0,
     "perf1MPct": -13.56,
-    "updateTime": 1796118883,
-    "updateTimeKST": "12-01 18:54:43"
+    "updateTime": 1796123313,
+    "updateTimeKST": "12-01 20:08:33"
   },
   "kospi": {
     "symbol": "KRX:KOSPI",
@@ -191,8 +191,8 @@
     "mode": "streaming",
     "perfWPct": 8.29,
     "perf1MPct": -8.26,
-    "updateTime": 1796117293,
-    "updateTimeKST": "12-01 18:28:13"
+    "updateTime": 1796124443,
+    "updateTimeKST": "12-01 20:27:23"
   },
   "kosdaq": {
     "symbol": "KRX:KOSDAQ",
@@ -207,24 +207,24 @@
     "mode": "streaming",
     "perfWPct": 11.83,
     "perf1MPct": -0.82,
-    "updateTime": 1796117293,
-    "updateTimeKST": "12-01 18:28:13"
+    "updateTime": 1796124449,
+    "updateTimeKST": "12-01 20:27:29"
   },
   "vix": {
     "symbol": "CBOE:VIX",
     "name": "CBOE Volatility Index",
-    "last": 21.2,
-    "changePct": -3.46,
-    "change": -0.76,
+    "last": 20.49,
+    "changePct": -6.69,
+    "change": -1.47,
     "open": 21.37,
     "high": 21.41,
-    "low": 21.16,
+    "low": 20.28,
     "volume": null,
     "mode": "delayed_streaming_900",
-    "perfWPct": -20.06,
-    "perf1MPct": 15.03,
-    "updateTime": 1796117311,
-    "updateTimeKST": "12-01 18:28:31"
+    "perfWPct": -22.74,
+    "perf1MPct": 11.18,
+    "updateTime": 1796126971,
+    "updateTimeKST": "12-01 21:09:31"
   },
   "aapl": {
     "symbol": "NASDAQ:AAPL",
@@ -405,7 +405,7 @@
   },
   "night_futures_valid": true,
   "night_futures_note": "개장 전/야간 시간대 수집 — 마지막 세션(야간 포함 여부는 첫 실측으로 검증 필요) 값",
-  "night_vs_day_close_pct": 0.62,
+  "night_vs_day_close_pct": 1.58,
   "errors": {
     "night_futures_next": "no data from ['KRX:K2I2!']"
   }
