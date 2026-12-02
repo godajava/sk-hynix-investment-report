@@ -1,10 +1,94 @@
 {
- "fetchedAt": "2026-12-02 09:10 KST",
+ "fetchedAt": "2026-12-02 13:20 KST",
  "query": "SK하이닉스 when:7d",
  "source": "Google News RSS",
  "items": [
   {
-   "title": "금융위기급 저펑가… SK하이닉스 주가, 내년 봄에는 반등?[프리미엄9 투자스쿨]",
+   "title": "삼성전자·SK하이닉스, D램 가격 인상에 동반 성장…점유율 격차 축소",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9VbkZfRmx3cjBxdGlPZjZPX3k2TEhLa1ItRGhIcW4waldEU2Ywel9UQkZCdllrczhfTDRrNmFoaU5yeG1LTFlzdVhua2VFejlpRFlZQUlyVHNueWZPVkI4YXVvYzN4WHdz?oc=5",
+   "source": "녹색경제신문",
+   "date": "2026-12-02",
+   "datetime": "2026-12-02 11:23 KST",
+   "signal": {
+    "cls": "up",
+    "label": "호재",
+    "emoji": "🟢"
+   }
+  },
+  {
+   "title": "초고수들, 삼전닉스 엇갈린 선택…삼성전자 '팔자', SK하이닉스 '사자'",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9VNDNPOUhhNnBCcjNuSWRTS3VrcWNfS21hYzVtTlA4VmpIeDRTb2MwUlJacmItZTYyNjFHdzVZV0lBMmd4ZDRUZmpKeHBoTFhUNUpDMm83SWhCUQ?oc=5",
+   "source": "한국경제",
+   "date": "2026-12-02",
+   "datetime": "2026-12-02 10:55 KST",
+   "signal": {
+    "cls": "flat",
+    "label": "중립",
+    "emoji": "⚪"
+   }
+  },
+  {
+   "title": "[장중수급포착] SK하이닉스, 외국인 5일 연속 순매수행진... 주가 +5.08%",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE80dG1LdFp5SUhWTEZkOTJMaHNQWXFyWVkyOENuRHJqaXpNcGEzUTM1VWEzenhiUGNjRDdMd09CeldNa2NyS2FOcVNJVk4wdXdha1l0TlFPeW8xY2Uw?oc=5",
+   "source": "뉴스핌",
+   "date": "2026-12-02",
+   "datetime": "2026-12-02 10:19 KST",
+   "signal": {
+    "cls": "up",
+    "label": "호재",
+    "emoji": "🟢"
+   }
+  },
+  {
+   "title": "[리포트 브리핑]SK하이닉스, '목표주가 3,100,000원 유지' 목표가 3,100,000원 - 미래에셋증권",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBjX2ptczFGaHdRbnZGVlVUcFYyeFprUlNLM0pybnE0MFFYMkN5MW9wd3V6aEdLdnV1OWhOMjdPOTlGalI5bWpKdGI0c3FtUU5Td2ZuaDVkRU4xUnZj?oc=5",
+   "source": "뉴스핌",
+   "date": "2026-12-02",
+   "datetime": "2026-12-02 10:14 KST",
+   "signal": {
+    "cls": "flat",
+    "label": "중립",
+    "emoji": "⚪"
+   }
+  },
+  {
+   "title": "삼성전자·SK하이닉스의 커진 몸집…글로벌 분산 투자 공식 흔든다",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9QWnM0X2VYSnI2ZEE4a0N2d1FIODB4R3dHMXRsMFM4bEVfT25JTzF2R3FpcERTbU5IVU1JR2xDX3BxZTFEWjhLMXJtbVEzMWJ3Vld6TkxHa2FCNjdGRFhxaGp5amNraU55ZVE?oc=5",
+   "source": "뉴스버스",
+   "date": "2026-12-02",
+   "datetime": "2026-12-02 10:10 KST",
+   "signal": {
+    "cls": "flat",
+    "label": "중립",
+    "emoji": "⚪"
+   }
+  },
+  {
+   "title": "[특징주] 삼성전자 20만원 돌파…SK하이닉스 132만원대 회복",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBpZmI0bU9Ub04xLU5BQllIVE9FeGxReF9TZmxObllSM3pfc0MyM3A4cEZRR203TXlFeHF1UHNTbWJscUEtZ0RMc0FKTFItRlJLUGxSU3pvWTRBbFdl?oc=5",
+   "source": "뉴스핌",
+   "date": "2026-12-02",
+   "datetime": "2026-12-02 09:52 KST",
+   "signal": {
+    "cls": "up",
+    "label": "호재",
+    "emoji": "🟢"
+   }
+  },
+  {
+   "title": "'무서운 질주' 中 CXMT 32Gb DDR5 양산 돌입…삼성·SK하이닉스 바짝 추격",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE56ZUo0TEU0N1h5YmxKYnM3TmJ1Y1B1QjVyMU9MVDNwd2swWmZBYUhSUUtreVdHYXFhUW1pejVHd3lrak5zNFZ4RE9RWGRJSC01YkROTWNJVXVJU1dsNE55R2hOaw?oc=5",
+   "source": "더구루",
+   "date": "2026-12-02",
+   "datetime": "2026-12-02 09:36 KST",
+   "signal": {
+    "cls": "up",
+    "label": "호재",
+    "emoji": "🟢"
+   }
+  },
+  {
+   "title": "금융위기급 저평가… SK하이닉스 주가, 내년 봄에는 반등?[프리미엄9 투자스쿨]",
    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9RUkFTdHRTYUxBQVM0Yy1jR0xhUmtkaTJNOHB1ejNRTzFLNzI4TThiN1h1VzFEeEhlSzhVWEM5Vms0LVlOelhwckFZNDRncVNKRmg1RkRiMW5Ldw?oc=5",
    "source": "한국경제",
    "date": "2026-12-02",
@@ -13,8 +97,7 @@
     "cls": "flat",
     "label": "중립",
     "emoji": "⚪"
-   },
-   "summary": "SK하이닉스 주가가 금융위기 수준의 저평가 구간이라며 내년 봄 반등 가능성을 짚은 한국경제 프리미엄 투자 기사(12/2 08:00, 제목 기준, 밸류에이션 근거 수치는 원문 미확인)."
+   }
   },
   {
    "title": "[전날 애프터마켓] 삼성전자·SK하이닉스 상승폭 확대…주성엔지니어링 상승 전환",
@@ -41,97 +124,6 @@
     "emoji": "⚪"
    },
    "summary": "삼성전자·SK하이닉스 개인 투자자들이 반등 뒤 다시 흔들리는 주가에 불안해한다는 한국경제 분석 기사(12/2 06:30, 제목 기준; 12/1 SK하이닉스는 장중 +7.4%에서 +1.86%로 상승폭을 줄여 마감)."
-  },
-  {
-   "title": "HBM 설계도 기술 경쟁…SK하이닉스의 '표준 전략'은[현장]",
-   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE4xNUpUNGpNWVExUUNpQm1zT0ZVZU4xNmR5aWJXaEtFZlZVTk5NQlhmNHdLQUhPQTFlc1RRR3ZyeWdvTVpaZU92X2h0VQ?oc=5",
-   "source": "아이뉴스24",
-   "date": "2026-12-02",
-   "datetime": "2026-12-02 06:00 KST",
-   "signal": {
-    "cls": "flat",
-    "label": "중립",
-    "emoji": "⚪"
-   },
-   "summary": "HBM 설계 기술 경쟁 속에 SK하이닉스가 표준화 전략을 내세운다는 아이뉴스24 현장 기사(12/2 06:00, 제목 기준, 구체 내용은 원문 미확인)."
-  },
-  {
-   "title": "SK하이닉스, 美 D램팹 착공설 부인…전공정 투자엔 신중",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9WRmZXeUpUV0dKVkJCYXZROElKWkdvRy1wMzZ2cHNqbjNpVEhTcjBfVUZmVlNxS214VEI0bXJWckYwTkNMS2dWRkR1TEpUMGJUTVZIM2IzajM5YWZmQ1NJbkZoTHQ1VWhqcU9RSdIBbEFVX3lxTE9WRmZXeUpUV0dKVkJCYXZROElKWkdvRy1wMzZ2cHNqbjNpVEhTcjBfVUZmVlNxS214VEI0bXJWckYwTkNMS2dWRkR1TEpUMGJUTVZIM2IzajM5YWZmQ1NJbkZoTHQ1VWhqcU9RSQ?oc=5",
-   "source": "블로터",
-   "date": "2026-12-01",
-   "datetime": "2026-12-01 18:20 KST",
-   "signal": {
-    "cls": "flat",
-    "label": "중립",
-    "emoji": "⚪"
-   },
-   "summary": "SK하이닉스가 美 D램 팹 착공설을 부인하며 미국 전공정 투자에는 신중하다는 블로터 기사(12/1 18:20, 제목 기준; 11/30 매일경제의 오하이오 D램 팹 연내 착공 추진 보도를 회사가 부인)."
-  },
-  {
-   "title": "SK하이닉스, 美 오하이오 D램 공장 연내 착공설 부인",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE8tb1o0REh5VTZHZ3ZwMlFESEFmdnNhd0xud05PajNya2MzMWlwRHJDYUl6d3I0ZnJhdlZ3NDFTY0hNN3NUdHRoMVpRWS1vYURNRjY5OG1qS2R2dU1O?oc=5",
-   "source": "뉴스핌",
-   "date": "2026-12-01",
-   "datetime": "2026-12-01 17:18 KST",
-   "signal": {
-    "cls": "flat",
-    "label": "중립",
-    "emoji": "⚪"
-   },
-   "summary": "SK하이닉스가 미국 오하이오 D램 공장 연내 착공설을 부인했다는 뉴스핌 기사(12/1 17:18, 제목 기준, 부인 범위·향후 계획은 원문 미확인)."
-  },
-  {
-   "title": "SK하이닉스, 트리니티 팹 내년 4분기 가동…소부장 상생 강화",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9IaXNqSTU4eHhZV3ZIUTl2WEptbnZtUDBEdTdoNmxjdDAyZ3U4c2RrWmlkWDVSOHdyekpQN3ppODlOcS1qUkJWRXpxOUJBU3RNQ28td2JCZXVvLVJTTi00OHA1cHQ?oc=5",
-   "source": "매일일보",
-   "date": "2026-12-01",
-   "datetime": "2026-12-01 16:48 KST",
-   "signal": {
-    "cls": "flat",
-    "label": "중립",
-    "emoji": "⚪"
-   },
-   "summary": "SK하이닉스의 소부장 협력사 양산 검증용 ‘트리니티 팹’이 내년 4분기 가동된다는 매일일보 기사(12/1 16:48, 제목 기준, 상생 소식으로 판정 요인 아님)."
-  },
-  {
-   "title": "[ETF 시황] 에너지화학·SK하이닉스 레버리지 ETF 강세",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE8xVEpGRGJ6a09CSW1qOFV3dk9iWUktdjFhOUc4aE5YZE9yUmljcDJtaE91MG5kUnc3MUxxQ3lEeXEyMWFhWDNPMFJFZGtORm5zTVY2cE1oTW9pOHRl?oc=5",
-   "source": "뉴스핌",
-   "date": "2026-12-01",
-   "datetime": "2026-12-01 16:37 KST",
-   "signal": {
-    "cls": "up",
-    "label": "호재",
-    "emoji": "🟢"
-   },
-   "summary": "12/1 ETF 시황에서 에너지화학·SK하이닉스 레버리지 ETF가 강세였다는 뉴스핌 기사(12/1 16:37, 제목 기준, 수익률 수치는 원문 미확인)."
-  },
-  {
-   "title": "전남광주시, 삼성·SK하이닉스 전담조직 신설",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9sUzA1UEp1NlE1Wkw4aGc0YnQzS05JX2lDaVdibEZMV01WejBROHVYcTZ6MWdlMnlla0t6eFdMUXVLQ2o4NlNkUjZORVlHR3hONW1rTXhqVGJ6T3B6Q2J4bURyUGlOYUwxdTRva3FCUQ?oc=5",
-   "source": "진일보 | 전남일보",
-   "date": "2026-12-01",
-   "datetime": "2026-12-01 16:12 KST",
-   "signal": {
-    "cls": "flat",
-    "label": "중립",
-    "emoji": "⚪"
-   },
-   "summary": "전남·광주시가 삼성·SK하이닉스 투자 유치를 위한 전담조직을 신설했다는 전남일보 기사(12/1 16:12, 제목 기준, 지역 투자 유치 소식으로 판정 요인 아님)."
-  },
-  {
-   "title": "초고수, 3% 오른 SK하이닉스 사고 1% 오른 삼성전자 팔았다[주식 초고수는 지금]",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5od0NjbUFjM05GLXVHVWhCclFuZVEtMGlGejJfaWI4eU9FWDBsZlh2ZU96RzRJNnc2M1RfTEcySmtwanBWYXFxOURUaHNRYUJTb2c?oc=5",
-   "source": "매일경제",
-   "date": "2026-12-01",
-   "datetime": "2026-12-01 15:47 KST",
-   "signal": {
-    "cls": "flat",
-    "label": "중립",
-    "emoji": "⚪"
-   },
-   "summary": "미래에셋증권 앱 고수익 투자자들이 12/1 3% 오른 SK하이닉스를 사고 1% 오른 삼성전자를 팔았다는 매일경제 기사(12/1 15:47, 장중 시점; 확정 종가는 SK하이닉스 +1.86%·삼성전자 +0.78%)."
   }
  ]
 }
