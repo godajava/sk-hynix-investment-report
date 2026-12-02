@@ -1,8 +1,56 @@
 {
- "fetchedAt": "2026-12-02 13:20 KST",
+ "fetchedAt": "2026-12-02 15:53 KST",
  "query": "SK하이닉스 when:7d",
  "source": "Google News RSS",
  "items": [
+  {
+   "title": "SK에코플랜트, 반도체 투자 확대 수혜…하이닉스 청주 M17 연내 착공 가능성은",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4xenFjN2EwOHJRZEhrQmJBZGdFdmxHaFRKMW9CV1hYTkRSUnJiV0haZXFjdnZOSDV6cFVHN3FqVnJESDFmWWZvMGNjcGFFU1lZemZCUk9UbktYLXpoQzZiRl9ZUmxUbE1DODF5aDUyVjI?oc=5",
+   "source": "오피니언뉴스",
+   "date": "2026-12-02",
+   "datetime": "2026-12-02 15:38 KST",
+   "signal": {
+    "cls": "up",
+    "label": "호재",
+    "emoji": "🟢"
+   }
+  },
+  {
+   "title": "[단독] 이상락 SK하이닉스 부사장, SK 계열사 'ISC' 대표 맡는다",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1obk40Q3VEcDlRQ2c5elNJbjRuZlFXVUZZdFFLVDlGT0FnZ0dsYTNNREo1WGxUdEE3UTIydXdvX0I5RmQ2bVZnTjJ3SmV3ckh3VWxnQ3pn?oc=5",
+   "source": "지디넷코리아",
+   "date": "2026-12-02",
+   "datetime": "2026-12-02 15:24 KST",
+   "signal": {
+    "cls": "flat",
+    "label": "중립",
+    "emoji": "⚪"
+   }
+  },
+  {
+   "title": "SK하이닉스, '포스트 HBM' HBF 실증 시동…K-팹리스와 손잡았다",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9vUWFGRXhEa0J5LWl2ME9nN1BSbTBiX1FUSkI5alE4RHBwZVJRRkpjbnRQUXFQNWF3TGhHZkM4Z29FdEZPYVg0TGpTckFaeGducndjbUhB?oc=5",
+   "source": "지디넷코리아",
+   "date": "2026-12-02",
+   "datetime": "2026-12-02 15:17 KST",
+   "signal": {
+    "cls": "flat",
+    "label": "중립",
+    "emoji": "⚪"
+   }
+  },
+  {
+   "title": "SK하이닉스(SK hynix), 반도체 양산 인프라 개방…소부장 기술 경쟁력이 미래 성장동력으로",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1NUktVUTdQRTZObzZkRTh0WnNEYl9JdXlIMEZic0ZzV2lXTmtDb25kWlR3ZVFWQkcxY0RCWUFqaW9Td1hrNElCZ1lwbmZWeENrX3Z2NWVicnllV1VnTTU4WHlZNi1SODJFbkt6bTBqVQ?oc=5",
+   "source": "Korea IT Times",
+   "date": "2026-12-02",
+   "datetime": "2026-12-02 12:27 KST",
+   "signal": {
+    "cls": "up",
+    "label": "호재",
+    "emoji": "🟢"
+   }
+  },
   {
    "title": "삼성전자·SK하이닉스, D램 가격 인상에 동반 성장…점유율 격차 축소",
    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9VbkZfRmx3cjBxdGlPZjZPX3k2TEhLa1ItRGhIcW4waldEU2Ywel9UQkZCdllrczhfTDRrNmFoaU5yeG1LTFlzdVhua2VFejlpRFlZQUlyVHNueWZPVkI4YXVvYzN4WHdz?oc=5",
@@ -74,56 +122,6 @@
     "label": "호재",
     "emoji": "🟢"
    }
-  },
-  {
-   "title": "'무서운 질주' 中 CXMT 32Gb DDR5 양산 돌입…삼성·SK하이닉스 바짝 추격",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE56ZUo0TEU0N1h5YmxKYnM3TmJ1Y1B1QjVyMU9MVDNwd2swWmZBYUhSUUtreVdHYXFhUW1pejVHd3lrak5zNFZ4RE9RWGRJSC01YkROTWNJVXVJU1dsNE55R2hOaw?oc=5",
-   "source": "더구루",
-   "date": "2026-12-02",
-   "datetime": "2026-12-02 09:36 KST",
-   "signal": {
-    "cls": "up",
-    "label": "호재",
-    "emoji": "🟢"
-   }
-  },
-  {
-   "title": "금융위기급 저평가… SK하이닉스 주가, 내년 봄에는 반등?[프리미엄9 투자스쿨]",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9RUkFTdHRTYUxBQVM0Yy1jR0xhUmtkaTJNOHB1ejNRTzFLNzI4TThiN1h1VzFEeEhlSzhVWEM5Vms0LVlOelhwckFZNDRncVNKRmg1RkRiMW5Ldw?oc=5",
-   "source": "한국경제",
-   "date": "2026-12-02",
-   "datetime": "2026-12-02 08:00 KST",
-   "signal": {
-    "cls": "flat",
-    "label": "중립",
-    "emoji": "⚪"
-   }
-  },
-  {
-   "title": "[전날 애프터마켓] 삼성전자·SK하이닉스 상승폭 확대…주성엔지니어링 상승 전환",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE10aXEzUGduSFZLR1FkOHY2eHpNamxjQW14U2R1dzduZVNiaHZ4bW0tb1VXQjB0d1lrcHItVGhScVQxR2Q5R3VhTlNKRW5IczlSSnN1RQ?oc=5",
-   "source": "이투데이",
-   "date": "2026-12-02",
-   "datetime": "2026-12-02 07:50 KST",
-   "signal": {
-    "cls": "up",
-    "label": "호재",
-    "emoji": "🟢"
-   },
-   "summary": "12/1 애프터마켓(시간외 거래)에서 삼성전자·SK하이닉스가 상승폭을 키웠다는 이투데이 기사(12/2 07:50, 제목 기준, 시간외 가격은 원문 미확인; 12/1 정규장 종가는 SK하이닉스 +1.86%)."
-  },
-  {
-   "title": "'이제 좀 오르나 했는데'…삼전닉스 개미들 또 '조마조마' [분석+]",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9qYUY3UUZVTmNuRHp1aFJGcUFFaUppWDZXTTJ3MWE0TmliOGhnZTZpeGlTX0NmRFpmb3d1UW1wSTgxMTBLWS03TTFZTV91QjFvUWlnQlBxQUtzQQ?oc=5",
-   "source": "한국경제",
-   "date": "2026-12-02",
-   "datetime": "2026-12-02 06:30 KST",
-   "signal": {
-    "cls": "flat",
-    "label": "중립",
-    "emoji": "⚪"
-   },
-   "summary": "삼성전자·SK하이닉스 개인 투자자들이 반등 뒤 다시 흔들리는 주가에 불안해한다는 한국경제 분석 기사(12/2 06:30, 제목 기준; 12/1 SK하이닉스는 장중 +7.4%에서 +1.86%로 상승폭을 줄여 마감)."
   }
  ]
 }
