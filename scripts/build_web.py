@@ -92,8 +92,128 @@ def render_news(news_path="docs/news.json"):
     return "".join(lis), sent, data.get("fetchedAt", "")
 
 
+# ── 화면 간결화(렌더 단계 전용) ──────────────────────────────────────
+# 템플릿·md·JSON에는 과거 이력을 모두 남겨 분석에 쓰고, 웹 화면에는 최신 내용만
+# 보이게 한 뒤 이전 이력은 <details>로 접는다. 원본 데이터는 바꾸지 않는다.
+import re as _re
+
+_DET = ('<details class="hist" style="margin:4px 0 2px"><summary style="cursor:pointer;'
+        'color:var(--muted);font-size:12px">{label}</summary><div style="font-size:12.5px;'
+        'color:var(--ink-2);margin-top:4px">{body}</div></details>')
+_NOTE = _re.compile(r'(\d{1,2}/\d{1,2} 마감 (?:점검|재평가))')
+
+
+def _plain(h):
+    return _re.sub(r'<[^>]+>', '', h)
+
+
+def _safe_cut(h, limit):
+    """HTML 문자열 h에서 limit(텍스트 길이) 근처의 문장 경계('다. ' 또는 '). ')를 찾아
+    태그가 열려 있지 않은 위치에서 자른다. 못 찾으면 None."""
+    best = None; depth = 0; intag = False; tl = 0
+    for i, ch in enumerate(h):
+        if ch == '<':
+            intag = True
+            if h.startswith('</strong', i) or h.startswith('</a', i) or h.startswith('</em', i):
+                depth -= 1
+            elif h.startswith('<strong', i) or h.startswith('<a ', i) or h.startswith('<em', i):
+                depth += 1
+            continue
+        if intag:
+            if ch == '>':
+                intag = False
+            continue
+        tl += 1
+        if depth == 0 and h[i:i + 2] in ('. ',) and i > 0 and h[i - 1] in '다)음요':
+            if tl >= 80:
+                best = i + 1
+                if tl >= limit:
+                    break
+    return best
+
+
+def _first_clause(cell, maxlen=110):
+    """셀 HTML 앞부분에서 태그가 열리지 않은 첫 구절('(' · ', ' · '다. ' 앞)을 돌려준다."""
+    txt = _plain(cell)
+    cut = len(txt)
+    for sep in (' (', '(', ', ', '다. '):
+        k = txt.find(sep)
+        if 0 < k < cut:
+            cut = k + (1 if sep == '다. ' else 0)
+    if cut > maxlen:
+        k = txt.rfind('·', 0, maxlen)
+        cut = k if k > 30 else maxlen
+    return txt[:cut].rstrip(' ,·')
+
+
+def _factor_cell(cell, label=''):
+    """판정 요소표 근거 셀: 핵심 첫 구절 + 최신 점검만 보이고 이전 점검은 접는다."""
+    if len(_plain(cell)) < 260:
+        return cell
+    marks = list(_NOTE.finditer(cell))
+    head = '' if label.startswith('⑤') else _first_clause(cell)
+    if marks:
+        latest = cell[marks[-1].start():].strip().rstrip(',').strip()
+        vis = (head + ' · ' if head else '') + '<strong>최근:</strong> ' + latest
+        lab = f'근거 이력 전체 보기({len(marks)}회 점검 누적)'
+    else:
+        cut = _safe_cut(cell, 150)
+        if not cut:
+            return cell
+        vis = cell[:cut] + ' …'
+        lab = '근거 전체 보기'
+    return vis + _DET.format(label=lab, body=cell)
+
+
+def _compact_verdict(t):
+    i = t.find('<span class="no">08</span>')
+    if i < 0:
+        return t
+    j = t.find('</section>', i)
+    sec = t[i:j]
+
+    def fx(m):
+        return m.group(1) + _factor_cell(m.group(3), m.group(2)) + m.group(4)
+    sec = _re.sub(r'(<tr><td>([①②③④⑤][^<]*)</td><td[^>]*>[^<]*</td><td>)(.*?)(</td></tr>)', fx, sec, flags=_re.S)
+
+    def hist(m):
+        body = m.group(1)
+        last = list(_re.finditer(r'\d{1,2}/\d{1,2} 종가 = ', body))
+        if len(_plain(body)) < 400 or not last:
+            return m.group(0)
+        k = last[-1].start(); end = body.find(').', k)
+        latest = body[k:end + 1] if end > 0 else body[k:]
+        return ('<li><strong>판정 이력</strong> — 최근: ' + latest + '. 확정 판정은 종가 기준으로만 변경합니다.'
+                + _DET.format(label='판정 이력 전체 보기(v1 포함)', body=body.lstrip(' —')) + '</li>')
+    sec = _re.sub(r'<li><strong>판정 이력</strong>(.*?)</li>', hist, sec, count=1, flags=_re.S)
+    return t[:i] + sec + t[j:]
+
+
+def _compact_long(t, limit=650, keep=260):
+    """본문(원인 분석 블록 제외)에서 아주 긴 문단·항목은 앞부분만 보이고 나머지는 접는다."""
+    a = t.find('<!--CAUSE:START-->'); b = t.find('<!--CAUSE:END-->')
+    def fx(m):
+        tag, attrs, body = m.group(1), m.group(2), m.group(3)
+        if '<details' in body or '<table' in body or len(_plain(body)) < limit:
+            return m.group(0)
+        cut = _safe_cut(body, keep)
+        if not cut:
+            return m.group(0)
+        return (f'<{tag}{attrs}>' + body[:cut] + ' …'
+                + _DET.format(label='자세히 보기', body=body[cut:].strip()) + f'</{tag}>')
+    pat = _re.compile(r'<(p|li)((?:\s[^>]*)?)>(.*?)</\1>', _re.S)
+    if a >= 0 and b > a:
+        return pat.sub(fx, t[:a]) + t[a:b] + pat.sub(fx, t[b:])
+    return pat.sub(fx, t)
+
+
+def compact(t):
+    return _compact_long(_compact_verdict(t))
+
+
 def build(date):
     tpl = open("scripts/report_template.html").read()
+    tpl = compact(tpl)
 
     # 최신 뉴스 Top 10: 빌드 시점 스냅샷을 새겨 넣는다(Artifact fetch 차단 대비).
     news_html, news_sent, news_when = render_news()
