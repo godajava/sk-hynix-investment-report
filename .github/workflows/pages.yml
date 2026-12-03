@@ -18,11 +18,13 @@ concurrency:
   cancel-in-progress: true
 
 jobs:
-  deploy:
+  # ── 1) 빌드: docs/ 를 Pages 아티팩트로 업로드 ───────────────────────────
+  # upload-pages-artifact 와 deploy-pages 를 같은 잡에 붙이면, deploy-pages 가
+  # 업로드 직후(0.2~1초) 아티팩트 목록을 조회해 0건으로 보는 경합이 생긴다
+  # (actions/deploy-pages#451 — v5.0.0/v5.0.1 에서도 미수정, PR #455 미병합).
+  # 그래서 업로드는 build 잡, 배포는 needs 로 이어지는 deploy 잡에서 한다.
+  build:
     runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/configure-pages@v5
@@ -31,5 +33,34 @@ jobs:
       - uses: actions/upload-pages-artifact@v3
         with:
           path: docs
-      - id: deployment
+
+  # ── 2) 배포: 업로드가 끝난 뒤 별도 잡에서 배포 ─────────────────────────
+  # 같은 잡 경합을 피한 뒤에도 아티팩트 목록 반영이 늦는 경우가 드물게 있으므로,
+  # 배포만 최대 3회까지 재시도한다(업로드는 재시도하지 않는다 — 다시 올리면
+  # 'Multiple artifacts named github-pages' 로 바뀐다).
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment_retry_2.outputs.page_url || steps.deployment_retry_1.outputs.page_url || steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
+        continue-on-error: true
+      - name: Wait before retrying deploy
+        if: steps.deployment.outcome == 'failure'
+        run: sleep 15
+      - name: Deploy to GitHub Pages (retry 1)
+        id: deployment_retry_1
+        if: steps.deployment.outcome == 'failure'
+        uses: actions/deploy-pages@v4
+        continue-on-error: true
+      - name: Wait before retrying deploy (2)
+        if: steps.deployment_retry_1.outcome == 'failure'
+        run: sleep 45
+      - name: Deploy to GitHub Pages (retry 2)
+        id: deployment_retry_2
+        if: steps.deployment_retry_1.outcome == 'failure'
         uses: actions/deploy-pages@v4
