@@ -1,8 +1,56 @@
 {
- "fetchedAt": "2026-12-02 15:53 KST",
+ "fetchedAt": "2026-12-03 09:09 KST",
  "query": "SK하이닉스 when:7d",
  "source": "Google News RSS",
  "items": [
+  {
+   "title": "KB證 \"美 전력 인프라 규제완화, 삼성전자·SK하이닉스 수혜\"",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5GWWJwTVVJZ0l1S3VDOUtrTmFiY0lhd0F2dVlNdXk5OXVwQ1Y2TUtULUhnaHFqT29YSnRXdWJudEE2VmtzNTFIM3MwSEd1RUVXZmNydnAxNVA4YlU1VmtocEtUb1YyVzlaa2ZqRTlPQ2c?oc=5",
+   "source": "연합인포맥스",
+   "date": "2026-12-03",
+   "datetime": "2026-12-03 08:15 KST",
+   "signal": {
+    "cls": "up",
+    "label": "호재",
+    "emoji": "🟢"
+   }
+  },
+  {
+   "title": "美 나스닥 SK하이닉스 5% 상승…마이크론도 메모리 공급난 경고",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPeS1TX1Jmanc5cGIxcmVkMnhab2QxUmJLQ2lockZIUW5Ob1Z6RDJCbUZYb1o5Z1lRc21IU2haTUM3LUhlSG5ob3dUYlFqc3lyWHk2RWI5TUxMQTc2WVV4NFhuaC1LUThKMENBWGtCQkpMOS1zaXpUUHVLZG14Y01PaWl4T2NWbnN2?oc=5",
+   "source": "글로벌이코노믹",
+   "date": "2026-12-03",
+   "datetime": "2026-12-03 03:00 KST",
+   "signal": {
+    "cls": "flat",
+    "label": "중립",
+    "emoji": "⚪"
+   }
+  },
+  {
+   "title": "‘제발 200만원이라도’ 증권사들 SK하이닉스 목표주가 하향조정…다시 200만원대로 [투자360]",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBYVVdVQXVpcUZSdm11WWhiLThMRzV2czhKWGozakJ2VkNHLWpoelItQ3NYMGZwRHRtN2JhNE1QQ2tDZmFZM2p1dkFlWkhrUlJWVUV3eWxR?oc=5",
+   "source": "헤럴드경제",
+   "date": "2026-12-02",
+   "datetime": "2026-12-02 20:40 KST",
+   "signal": {
+    "cls": "down",
+    "label": "악재",
+    "emoji": "🔴"
+   }
+  },
+  {
+   "title": "SK하이닉스 \"내년 1월 HBF 규격 공개…구글과 협력 확대\"[현장]",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1tTzdhQkxQb09pVWVXdGJGMHdZenY1aU02VzdMWERsLW5YcDZqZ0FjYnMxMlgyVHg2V2RiMjcxclZwcEFwaThycENSYw?oc=5",
+   "source": "아이뉴스24",
+   "date": "2026-12-02",
+   "datetime": "2026-12-02 19:32 KST",
+   "signal": {
+    "cls": "flat",
+    "label": "중립",
+    "emoji": "⚪"
+   }
+  },
   {
    "title": "SK에코플랜트, 반도체 투자 확대 수혜…하이닉스 청주 M17 연내 착공 가능성은",
    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4xenFjN2EwOHJRZEhrQmJBZGdFdmxHaFRKMW9CV1hYTkRSUnJiV0haZXFjdnZOSDV6cFVHN3FqVnJESDFmWWZvMGNjcGFFU1lZemZCUk9UbktYLXpoQzZiRl9ZUmxUbE1DODF5aDUyVjI?oc=5",
@@ -21,26 +69,13 @@
    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1obk40Q3VEcDlRQ2c5elNJbjRuZlFXVUZZdFFLVDlGT0FnZ0dsYTNNREo1WGxUdEE3UTIydXdvX0I5RmQ2bVZnTjJ3SmV3ckh3VWxnQ3pn?oc=5",
    "source": "지디넷코리아",
    "date": "2026-12-02",
-   "datetime": "2026-12-02 15:24 KST",
+   "datetime": "2026-12-02 14:03 KST",
    "signal": {
     "cls": "flat",
     "label": "중립",
     "emoji": "⚪"
    },
    "summary": "이상락 SK하이닉스 부사장이 SK 계열 반도체 테스트 소켓 업체 ISC 대표를 맡는다는 지디넷코리아 단독 기사(12/2 15:24, 인사 소식으로 판정 요인 아님)."
-  },
-  {
-   "title": "SK하이닉스, '포스트 HBM' HBF 실증 시동…K-팹리스와 손잡았다",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9vUWFGRXhEa0J5LWl2ME9nN1BSbTBiX1FUSkI5alE4RHBwZVJRRkpjbnRQUXFQNWF3TGhHZkM4Z29FdEZPYVg0TGpTckFaeGducndjbUhB?oc=5",
-   "source": "지디넷코리아",
-   "date": "2026-12-02",
-   "datetime": "2026-12-02 15:17 KST",
-   "signal": {
-    "cls": "flat",
-    "label": "중립",
-    "emoji": "⚪"
-   },
-   "summary": "SK하이닉스가 ‘포스트 HBM’으로 꼽히는 HBF(고대역폭 플래시) 실증에 국내 팹리스와 함께 착수했다는 지디넷코리아 기사(12/2 15:17, 제목 기준, 협력사·일정은 원문 미확인)."
   },
   {
    "title": "SK하이닉스(SK hynix), 반도체 양산 인프라 개방…소부장 기술 경쟁력이 미래 성장동력으로",
@@ -54,6 +89,18 @@
     "emoji": "🟢"
    },
    "summary": "SK하이닉스가 소부장 협력사에 반도체 양산 인프라를 개방해 기술 경쟁력을 키운다는 Korea IT Times 기사(12/2 12:27, 트리니티 팹 상생 소식과 같은 맥락)."
+  },
+  {
+   "title": "삼성전자 20만원·SK하이닉스 130만원 회복…외국인 매수세 견인",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE42ZUJPcUJjcDNIMmxGVkJyTF9vbEtiTTVCVHY4TlRTOG1LNkRyRHN0OXFETElRbEF1UVlhY1hFWXEyRnM2eFlBdGRtbDg3Wkk3Qk5sMWRkLTF0WVBEUlVWdFE5cG9yVENCY1BiLWZIZlRLcFBw0gF0QVVfeXFMTjZlQk9xQmNwM0gybEZWQnJMX29sS2JNNUJUdjhOVFM4bUs2RHJEc3Q5cURMSVFsQXVRWWFjWEVZcTJGczZ4WUF0ZG1sODdaSTdCTmwxZGQtMXRZUERSVVZ0UTlwb3JUQ0JjUGItZkhmVEtwUHA?oc=5",
+   "source": "산경투데이",
+   "date": "2026-12-02",
+   "datetime": "2026-12-02 12:01 KST",
+   "signal": {
+    "cls": "up",
+    "label": "호재",
+    "emoji": "🟢"
+   }
   },
   {
    "title": "삼성전자·SK하이닉스, D램 가격 인상에 동반 성장…점유율 격차 축소",
@@ -80,58 +127,6 @@
     "emoji": "⚪"
    },
    "summary": "미래에셋증권 앱 고수익 투자자들이 12/2 오전 삼성전자는 팔고 SK하이닉스는 샀다는 한국경제 기사(12/2 10:55, 장중 시점)."
-  },
-  {
-   "title": "[장중수급포착] SK하이닉스, 외국인 5일 연속 순매수행진... 주가 +5.08%",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE80dG1LdFp5SUhWTEZkOTJMaHNQWXFyWVkyOENuRHJqaXpNcGEzUTM1VWEzenhiUGNjRDdMd09CeldNa2NyS2FOcVNJVk4wdXdha1l0TlFPeW8xY2Uw?oc=5",
-   "source": "뉴스핌",
-   "date": "2026-12-02",
-   "datetime": "2026-12-02 10:19 KST",
-   "signal": {
-    "cls": "up",
-    "label": "호재",
-    "emoji": "🟢"
-   },
-   "summary": "외국인이 SK하이닉스를 5거래일 연속 순매수하며 주가가 장중 +5.08%였다는 뉴스핌 장중 수급 기사(12/2 10:19, 장중 시점; 확정 종가는 +2.46%)."
-  },
-  {
-   "title": "[리포트 브리핑]SK하이닉스, '목표주가 3,100,000원 유지' 목표가 3,100,000원 - 미래에셋증권",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBjX2ptczFGaHdRbnZGVlVUcFYyeFprUlNLM0pybnE0MFFYMkN5MW9wd3V6aEdLdnV1OWhOMjdPOTlGalI5bWpKdGI0c3FtUU5Td2ZuaDVkRU4xUnZj?oc=5",
-   "source": "뉴스핌",
-   "date": "2026-12-02",
-   "datetime": "2026-12-02 10:14 KST",
-   "signal": {
-    "cls": "flat",
-    "label": "중립",
-    "emoji": "⚪"
-   },
-   "summary": "미래에셋증권이 SK하이닉스 목표주가 310만원을 유지했다는 뉴스핌 리포트 브리핑(12/2 10:14, 제목 기준, 투자의견·근거는 원문 미확인; 섹션 06 1개월 창에 반영)."
-  },
-  {
-   "title": "삼성전자·SK하이닉스의 커진 몸집…글로벌 분산 투자 공식 흔든다",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9QWnM0X2VYSnI2ZEE4a0N2d1FIODB4R3dHMXRsMFM4bEVfT25JTzF2R3FpcERTbU5IVU1JR2xDX3BxZTFEWjhLMXJtbVEzMWJ3Vld6TkxHa2FCNjdGRFhxaGp5amNraU55ZVE?oc=5",
-   "source": "뉴스버스",
-   "date": "2026-12-02",
-   "datetime": "2026-12-02 10:10 KST",
-   "signal": {
-    "cls": "flat",
-    "label": "중립",
-    "emoji": "⚪"
-   },
-   "summary": "삼성전자·SK하이닉스의 시가총액이 커지면서 글로벌 분산 투자 공식이 흔들린다는 뉴스버스 기사(12/2 10:10, 제목 기준)."
-  },
-  {
-   "title": "[특징주] 삼성전자 20만원 돌파…SK하이닉스 132만원대 회복",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBpZmI0bU9Ub04xLU5BQllIVE9FeGxReF9TZmxObllSM3pfc0MyM3A4cEZRR203TXlFeHF1UHNTbWJscUEtZ0RMc0FKTFItRlJLUGxSU3pvWTRBbFdl?oc=5",
-   "source": "뉴스핌",
-   "date": "2026-12-02",
-   "datetime": "2026-12-02 09:52 KST",
-   "signal": {
-    "cls": "up",
-    "label": "호재",
-    "emoji": "🟢"
-   },
-   "summary": "삼성전자가 20만원을 돌파하고 SK하이닉스가 132만원대를 회복했다는 뉴스핌 특징주 기사(12/2 09:52, 장중 시점; 확정 종가는 삼성전자 195,500원·SK하이닉스 129.1만원)."
   }
  ]
 }
