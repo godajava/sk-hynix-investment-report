@@ -1,8 +1,92 @@
 {
- "fetchedAt": "2026-12-03 15:53 KST",
+ "fetchedAt": "2026-12-03 17:57 KST",
  "query": "SK하이닉스 when:7d",
  "source": "Google News RSS",
  "items": [
+  {
+   "title": "SKC, ISC 신임 대표에 이상락 전 SK하이닉스 부사장",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE00TmxlaVFpelJzQ25JVnMxTG1GZFBQRDFxU2E2YnB4dTc2T0lFWUVwbDlyX2ZQYUdXdWVzZkd3TFZpSlBRekVVRmFfTkxmbW1VTEx3NV9XcUQtUnhvZ05qRXZKSEQ2QQ?oc=5",
+   "source": "디일렉",
+   "date": "2026-12-03",
+   "datetime": "2026-12-03 17:39 KST",
+   "signal": {
+    "cls": "flat",
+    "label": "중립",
+    "emoji": "⚪"
+   }
+  },
+  {
+   "title": "SK하이닉스, 미국·일본·대만에 거점 AI R&D센터 신설 속내는?",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9Gb2o4cWd0bl9KR0pjV3lEVm5OaHhBQWZfSm5uQV9hUUZIX0Z0UjZiV0JXX0NidzNMdTdlM3QxUGZoSS01bExmSkJmOEdGRUgxT0RhWWtzalpTSlo5QkhrRkZ3?oc=5",
+   "source": "이코노미스트",
+   "date": "2026-12-03",
+   "datetime": "2026-12-03 17:20 KST",
+   "signal": {
+    "cls": "flat",
+    "label": "중립",
+    "emoji": "⚪"
+   }
+  },
+  {
+   "title": "김주선 SK하이닉스 사장, 스톡옵션 행사로 자사주 459주 취득",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9ERURvdUVMYjN5T0RTOE1GR1BFRVByMnpaZUZyZy1BbFFnSmNpMGV4NVZTUHRqUGdBZUdhSFFoT2otTFFodm5TZkpMTTlSb2dpdkNEa2tWbFFud3pUTGI5QXBEaEo?oc=5",
+   "source": "서울경제TV",
+   "date": "2026-12-03",
+   "datetime": "2026-12-03 17:09 KST",
+   "signal": {
+    "cls": "flat",
+    "label": "중립",
+    "emoji": "⚪"
+   }
+  },
+  {
+   "title": "SK하이닉스, 美 빅테크와 AI 메모리 공동개발 강화",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBrLVZUdUtBZGFENlVaZXFKNHVCaTRZM0ItNU5fSks1a1JqQ2Jxem9kSG41MnNWdjFTMGYwWmRnQWhxMi1ZbUhuUXlHa0dEYUZSNm5LVG14QlRHa3d5YVhMRmp4c0g?oc=5",
+   "source": "매일일보",
+   "date": "2026-12-03",
+   "datetime": "2026-12-03 16:21 KST",
+   "signal": {
+    "cls": "flat",
+    "label": "중립",
+    "emoji": "⚪"
+   }
+  },
+  {
+   "title": "외인, SK하이닉스 팔고 삼성전자 샀다…‘20만전자·130만닉스’ 회복",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9tWldDOHl0U3FZZk9JX0I0eEhIVGIzRER5UWIxRnNsbjA5eTV3ZW91Yl9QeTBReXNseHREZGNVaXJSWmtkd1RWWGlReURmVFFpakJUZEJTWVJYd1doNklmRi10WUwxUVE?oc=5",
+   "source": "강원도민일보",
+   "date": "2026-12-03",
+   "datetime": "2026-12-03 16:20 KST",
+   "signal": {
+    "cls": "up",
+    "label": "호재",
+    "emoji": "🟢"
+   }
+  },
+  {
+   "title": "SK하이닉스, 조직 개편 및 인사 단행... 내년 2월 용인 1기 팹 오픈 대비",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1SX3hBdUJ4ek90T2VuUVp2WFpLejdiZ3FxN09GcldERTJpeTlxWVRzTEFDSjBOR3FFR2FRZjFVQ3M4NVZCNGctQnlOejZqbVBqTy1LakZYMU1xTFE?oc=5",
+   "source": "경기일보",
+   "date": "2026-12-03",
+   "datetime": "2026-12-03 15:58 KST",
+   "signal": {
+    "cls": "flat",
+    "label": "중립",
+    "emoji": "⚪"
+   }
+  },
+  {
+   "title": "SK스퀘어, 미국 투자법인 '전진배치'…하이닉스 핵심 인력 교류",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5IdnZOOUFLQUJIcU1WRUJucy1BTGtRWTdoNzhnSkdLSGZXMXltM3JhWTdxSGtSZnZweDUyTnVNM3JPSm9wZFFpNEp6R0QzclNL?oc=5",
+   "source": "톱데일리",
+   "date": "2026-12-03",
+   "datetime": "2026-12-03 15:57 KST",
+   "signal": {
+    "cls": "flat",
+    "label": "중립",
+    "emoji": "⚪"
+   }
+  },
   {
    "title": "[종합] SK, 하이닉스發 훈풍 그룹 전체로…성장 이끌 인재 전진배치",
    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9jUXdsMHEteUVoQ2tDVlR0U29QYVBpQ0xQWjJ0V2RzRnIwUHo3TmVIZlVaTWd0REh0LTc1QkM3aWtiaG1YWGF4ckRpb2hXN1NCV0NGckdjbTk5cEU1?oc=5",
@@ -18,7 +102,7 @@
   },
   {
    "title": "SK하이닉스, AI 메모리·글로벌 고객 중심 조직개편…신규 임원 32명 선임",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFByTDRmLWcxME9NMUpOVm5XSjlGbmRDUVhwMTcxdlV6RjFqLVZiYzZURnhHYTMyZW8xMEdvcm9fVlFRWjQzdXVleWFwcWZvTkVXakowZTlYTDdoaW42RzNKOXd3?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9VNk55cGxERUQtVkZIblljQkdJRDB4eDVQSTN6UC1aN08tWU9RRmJtQ3lYZmdMaFB0WVgyZFdFaXBtRlppSUpwUWxEZVgtaUpldy0yREVwNWJXb09VekxGdEVRbw?oc=5",
    "source": "에너지경제신문",
    "date": "2026-12-03",
    "datetime": "2026-12-03 15:45 KST",
@@ -30,108 +114,16 @@
    "summary": "SK하이닉스가 AI 메모리와 글로벌 고객 중심으로 조직을 개편하고 신규 임원 32명을 선임했다는 에너지경제신문 기사(12/3 15:45, 제목 기준, 판정 요인 아님)."
   },
   {
-   "title": "SK하이닉스, 美빅테크 전담 조직 신설…미·일·대만에 R&D 총괄 거점",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPV0F1c29HLXY4SHhjTDZ5cHFweUNISGdPdE13alAzYjdWMzhCdW54UjBmMmhGZTI0OEtjUU9weVQtUi0tU1E4RG15N2N5cm1Yd2d1SXlzck5vNVhaMlpZOV83UDhmSzJ1V21JWThNZ0FsaU9wTVdNVnBsYVFxMS1JUWdONUFhUQ?oc=5",
-   "source": "글로벌이코노믹",
+   "title": "SK하이닉스, HBF 시제품 개발 속도…AI 팹리스와 실증 본격화",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE55cGVMYUo2ZWhaWDRDa1N3b3llc3ZvWDdqcUtNZGx0UElaZG1USHRtM0F2Z0UyUDdhQWdVQWlLY25leE9ycng0NWM0VjlwZGVvOWg3TTlvZ0F3X3JiMG9qMzgxV1lCeUtx?oc=5",
+   "source": "녹색경제신문",
    "date": "2026-12-03",
-   "datetime": "2026-12-03 15:30 KST",
+   "datetime": "2026-12-03 15:40 KST",
    "signal": {
     "cls": "flat",
     "label": "중립",
     "emoji": "⚪"
-   },
-   "summary": "SK하이닉스가 미국 빅테크 전담 조직을 신설하고 미국·일본·대만에 R&D 총괄 거점을 둔다는 글로벌이코노믹 기사(12/3 15:30, 제목 기준, 조직 규모는 원문 미확인)."
-  },
-  {
-   "title": "SK하이닉스 새 CTO에 김종환…美에 빅테크 고객 전담 조직 마련",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE43eEdIOS1RMkxJR1dkVEo4WXpPbWNpVHFCSUtpcGVNUV9WQU1BZVltOV9TLThIelNDREM0YXM1eTBJRXQxa1FsR3NyYlhsck1vNDFqNERaWUYzbWVJSjBNTkZ0ZUJXUQ?oc=5",
-   "source": "디일렉",
-   "date": "2026-12-03",
-   "datetime": "2026-12-03 15:05 KST",
-   "signal": {
-    "cls": "flat",
-    "label": "중립",
-    "emoji": "⚪"
-   },
-   "summary": "SK하이닉스 새 CTO에 김종환 부사장이 선임되고 미국에 빅테크 고객 전담 조직이 마련된다는 디일렉 기사(12/3 15:05, 인사·조직 소식, 제목 기준)."
-  },
-  {
-   "title": "SK하이닉스, 외국인 투자자와 소통 강화…IR 조직 확대",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1SUjJVWUNQSUJNa3p1eWJZUWNmQlZGR05jUm5QdlNWSUxXa3ZiRVljNDdjeGNMR0JwQ0pLWVo0ajVfVE5qVzlfby1aN05KS016QWVYYnFiLWl1RFcyd1R2NlNDcWZLS1RLTHIwYnhtVUg?oc=5",
-   "source": "연합인포맥스",
-   "date": "2026-12-03",
-   "datetime": "2026-12-03 15:01 KST",
-   "signal": {
-    "cls": "flat",
-    "label": "중립",
-    "emoji": "⚪"
-   },
-   "summary": "SK하이닉스가 외국인 투자자와의 소통을 강화하기 위해 IR 조직을 확대한다는 연합인포맥스 기사(12/3 15:01, 제목 기준; 외국인 순매수가 이어지는 가운데 나온 조직 개편)."
-  },
-  {
-   "title": "[인사] SK하이닉스",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1OOE4zMXFVX3g4cEhzbVFUWFpId0xYTm1hSFlTSXg0SUNCUmRtTFFMNHRBUmp4Tkg5UG5BR0xSNkZVU1RrdFVvZ3NHNzM5OVgzd0lvTDZiMllLM3RvYTZOU2w5ODJUS0ZrX19vVzRVTGZWSVHSAXdBVV95cUxPb09ja3E0ZnVndUtNVjA4LUZRektJNkJoNmoyRDNoVmRYYUsxMzVCM0RqRVpBSFpYZkJDdW11Qmo4UUFMVDZHSDJlcVVUQUNrYmIteGE2UC1JMjh6Vnh3ZTN4ZjdBa3FOQlM3VVJTaHp6UllLZXJyUQ?oc=5",
-   "source": "스트레이트뉴스",
-   "date": "2026-12-03",
-   "datetime": "2026-12-03 14:39 KST",
-   "signal": {
-    "cls": "flat",
-    "label": "중립",
-    "emoji": "⚪"
-   },
-   "summary": "SK하이닉스 인사 소식을 전한 연합뉴스 안내(제목 기준, 세부 내용 확인 불가)."
-  },
-  {
-   "title": "SK그룹, 하이닉스 중심 투자·AI 인프라 조직 재편",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9jZEtRUndXcHV3TkRJNmMzN2N1OWpnQXZ3Vng5S2xaWTc5WFhhS242eWtJYXkyNGt3TDhUR0dQRF94b3hZSWhvTjRuQ241dnFQTlBCeS1PZndHRlUzcGNvaXhvX2M2cThFWWEySEpQdzlfUQ?oc=5",
-   "source": "인베스트조선",
-   "date": "2026-12-03",
-   "datetime": "2026-12-03 14:37 KST",
-   "signal": {
-    "cls": "flat",
-    "label": "중립",
-    "emoji": "⚪"
-   },
-   "summary": "SK그룹이 SK하이닉스 중심으로 투자·AI 인프라 조직을 재편했다는 인베스트조선 기사(12/3 14:37, 제목 기준, 그룹 인사 소식)."
-  },
-  {
-   "title": "SK하이닉스, 2027년 조직개편 단행…AI 주도권·미래 성장 ‘정조준’",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAtSnNMcGRhSkVhSWJVLUE1ZDRCaTNPbjJzc2MwdVdpb2laNXZHNXdMMEpTdDI0aERlSVhsMmZ4WWwybFBMRk9xVXZNWkZVU2xqblhzbzItZElTdEdzaDQ2UkVKRzhVbjFy0gFoQVVfeXFMUC1Kc0xwZGFKRWFJYlUtQTVkNEJpM09uMnNzYzB1V2lvaVo1dkc1d0wwSlN0MjRoRGVJWGwyZnhZbDJsUExGT3FVdk1aRlVTbGpuWHNvMi1kSVN0R3NoNDZSRUpHOFVuMXI?oc=5",
-   "source": "경인방송 뉴스",
-   "date": "2026-12-03",
-   "datetime": "2026-12-03 14:26 KST",
-   "signal": {
-    "cls": "up",
-    "label": "호재",
-    "emoji": "🟢"
-   },
-   "summary": "SK하이닉스가 AI 주도권과 미래 성장을 겨냥해 2027년 조직개편을 단행했다는 경인방송 기사(12/3 14:26, 제목 기준)."
-  },
-  {
-   "title": "D램 장기계약 뜯어보니…삼성은 '선수금', SK하이닉스는 '시장가 반영'",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBzbkhzRFlXZzh1X18tcFlFOWtabEMwRGhsb0VOUUdSWldPaFVlOTJMREE2QUpTNFNxOWpjQ3BmNXNJUzZaSXU3dXdhdFYyODhtak9URnAxVnduMS1n?oc=5",
-   "source": "뉴스핌",
-   "date": "2026-12-03",
-   "datetime": "2026-12-03 14:26 KST",
-   "signal": {
-    "cls": "flat",
-    "label": "중립",
-    "emoji": "⚪"
-   },
-   "summary": "D램 장기공급계약에서 삼성전자는 선수금 방식, SK하이닉스는 시장가 반영 방식이라는 차이를 짚은 뉴스핌 분석(12/3 14:26, 제목 기준; 시장가 반영은 가격 상승기에 유리하다는 해석이 가능하나 원문 미확인)."
-  },
-  {
-   "title": "SK하이닉스, 빅테크별 전담 조직 만든다…AI 메모리 공동 설계 승부수",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1zSE9kMGJNb2Y4dzFoR3Z1V256ZHFBcjdBdS1tMWhsbi16WTlSSkxmenlMaUh2Y042WFp0c1FjUkwtSC1CTHBlYlpFNHZPdUtxYThCVHRzdTZreE9BcjhnVUNkT2FFVGRK?oc=5",
-   "source": "아이티데일리",
-   "date": "2026-12-03",
-   "datetime": "2026-12-03 14:09 KST",
-   "signal": {
-    "cls": "flat",
-    "label": "중립",
-    "emoji": "⚪"
-   },
-   "summary": "SK하이닉스가 빅테크 고객별 전담 조직을 만들어 AI 메모리 공동 설계에 나선다는 아이티데일리 기사(12/3 14:09, 제목 기준)."
+   }
   }
  ]
 }
