@@ -1,137 +1,128 @@
 {
- "fetchedAt": "2026-12-03 09:09 KST",
+ "fetchedAt": "2026-12-03 15:53 KST",
  "query": "SK하이닉스 when:7d",
  "source": "Google News RSS",
  "items": [
   {
-   "title": "KB證 \"美 전력 인프라 규제완화, 삼성전자·SK하이닉스 수혜\"",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5GWWJwTVVJZ0l1S3VDOUtrTmFiY0lhd0F2dVlNdXk5OXVwQ1Y2TUtULUhnaHFqT29YSnRXdWJudEE2VmtzNTFIM3MwSEd1RUVXZmNydnAxNVA4YlU1VmtocEtUb1YyVzlaa2ZqRTlPQ2c?oc=5",
-   "source": "연합인포맥스",
+   "title": "[종합] SK, 하이닉스發 훈풍 그룹 전체로…성장 이끌 인재 전진배치",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9jUXdsMHEteUVoQ2tDVlR0U29QYVBpQ0xQWjJ0V2RzRnIwUHo3TmVIZlVaTWd0REh0LTc1QkM3aWtiaG1YWGF4ckRpb2hXN1NCV0NGckdjbTk5cEU1?oc=5",
+   "source": "뉴스핌",
    "date": "2026-12-03",
-   "datetime": "2026-12-03 08:15 KST",
+   "datetime": "2026-12-03 15:49 KST",
    "signal": {
     "cls": "up",
     "label": "호재",
     "emoji": "🟢"
-   },
-   "summary": "KB증권이 미국의 전력 인프라 규제 완화가 AI 데이터센터 확충을 도와 삼성전자·SK하이닉스에 수혜라고 분석했다는 연합인포맥스 기사(12/3 08:15, 제목 기준, 규제 완화의 구체 내용은 원문 미확인; F4 마감 재평가 참고)."
+   }
   },
   {
-   "title": "美 나스닥 SK하이닉스 5% 상승…마이크론도 메모리 공급난 경고",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPeS1TX1Jmanc5cGIxcmVkMnhab2QxUmJLQ2lockZIUW5Ob1Z6RDJCbUZYb1o5Z1lRc21IU2haTUM3LUhlSG5ob3dUYlFqc3lyWHk2RWI5TUxMQTc2WVV4NFhuaC1LUThKMENBWGtCQkpMOS1zaXpUUHVLZG14Y01PaWl4T2NWbnN2?oc=5",
+   "title": "SK하이닉스, AI 메모리·글로벌 고객 중심 조직개편…신규 임원 32명 선임",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFByTDRmLWcxME9NMUpOVm5XSjlGbmRDUVhwMTcxdlV6RjFqLVZiYzZURnhHYTMyZW8xMEdvcm9fVlFRWjQzdXVleWFwcWZvTkVXakowZTlYTDdoaW42RzNKOXd3?oc=5",
+   "source": "에너지경제신문",
+   "date": "2026-12-03",
+   "datetime": "2026-12-03 15:45 KST",
+   "signal": {
+    "cls": "flat",
+    "label": "중립",
+    "emoji": "⚪"
+   }
+  },
+  {
+   "title": "SK하이닉스, 美빅테크 전담 조직 신설…미·일·대만에 R&D 총괄 거점",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPV0F1c29HLXY4SHhjTDZ5cHFweUNISGdPdE13alAzYjdWMzhCdW54UjBmMmhGZTI0OEtjUU9weVQtUi0tU1E4RG15N2N5cm1Yd2d1SXlzck5vNVhaMlpZOV83UDhmSzJ1V21JWThNZ0FsaU9wTVdNVnBsYVFxMS1JUWdONUFhUQ?oc=5",
    "source": "글로벌이코노믹",
    "date": "2026-12-03",
-   "datetime": "2026-12-03 03:00 KST",
+   "datetime": "2026-12-03 15:30 KST",
+   "signal": {
+    "cls": "flat",
+    "label": "중립",
+    "emoji": "⚪"
+   }
+  },
+  {
+   "title": "SK하이닉스 새 CTO에 김종환…美에 빅테크 고객 전담 조직 마련",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE43eEdIOS1RMkxJR1dkVEo4WXpPbWNpVHFCSUtpcGVNUV9WQU1BZVltOV9TLThIelNDREM0YXM1eTBJRXQxa1FsR3NyYlhsck1vNDFqNERaWUYzbWVJSjBNTkZ0ZUJXUQ?oc=5",
+   "source": "디일렉",
+   "date": "2026-12-03",
+   "datetime": "2026-12-03 15:05 KST",
+   "signal": {
+    "cls": "flat",
+    "label": "중립",
+    "emoji": "⚪"
+   }
+  },
+  {
+   "title": "SK하이닉스, 외국인 투자자와 소통 강화…IR 조직 확대",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1SUjJVWUNQSUJNa3p1eWJZUWNmQlZGR05jUm5QdlNWSUxXa3ZiRVljNDdjeGNMR0JwQ0pLWVo0ajVfVE5qVzlfby1aN05KS016QWVYYnFiLWl1RFcyd1R2NlNDcWZLS1RLTHIwYnhtVUg?oc=5",
+   "source": "연합인포맥스",
+   "date": "2026-12-03",
+   "datetime": "2026-12-03 15:01 KST",
+   "signal": {
+    "cls": "flat",
+    "label": "중립",
+    "emoji": "⚪"
+   }
+  },
+  {
+   "title": "[인사] SK하이닉스",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1OOE4zMXFVX3g4cEhzbVFUWFpId0xYTm1hSFlTSXg0SUNCUmRtTFFMNHRBUmp4Tkg5UG5BR0xSNkZVU1RrdFVvZ3NHNzM5OVgzd0lvTDZiMllLM3RvYTZOU2w5ODJUS0ZrX19vVzRVTGZWSVHSAXdBVV95cUxPb09ja3E0ZnVndUtNVjA4LUZRektJNkJoNmoyRDNoVmRYYUsxMzVCM0RqRVpBSFpYZkJDdW11Qmo4UUFMVDZHSDJlcVVUQUNrYmIteGE2UC1JMjh6Vnh3ZTN4ZjdBa3FOQlM3VVJTaHp6UllLZXJyUQ?oc=5",
+   "source": "스트레이트뉴스",
+   "date": "2026-12-03",
+   "datetime": "2026-12-03 14:39 KST",
    "signal": {
     "cls": "flat",
     "label": "중립",
     "emoji": "⚪"
    },
-   "summary": "12/1 美 장중 SK하이닉스 ADR이 5% 오르고 마이크론도 메모리 공급난을 경고했다는 글로벌이코노믹 기사(12/3 03:00, 제목 기준; 12/2 美 정규장에서는 ADR -1.94%·마이크론 -1.65%로 되돌림)."
+   "summary": "SK하이닉스 인사 소식을 전한 연합뉴스 안내(제목 기준, 세부 내용 확인 불가)."
   },
   {
-   "title": "‘제발 200만원이라도’ 증권사들 SK하이닉스 목표주가 하향조정…다시 200만원대로 [투자360]",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBYVVdVQXVpcUZSdm11WWhiLThMRzV2czhKWGozakJ2VkNHLWpoelItQ3NYMGZwRHRtN2JhNE1QQ2tDZmFZM2p1dkFlWkhrUlJWVUV3eWxR?oc=5",
-   "source": "헤럴드경제",
-   "date": "2026-12-02",
-   "datetime": "2026-12-02 20:40 KST",
-   "signal": {
-    "cls": "down",
-    "label": "악재",
-    "emoji": "🔴"
-   },
-   "summary": "증권사들이 SK하이닉스 목표주가를 하향 조정해 다시 200만원대로 낮아지고 있다는 헤럴드경제 투자360 기사(12/2 20:40, 제목 기준, 해당 증권사·수치는 원문 미확인; 섹션 06·F3 마감 재평가 대상)."
-  },
-  {
-   "title": "SK하이닉스 \"내년 1월 HBF 규격 공개…구글과 협력 확대\"[현장]",
-   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1tTzdhQkxQb09pVWVXdGJGMHdZenY1aU02VzdMWERsLW5YcDZqZ0FjYnMxMlgyVHg2V2RiMjcxclZwcEFwaThycENSYw?oc=5",
-   "source": "아이뉴스24",
-   "date": "2026-12-02",
-   "datetime": "2026-12-02 19:32 KST",
+   "title": "SK그룹, 하이닉스 중심 투자·AI 인프라 조직 재편",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9jZEtRUndXcHV3TkRJNmMzN2N1OWpnQXZ3Vng5S2xaWTc5WFhhS242eWtJYXkyNGt3TDhUR0dQRF94b3hZSWhvTjRuQ241dnFQTlBCeS1PZndHRlUzcGNvaXhvX2M2cThFWWEySEpQdzlfUQ?oc=5",
+   "source": "인베스트조선",
+   "date": "2026-12-03",
+   "datetime": "2026-12-03 14:37 KST",
    "signal": {
     "cls": "flat",
     "label": "중립",
     "emoji": "⚪"
-   },
-   "summary": "SK하이닉스가 내년 1월 HBF(고대역폭 플래시) 규격을 공개하고 구글과 협력을 넓힌다고 밝혔다는 아이뉴스24 현장 기사(12/2 19:32, 제목 기준)."
+   }
   },
   {
-   "title": "SK에코플랜트, 반도체 투자 확대 수혜…하이닉스 청주 M17 연내 착공 가능성은",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4xenFjN2EwOHJRZEhrQmJBZGdFdmxHaFRKMW9CV1hYTkRSUnJiV0haZXFjdnZOSDV6cFVHN3FqVnJESDFmWWZvMGNjcGFFU1lZemZCUk9UbktYLXpoQzZiRl9ZUmxUbE1DODF5aDUyVjI?oc=5",
-   "source": "오피니언뉴스",
-   "date": "2026-12-02",
-   "datetime": "2026-12-02 15:38 KST",
+   "title": "SK하이닉스, 2027년 조직개편 단행…AI 주도권·미래 성장 ‘정조준’",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAtSnNMcGRhSkVhSWJVLUE1ZDRCaTNPbjJzc2MwdVdpb2laNXZHNXdMMEpTdDI0aERlSVhsMmZ4WWwybFBMRk9xVXZNWkZVU2xqblhzbzItZElTdEdzaDQ2UkVKRzhVbjFy0gFoQVVfeXFMUC1Kc0xwZGFKRWFJYlUtQTVkNEJpM09uMnNzYzB1V2lvaVo1dkc1d0wwSlN0MjRoRGVJWGwyZnhZbDJsUExGT3FVdk1aRlVTbGpuWHNvMi1kSVN0R3NoNDZSRUpHOFVuMXI?oc=5",
+   "source": "경인방송 뉴스",
+   "date": "2026-12-03",
+   "datetime": "2026-12-03 14:26 KST",
    "signal": {
     "cls": "up",
     "label": "호재",
     "emoji": "🟢"
-   },
-   "summary": "SK에코플랜트가 반도체 투자 확대의 수혜를 받으며 SK하이닉스 청주 M17 팹의 연내 착공 가능성이 거론된다는 오피니언뉴스 기사(12/2 15:38, 제목 기준, 착공 일정은 원문 미확인)."
+   }
   },
   {
-   "title": "[단독] 이상락 SK하이닉스 부사장, SK 계열사 'ISC' 대표 맡는다",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1obk40Q3VEcDlRQ2c5elNJbjRuZlFXVUZZdFFLVDlGT0FnZ0dsYTNNREo1WGxUdEE3UTIydXdvX0I5RmQ2bVZnTjJ3SmV3ckh3VWxnQ3pn?oc=5",
-   "source": "지디넷코리아",
-   "date": "2026-12-02",
-   "datetime": "2026-12-02 14:03 KST",
+   "title": "D램 장기계약 뜯어보니…삼성은 '선수금', SK하이닉스는 '시장가 반영'",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBzbkhzRFlXZzh1X18tcFlFOWtabEMwRGhsb0VOUUdSWldPaFVlOTJMREE2QUpTNFNxOWpjQ3BmNXNJUzZaSXU3dXdhdFYyODhtak9URnAxVnduMS1n?oc=5",
+   "source": "뉴스핌",
+   "date": "2026-12-03",
+   "datetime": "2026-12-03 14:26 KST",
    "signal": {
     "cls": "flat",
     "label": "중립",
     "emoji": "⚪"
-   },
-   "summary": "이상락 SK하이닉스 부사장이 SK 계열 반도체 테스트 소켓 업체 ISC 대표를 맡는다는 지디넷코리아 단독 기사(12/2 15:24, 인사 소식으로 판정 요인 아님)."
+   }
   },
   {
-   "title": "SK하이닉스(SK hynix), 반도체 양산 인프라 개방…소부장 기술 경쟁력이 미래 성장동력으로",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1NUktVUTdQRTZObzZkRTh0WnNEYl9JdXlIMEZic0ZzV2lXTmtDb25kWlR3ZVFWQkcxY0RCWUFqaW9Td1hrNElCZ1lwbmZWeENrX3Z2NWVicnllV1VnTTU4WHlZNi1SODJFbkt6bTBqVQ?oc=5",
-   "source": "Korea IT Times",
-   "date": "2026-12-02",
-   "datetime": "2026-12-02 12:27 KST",
-   "signal": {
-    "cls": "up",
-    "label": "호재",
-    "emoji": "🟢"
-   },
-   "summary": "SK하이닉스가 소부장 협력사에 반도체 양산 인프라를 개방해 기술 경쟁력을 키운다는 Korea IT Times 기사(12/2 12:27, 트리니티 팹 상생 소식과 같은 맥락)."
-  },
-  {
-   "title": "삼성전자 20만원·SK하이닉스 130만원 회복…외국인 매수세 견인",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE42ZUJPcUJjcDNIMmxGVkJyTF9vbEtiTTVCVHY4TlRTOG1LNkRyRHN0OXFETElRbEF1UVlhY1hFWXEyRnM2eFlBdGRtbDg3Wkk3Qk5sMWRkLTF0WVBEUlVWdFE5cG9yVENCY1BiLWZIZlRLcFBw0gF0QVVfeXFMTjZlQk9xQmNwM0gybEZWQnJMX29sS2JNNUJUdjhOVFM4bUs2RHJEc3Q5cURMSVFsQXVRWWFjWEVZcTJGczZ4WUF0ZG1sODdaSTdCTmwxZGQtMXRZUERSVVZ0UTlwb3JUQ0JjUGItZkhmVEtwUHA?oc=5",
-   "source": "산경투데이",
-   "date": "2026-12-02",
-   "datetime": "2026-12-02 12:01 KST",
-   "signal": {
-    "cls": "up",
-    "label": "호재",
-    "emoji": "🟢"
-   },
-   "summary": "외국인 매수세에 삼성전자가 20만원, SK하이닉스가 130만원을 회복했다는 산경투데이 기사(12/2 12:01, 장중 시점; 확정 종가는 SK하이닉스 129.1만·삼성전자 195,500원)."
-  },
-  {
-   "title": "삼성전자·SK하이닉스, D램 가격 인상에 동반 성장…점유율 격차 축소",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9VbkZfRmx3cjBxdGlPZjZPX3k2TEhLa1ItRGhIcW4waldEU2Ywel9UQkZCdllrczhfTDRrNmFoaU5yeG1LTFlzdVhua2VFejlpRFlZQUlyVHNueWZPVkI4YXVvYzN4WHdz?oc=5",
-   "source": "녹색경제신문",
-   "date": "2026-12-02",
-   "datetime": "2026-12-02 11:23 KST",
-   "signal": {
-    "cls": "up",
-    "label": "호재",
-    "emoji": "🟢"
-   },
-   "summary": "D램 가격 인상으로 삼성전자·SK하이닉스가 함께 성장하며 두 회사 점유율 격차가 줄었다는 녹색경제신문 기사(12/2 11:23, 제목 기준, 점유율 수치는 원문 미확인)."
-  },
-  {
-   "title": "초고수들, 삼전닉스 엇갈린 선택…삼성전자 '팔자', SK하이닉스 '사자'",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9VNDNPOUhhNnBCcjNuSWRTS3VrcWNfS21hYzVtTlA4VmpIeDRTb2MwUlJacmItZTYyNjFHdzVZV0lBMmd4ZDRUZmpKeHBoTFhUNUpDMm83SWhCUQ?oc=5",
-   "source": "한국경제",
-   "date": "2026-12-02",
-   "datetime": "2026-12-02 10:55 KST",
+   "title": "SK하이닉스, 빅테크별 전담 조직 만든다…AI 메모리 공동 설계 승부수",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1zSE9kMGJNb2Y4dzFoR3Z1V256ZHFBcjdBdS1tMWhsbi16WTlSSkxmenlMaUh2Y042WFp0c1FjUkwtSC1CTHBlYlpFNHZPdUtxYThCVHRzdTZreE9BcjhnVUNkT2FFVGRK?oc=5",
+   "source": "아이티데일리",
+   "date": "2026-12-03",
+   "datetime": "2026-12-03 14:09 KST",
    "signal": {
     "cls": "flat",
     "label": "중립",
     "emoji": "⚪"
-   },
-   "summary": "미래에셋증권 앱 고수익 투자자들이 12/2 오전 삼성전자는 팔고 SK하이닉스는 샀다는 한국경제 기사(12/2 10:55, 장중 시점)."
+   }
   }
  ]
 }

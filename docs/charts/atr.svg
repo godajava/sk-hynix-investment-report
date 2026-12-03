@@ -7,20 +7,20 @@
 <line x1="64" y1="530.0" x2="740" y2="530.0" stroke="#e1e0d9" stroke-width="1"/>
 <text x="58" y="533.5" font-size="10" fill="#898781" text-anchor="end" style="font-variant-numeric:tabular-nums">7.9만</text>
 <line x1="64" y1="436.8" x2="740" y2="436.8" stroke="#e1e0d9" stroke-width="1"/>
-<text x="58" y="440.3" font-size="10" fill="#898781" text-anchor="end" style="font-variant-numeric:tabular-nums">9.5만</text>
+<text x="58" y="440.3" font-size="10" fill="#898781" text-anchor="end" style="font-variant-numeric:tabular-nums">9.4만</text>
 <line x1="64" y1="343.6" x2="740" y2="343.6" stroke="#e1e0d9" stroke-width="1"/>
-<text x="58" y="347.1" font-size="10" fill="#898781" text-anchor="end" style="font-variant-numeric:tabular-nums">11.2만</text>
+<text x="58" y="347.1" font-size="10" fill="#898781" text-anchor="end" style="font-variant-numeric:tabular-nums">11.0만</text>
 <line x1="64" y1="250.4" x2="740" y2="250.4" stroke="#e1e0d9" stroke-width="1"/>
-<text x="58" y="253.9" font-size="10" fill="#898781" text-anchor="end" style="font-variant-numeric:tabular-nums">12.8만</text>
+<text x="58" y="253.9" font-size="10" fill="#898781" text-anchor="end" style="font-variant-numeric:tabular-nums">12.5만</text>
 <line x1="64" y1="157.2" x2="740" y2="157.2" stroke="#e1e0d9" stroke-width="1"/>
-<text x="58" y="160.7" font-size="10" fill="#898781" text-anchor="end" style="font-variant-numeric:tabular-nums">14.5만</text>
+<text x="58" y="160.7" font-size="10" fill="#898781" text-anchor="end" style="font-variant-numeric:tabular-nums">14.0만</text>
 <line x1="64" y1="64.0" x2="740" y2="64.0" stroke="#e1e0d9" stroke-width="1"/>
-<text x="58" y="67.5" font-size="10" fill="#898781" text-anchor="end" style="font-variant-numeric:tabular-nums">16.2만</text>
-<path d="M69.1,96.1 L79.4,127.7 L89.6,149.1 L99.8,183.3 L110.1,207.0 L120.3,225.1 L130.6,243.5 L140.8,241.0 L151.1,248.2 L161.3,263.8 L171.5,282.6 L181.8,297.7 L192.0,295.3 L202.3,320.2 L212.5,337.0 L222.8,362.2 L233.0,360.8 L243.2,387.9 L253.5,388.2 L263.7,404.2 L274.0,406.9 L284.2,426.3 L294.5,441.5 L304.7,445.7 L314.9,471.1 L325.2,478.7 L335.4,491.3 L345.7,494.3 L355.9,497.9 L366.2,459.6 L376.4,458.0 L386.6,422.2 L396.9,430.1 L407.1,441.0 L417.4,441.2 L427.6,436.5 L437.8,437.4 L448.1,430.2 L458.3,449.6 L468.6,444.3 L478.8,420.2 L489.1,416.3 L499.3,397.8 L509.5,395.1 L519.8,398.9 L530.0,370.5 L540.3,354.9 L550.5,328.8 L560.8,343.8 L571.0,346.1 L581.2,351.9 L591.5,370.0 L601.7,366.4 L612.0,365.9 L622.2,385.8 L632.5,397.5 L642.7,410.0 L652.9,415.2 L663.2,427.2 L673.4,415.1 L683.7,402.3 L693.9,415.7 L704.2,420.0 L714.4,408.5 L724.6,411.4 L734.9,422.5" fill="none" stroke="#e87ba4" stroke-width="1.8"/>
-<text x="69.1" y="548" font-size="10" fill="#898781" text-anchor="middle">08/27</text>
-<text x="181.8" y="548" font-size="10" fill="#898781" text-anchor="middle">09/11</text>
-<text x="294.5" y="548" font-size="10" fill="#898781" text-anchor="middle">09/30</text>
-<text x="407.1" y="548" font-size="10" fill="#898781" text-anchor="middle">10/19</text>
-<text x="519.8" y="548" font-size="10" fill="#898781" text-anchor="middle">11/03</text>
-<text x="632.5" y="548" font-size="10" fill="#898781" text-anchor="middle">11/18</text>
+<text x="58" y="67.5" font-size="10" fill="#898781" text-anchor="end" style="font-variant-numeric:tabular-nums">15.6만</text>
+<path d="M69.1,96.1 L79.4,119.3 L89.6,156.4 L99.8,182.2 L110.1,201.8 L120.3,221.8 L130.6,219.1 L140.8,226.9 L151.1,243.8 L161.3,264.2 L171.5,280.6 L181.8,278.0 L192.0,305.1 L202.3,323.3 L212.5,350.6 L222.8,349.1 L233.0,378.5 L243.2,378.9 L253.5,396.2 L263.7,399.2 L274.0,420.2 L284.2,436.7 L294.5,441.2 L304.7,468.8 L314.9,477.0 L325.2,490.8 L335.4,494.0 L345.7,497.9 L355.9,456.3 L366.2,454.6 L376.4,415.7 L386.6,424.3 L396.9,436.2 L407.1,436.3 L417.4,431.3 L427.6,432.3 L437.8,424.5 L448.1,445.4 L458.3,439.7 L468.6,413.6 L478.8,409.3 L489.1,389.3 L499.3,386.3 L509.5,390.5 L519.8,359.6 L530.0,342.7 L540.3,314.4 L550.5,330.7 L560.8,333.2 L571.0,339.4 L581.2,359.1 L591.5,355.2 L601.7,354.7 L612.0,376.3 L622.2,389.0 L632.5,402.5 L642.7,408.1 L652.9,421.1 L663.2,408.1 L673.4,394.2 L683.7,408.6 L693.9,413.4 L704.2,400.9 L714.4,404.0 L724.6,416.0 L734.9,421.5" fill="none" stroke="#e87ba4" stroke-width="1.8"/>
+<text x="69.1" y="548" font-size="10" fill="#898781" text-anchor="middle">08/28</text>
+<text x="181.8" y="548" font-size="10" fill="#898781" text-anchor="middle">09/14</text>
+<text x="294.5" y="548" font-size="10" fill="#898781" text-anchor="middle">10/01</text>
+<text x="407.1" y="548" font-size="10" fill="#898781" text-anchor="middle">10/20</text>
+<text x="519.8" y="548" font-size="10" fill="#898781" text-anchor="middle">11/04</text>
+<text x="632.5" y="548" font-size="10" fill="#898781" text-anchor="middle">11/19</text>
 </svg>
