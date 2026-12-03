@@ -21,11 +21,13 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  # ── 시세·차트 수집 + (조건부) 커밋 + Pages 아티팩트 업로드 ────────────────
+  # upload-pages-artifact 와 deploy-pages 를 같은 잡에 붙이면 deploy-pages 가
+  # 업로드 직후 아티팩트 목록을 0건으로 보는 경합이 생긴다
+  # (actions/deploy-pages#451). 업로드는 이 잡, 배포는 needs 로 이어지는
+  # deploy 잡에서 한다.
   quote:
     runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -59,7 +61,34 @@ jobs:
         uses: actions/upload-pages-artifact@v3
         with:
           path: docs
-      - name: Deploy
+
+  # ── 배포: 업로드가 끝난 뒤 별도 잡에서 배포 ──────────────────────────────
+  # 아티팩트 목록 반영이 늦는 경우가 드물게 있으므로 배포만 최대 3회 재시도한다
+  # (업로드는 재시도하지 않는다 — 같은 실행에 아티팩트가 둘이 되어 실패한다).
+  deploy:
+    needs: quote
+    if: ${{ ! inputs.commit_charts }}
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment_retry_2.outputs.page_url || steps.deployment_retry_1.outputs.page_url || steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
         id: deployment
-        if: ${{ ! inputs.commit_charts }}
+        uses: actions/deploy-pages@v4
+        continue-on-error: true
+      - name: Wait before retrying deploy
+        if: steps.deployment.outcome == 'failure'
+        run: sleep 15
+      - name: Deploy to GitHub Pages (retry 1)
+        id: deployment_retry_1
+        if: steps.deployment.outcome == 'failure'
+        uses: actions/deploy-pages@v4
+        continue-on-error: true
+      - name: Wait before retrying deploy (2)
+        if: steps.deployment_retry_1.outcome == 'failure'
+        run: sleep 45
+      - name: Deploy to GitHub Pages (retry 2)
+        id: deployment_retry_2
+        if: steps.deployment_retry_1.outcome == 'failure'
         uses: actions/deploy-pages@v4
