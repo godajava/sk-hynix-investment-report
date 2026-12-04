@@ -1,137 +1,128 @@
 {
- "fetchedAt": "2026-12-04 09:07 KST",
+ "fetchedAt": "2026-12-04 15:53 KST",
  "query": "SK하이닉스 when:7d",
  "source": "Google News RSS",
  "items": [
+  {
+   "title": "지정학 연구하는 SK하이닉스…\"리스크 파악해야 기회 선점\"",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1DTjRuV2g3Y3hEeXJwam5ab19xeHVudVZHOFpId2FQeWM1RG85ZkJmbmQ5SXhiMHJaZEktRnYzVmZsMzVmVWFISUl4c1dldEZSYVhwdUNrZkhGTGszSlZMMFJoTFFZWFEwZ1EtU3p6MjM3SmE0?oc=5",
+   "source": "연합인포맥스",
+   "date": "2026-12-04",
+   "datetime": "2026-12-04 14:22 KST",
+   "signal": {
+    "cls": "down",
+    "label": "악재",
+    "emoji": "🔴"
+   }
+  },
+  {
+   "title": "SK하이닉스, 고삼저수지 하류로 우회방류…관로 23㎞ 매설",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBudEhmSGpacHViWThmTU1VWldwRkRZam1HM2lTcVVjd1E3T2J3X2dCQlg1RjRFYlR5dUNKOWdFS2IwRmhicVZycnFidFN6VTloM3l4a2hQTHNZdmJfVnBiNtIBYEFVX3lxTFBudEhmSGpacHViWThmTU1VWldwRkRZam1HM2lTcVVjd1E3T2J3X2dCQlg1RjRFYlR5dUNKOWdFS2IwRmhicVZycnFidFN6VTloM3l4a2hQTHNZdmJfVnBiNg?oc=5",
+   "source": "연합뉴스",
+   "date": "2026-12-04",
+   "datetime": "2026-12-04 14:21 KST",
+   "signal": {
+    "cls": "flat",
+    "label": "중립",
+    "emoji": "⚪"
+   }
+  },
+  {
+   "title": "삼성전자, 3분기 글로벌 낸드 매출·점유율 1위…SK하이닉스 2위",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1WY19LcXhLSVhhWXhERjlWamRSWkEwRDR3YzB0dGhtRXp1Q2F0MFRrOVhNUHFsTmluT0lMZHAtSFBEckhHa1hjS2FtMjZpSDhocXBFU0VZTVctWFhrRHQ5ek1uQnF0bHRvUnRmV3U1WXRTYU1z?oc=5",
+   "source": "연합인포맥스",
+   "date": "2026-12-04",
+   "datetime": "2026-12-04 14:14 KST",
+   "signal": {
+    "cls": "flat",
+    "label": "중립",
+    "emoji": "⚪"
+   }
+  },
+  {
+   "title": "[특징주] 오픈AI 성장 둔화 우려에 삼성전자·SK하이닉스 하락 전환",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBnQjl6UGlZdmQyZjhKTm9aakxFNVZBTGJXdlFZeXE5NHBudFBuUmlVV2xPSEZYU2xGeFhfMy1tZDZHX3dic0JLcGY0TURhUTJWaXRobFdma1d4eDlG?oc=5",
+   "source": "뉴스핌",
+   "date": "2026-12-04",
+   "datetime": "2026-12-04 14:14 KST",
+   "signal": {
+    "cls": "down",
+    "label": "악재",
+    "emoji": "🔴"
+   }
+  },
+  {
+   "title": "[오전시황] 코스피 2%대 상승… SK하이닉스 시총 1000조 탈환",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9pd1Z0U01CREpEdnlfUlVWNDFaRlhIX0x2eFJjbzBzZkdYSlV6TGF4dXpoM2dFSHpLeGh6WEdzNUpoRHVkclRNRGJHUEJ2MENSTF9ZQmkyeE0zUQ?oc=5",
+   "source": "한국경제",
+   "date": "2026-12-04",
+   "datetime": "2026-12-04 11:42 KST",
+   "signal": {
+    "cls": "up",
+    "label": "호재",
+    "emoji": "🟢"
+   }
+  },
+  {
+   "title": "삼성전자 2000억달러·SK하이닉스 700억달러…수출 1조달러 주역들",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9YTTlFQ3Rjc1BWalBwQlpiMm94aE1yQmxFQ3ZOc3ZhbFo2YzlXWlRaRTZtbzRIdUFSdC1zcmVvaHh4ekNsbmpDWUNHcXp6TDBhNDhXdDF2VGctb2Z6NnV0dkZUcm1FT0xaV2s2Q0VOcTg3d1cyLW9z0gF3QVVfeXFMT1hNOUVDdGNzUFZqUHBCWmIyb3hoTXJCbEVDdk5zdmFsWjZjOVdaVFpFNm1vNEh1QVJ0LXNyZW9oeHh6Q2xuakNZQ0dxenpMMGE0OFd0MXZUZy1vZno2dXR2RlRybUVPTFpXazZDRU5xODd3VzItb3M?oc=5",
+   "source": "스트레이트뉴스",
+   "date": "2026-12-04",
+   "datetime": "2026-12-04 11:31 KST",
+   "signal": {
+    "cls": "flat",
+    "label": "중립",
+    "emoji": "⚪"
+   }
+  },
+  {
+   "title": "하이닉스 140만원 찍고, 삼성전자 21만원 ‘조준’…반도체 투자심리 훈풍",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1nRWIwdGZSMGozdVk2WG45anVYQlQyNEl4ay1xZUlKc3pvZUdUeVd3dWlYMi12cHFfWjFKRF9PS1RaQlJmVkJQNDF3UmVORVVtQnc?oc=5",
+   "source": "매일경제",
+   "date": "2026-12-04",
+   "datetime": "2026-12-04 10:07 KST",
+   "signal": {
+    "cls": "up",
+    "label": "호재",
+    "emoji": "🟢"
+   }
+  },
+  {
+   "title": "SK하이닉스 140만원 돌파…코스피 장 초반 5600선 회복",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5fWjZpckZuUnhtbWVaLXB0OWhLam9qZ2QyNUVrTzFaT2o5UUNmdjdrWWxnY1B1U0JTOFFsZ3BvcUY2LURYdkF0Vm82S2tHZmxaRUxZQmFqczhJRzVrTjd2RHVlcHZpejQyZEE?oc=5",
+   "source": "비즈워치",
+   "date": "2026-12-04",
+   "datetime": "2026-12-04 09:53 KST",
+   "signal": {
+    "cls": "up",
+    "label": "호재",
+    "emoji": "🟢"
+   }
+  },
+  {
+   "title": "[속보]SK하이닉스, 5%대 상승하며 140만원대 회복…22일거래일 만",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBtdFE0d3psZjF4VFR3cTN6dW5UZGxnSFZfWFhaSVJ3UGZrckVsQVpCSGQ5U3RIcW5CSkp2UVc3dG1GTGpwNTNyMkFBZlJJNWpuNmczdHpPa0MzcjFNSXFPVVh3RnlmZUlU0gFuQVVfeXFMUE5qbmpQUXB4b0VDdHNobk42dnc3SHRmZUUxVC00My1KWVhKXzhzSlo0WUxSYTltOURrX0ROemxLVG5YM3I0THFzWlhwSTF5cXgzSXpKTFBwS2VLOExtek16aXBvTThFSkR2UDF3bXc?oc=5",
+   "source": "머니투데이",
+   "date": "2026-12-04",
+   "datetime": "2026-12-04 09:33 KST",
+   "signal": {
+    "cls": "up",
+    "label": "호재",
+    "emoji": "🟢"
+   }
+  },
   {
    "title": "SK하이닉스 바닥 쳤나…컨센서스 변화 살펴보니",
    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9pVFZ2TkZ5d3dUR2k3OXg2NkZEMnFybXo4aThQNFVocXdYd2xJYWcyMDh6Y3NmWWJHY0VYVGNuUERGT05ZaFU2LU5nRjFEbTY3Qk1WREVveHI3QQ?oc=5",
    "source": "한국경제",
    "date": "2026-12-04",
-   "datetime": "2026-12-04 08:12 KST",
+   "datetime": "2026-12-04 07:00 KST",
    "signal": {
     "cls": "flat",
     "label": "중립",
     "emoji": "⚪"
    },
    "summary": "한국경제가 SK하이닉스 주가가 바닥을 쳤는지 증권사 실적 컨센서스 변화를 짚은 기사(12/4 08:12, 제목 기준; 컨센서스 수치는 원문 미확인이라 섹션 04 반영 안 함)."
-  },
-  {
-   "title": "SK하이닉스, 미·일·대만에 ‘AI 메모리 대응’ R&D 거점 마련",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9jMW9iN2ZmUjVHelJONHV5Z2ZINmVxVkhaNVlORkJ1MGt0OE9tRWxCUjVZamJQN2dCTnFXUHZZSjREV2FiUS01SGZ6U0lvTVJYdGxJd1Y2OXhZQdIBX0FVX3lxTE90MW55WGhPS3NUSUpHcWhXUDhEbVA4NjBRTEd5UmdnRDNFSm92QUVnNExrWjZnSGs2bHJWZlo0UWwybE9kU0pIZGpxVVE4SXJpdzlsY3RrQWI4T1YzTF9V?oc=5",
-   "source": "경향신문",
-   "date": "2026-12-03",
-   "datetime": "2026-12-03 20:13 KST",
-   "signal": {
-    "cls": "flat",
-    "label": "중립",
-    "emoji": "⚪"
-   },
-   "summary": "SK하이닉스가 2027년 조직개편에서 미국·일본·대만에 AI 메모리 대응 R&D 거점을 마련했다는 경향신문 기사(12/3 20:13, 제목 기준)."
-  },
-  {
-   "title": "SK하이닉스, 2027년 조직개편·임원인사 단행",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBiMW5vRGM3N0Q3U0lqVlZrNi1xT2VxOFR0c1lrbkl6LXQtYnZjVS1CLXZaX085Uzd1TXNqLUhpUzZ0Y1ZvVkl2cnFMd2tyY1NDaE1qa2RqNjNBNE9fQ2VHWDhOSGl4a0hoRW5sVQ?oc=5",
-   "source": "데이터넷",
-   "date": "2026-12-03",
-   "datetime": "2026-12-03 20:01 KST",
-   "signal": {
-    "cls": "flat",
-    "label": "중립",
-    "emoji": "⚪"
-   },
-   "summary": "SK하이닉스가 2027년 조직개편과 임원 인사를 단행했다는 데이터넷 기사(12/3 20:01, 새 CTO 김종환·美 빅테크 전담 조직 등 연말 인사 소식, 제목 기준)."
-  },
-  {
-   "title": "SK하이닉스 사장단 주식보상 잇따라…김주선 보유주식 16%↑",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBnWXdBQ0xqRURHZ2RjUmRSX2VRaUF6dmlEUUR3dXYzTlFwSWs1QTdSeWZKNk5TZVZXWENvVTBWT0M2S1RDdFRUdmw0R0xqaVJvcUY4cW9QMWJabmNrc0VFaUhZdVo?oc=5",
-   "source": "매일일보",
-   "date": "2026-12-03",
-   "datetime": "2026-12-03 18:18 KST",
-   "signal": {
-    "cls": "flat",
-    "label": "중립",
-    "emoji": "⚪"
-   },
-   "summary": "SK하이닉스 사장단의 주식 보상이 잇따르며 김주선 사장의 보유 주식이 16% 늘었다는 매일일보 기사(12/3 18:18, 제목 기준; 소규모 내부자 지분 변동으로 판정 요인 아님)."
-  },
-  {
-   "title": "SKC, ISC 신임 대표에 이상락 전 SK하이닉스 부사장",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE00TmxlaVFpelJzQ25JVnMxTG1GZFBQRDFxU2E2YnB4dTc2T0lFWUVwbDlyX2ZQYUdXdWVzZkd3TFZpSlBRekVVRmFfTkxmbW1VTEx3NV9XcUQtUnhvZ05qRXZKSEQ2QQ?oc=5",
-   "source": "디일렉",
-   "date": "2026-12-03",
-   "datetime": "2026-12-03 17:39 KST",
-   "signal": {
-    "cls": "flat",
-    "label": "중립",
-    "emoji": "⚪"
-   },
-   "summary": "SKC가 자회사 ISC 신임 대표에 이상락 전 SK하이닉스 부사장을 선임했다는 디일렉 기사(12/3 17:39, 그룹 인사 소식, 제목 기준)."
-  },
-  {
-   "title": "[어바웃C] SK하이닉스, CFO 직책 신설…김우현 역할 커지나",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE01VTViMFk4WDlvSVNMMnM5cENScjNhVnJWLXpwaGw2Si1TWFZqVFNpQ3lEZ2dhaXpPWk9qTzdTZkZSX3I3SFNUdlRmNVNGaEtMYmZ6RnMtdm12MGhILUZPcjhrVlZ5S1ot0gFsQVVfeXFMTXpsR1NON2lseEFCS3BlZGJZZkZnRXVSZUxvWGhRVHZTY1Rqd3Rscm1yZmxKVVRrOVJPcWY2anhQYy1wOHpOT1dtUFZRd21veENrU0ZacGFnc3Uxd3pmTVV4UlJVSm9jZHU3U1pj?oc=5",
-   "source": "블로터",
-   "date": "2026-12-03",
-   "datetime": "2026-12-03 17:31 KST",
-   "signal": {
-    "cls": "flat",
-    "label": "중립",
-    "emoji": "⚪"
-   },
-   "summary": "SK하이닉스가 CFO 직책을 새로 만들어 김우현 사장의 역할이 커질지 짚은 블로터 기사(12/3 17:31, 조직개편 해설, 제목 기준)."
-  },
-  {
-   "title": "김주선 SK하이닉스 사장, 스톡옵션 행사…자사주 459주 취득",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOVmI4Ykl1ZXpYejlwWENTNzlQSlJBZWxkU3g1YjE0MkV5a2hjN0E1OW5jZTJBYWxkN2hYbEQzazh4NDZHbGJoVHBxc0w3bDBUY2xaZG9HR0VkUkFkdk9UaTU4dzE3SnRoTm5SOTNFTHgyYnlwMEFoNU9LQ0hhak56blpoVWsyUQ?oc=5",
-   "source": "글로벌이코노믹",
-   "date": "2026-12-03",
-   "datetime": "2026-12-03 17:19 KST",
-   "signal": {
-    "cls": "flat",
-    "label": "중립",
-    "emoji": "⚪"
-   },
-   "summary": "김주선 SK하이닉스 사장이 스톡옵션을 행사해 자사주 459주를 취득했다는 글로벌이코노믹 기사(12/3 17:19, 공시 기반 소규모 내부자 거래, 제목 기준)."
-  },
-  {
-   "title": "SK하이닉스 CTO에 김종환… ‘HBM 신화’ 주역 전면 배치",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE05amcza2k3dk8xbUFfaUVhODVKR2F1OGJrakt6VlV6ekFOT1VKNzcwS3lxMGg5VFU1V2lUd2xjc3BmSUlSS1B4V1dBOG44SHppS09HaWV3?oc=5",
-   "source": "매일경제",
-   "date": "2026-12-03",
-   "datetime": "2026-12-03 16:45 KST",
-   "signal": {
-    "cls": "flat",
-    "label": "중립",
-    "emoji": "⚪"
-   },
-   "summary": "SK하이닉스 새 CTO에 ‘HBM 신화’ 주역인 김종환 부사장이 전면 배치됐다는 매일경제 기사(12/3 16:45, 제목 기준)."
-  },
-  {
-   "title": "SK하이닉스, 美 빅테크 전담조직 신설…맞춤형 AI메모리 시장 선도",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4zQjNxZmZhRlhCb3NzbS1qdDV2T3puSTJZaUxwckctb2RCVWU0VGg2enhPell1X0R5c0lYWmo4ZkFBakgxQmVZbGw3LUpvcEVEem1hQXpRMGNfXzNVTFdwOHI4N0xpa2FUS1JVZg?oc=5",
-   "source": "프라임경제",
-   "date": "2026-12-03",
-   "datetime": "2026-12-03 16:27 KST",
-   "signal": {
-    "cls": "flat",
-    "label": "중립",
-    "emoji": "⚪"
-   },
-   "summary": "SK하이닉스가 美 빅테크 전담 조직을 신설해 맞춤형 AI 메모리 시장을 이끈다는 프라임경제 기사(12/3 16:27, 조직개편 소식, 제목 기준)."
-  },
-  {
-   "title": "SK하이닉스, 美 빅테크와 AI 메모리 공동개발 강화",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBrLVZUdUtBZGFENlVaZXFKNHVCaTRZM0ItNU5fSks1a1JqQ2Jxem9kSG41MnNWdjFTMGYwWmRnQWhxMi1ZbUhuUXlHa0dEYUZSNm5LVG14QlRHa3d5YVhMRmp4c0g?oc=5",
-   "source": "매일일보",
-   "date": "2026-12-03",
-   "datetime": "2026-12-03 16:21 KST",
-   "signal": {
-    "cls": "flat",
-    "label": "중립",
-    "emoji": "⚪"
-   },
-   "summary": "SK하이닉스가 美 빅테크와 AI 메모리 공동 개발을 강화하는 조직을 꾸렸다는 매일일보 기사(12/3 16:21, 제목 기준)."
   }
  ]
 }
