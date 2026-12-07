@@ -1,8 +1,104 @@
 {
- "fetchedAt": "2026-12-07 09:07 KST",
+ "fetchedAt": "2026-12-07 15:53 KST",
  "query": "SK하이닉스 when:7d",
  "source": "Google News RSS",
  "items": [
+  {
+   "title": "SK하이닉스, 美·日·대만 기술거점 재편…AI 메모리 '공동개발' 승부수",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9tU3JCdndPN0d3aE1HYzZsX3laRlNGNGJIVFlZbmp0Nzg2SGNYeXhCRTNrMER2VFlJUXpVQ1AzdkJHdWdjeWFRNjBHWmdSLVBvQ2xINUpfZHNISHJkTy1hSUFZWF91S0lw?oc=5",
+   "source": "녹색경제신문",
+   "date": "2026-12-07",
+   "datetime": "2026-12-07 13:35 KST",
+   "signal": {
+    "cls": "flat",
+    "label": "중립",
+    "emoji": "⚪"
+   }
+  },
+  {
+   "title": "SK하이닉스·TSMC, 엔비디아 의존도 줄이기 나서…매출 20% 집중 부담",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBIUkMxMFRmMTd4bUl0M2k4cm4xUlJWQVJMYThyenFQZDh4U3E3VXVPODFkUjNWUVFyN3ctbF90TmV0M0pPQ2hZNlBsNGMyQnVXc1cyb1VDRmN5Zm90NktZSlgwalM5UzhOR0E?oc=5",
+   "source": "AI타임스",
+   "date": "2026-12-07",
+   "datetime": "2026-12-07 12:48 KST",
+   "signal": {
+    "cls": "flat",
+    "label": "중립",
+    "emoji": "⚪"
+   }
+  },
+  {
+   "title": "전남광주, 삼성·SK하이닉스 전 임원 영입… 반도체 투자·기술정책 맡겨",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBZRmZxNjRhU3J2THl4cE9jaU5QbjRoTzl5Yld4bUhOOTYwS3YzMWRfdXRtX0ZLNmlvay10cC1QVWhvTEcxdlVnY3ZBMENDcXUzZm5ydU8zVklWUXVDcmpTckkwb1RrVlhnd0E?oc=5",
+   "source": "천지일보",
+   "date": "2026-12-07",
+   "datetime": "2026-12-07 12:11 KST",
+   "signal": {
+    "cls": "flat",
+    "label": "중립",
+    "emoji": "⚪"
+   }
+  },
+  {
+   "title": "SK하이닉스 손자회사 솔리다임, 美 뉴욕 공장 건설 계획 철회",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFAxMk9veDI0NG1LVnF6SmFTUVlwWXNEQ0tsel9kaXU5R1hlQ2x1XzZYRnBna3dRcThmeTBHRlVuTHN5am5VYWVqek5MWmxyOW9tb3E4N2I1M1VZaXdjeUFnVTk2LVktdw?oc=5",
+   "source": "디일렉",
+   "date": "2026-12-07",
+   "datetime": "2026-12-07 11:27 KST",
+   "signal": {
+    "cls": "flat",
+    "label": "중립",
+    "emoji": "⚪"
+   }
+  },
+  {
+   "title": "[특징주] 삼성전자·SK하이닉스, 美 반도체주 급락 여파.. '혼조세'",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQdjVnb2k5aUFlVmNvajdlRXVzc2ZKN3FzUXhLenZzM2ItQk9Dakd6TVVOUXQ2VkFxUU1tbU15cHpFNzVHMEhTTU8wOEFFdmxUZ3BOMVVsaXgwWGNMQ2dXR0hydU9lVUMwMWpnYzBrY01XTHpjNy1oZDFWWFJRZGNXcHEyczg?oc=5",
+   "source": "글로벌이코노믹",
+   "date": "2026-12-07",
+   "datetime": "2026-12-07 09:59 KST",
+   "signal": {
+    "cls": "down",
+    "label": "악재",
+    "emoji": "🔴"
+   }
+  },
+  {
+   "title": "삼성·SK하이닉스 HBM 완판 행진 속 '전력 99% 절감' 칩의 도전…AI 반도체 판도 바뀌나",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQamJUdy1rTHBYRVMxTXJQR2FidDZ6bmFFMDhOS09VeDBxd0lOeDFqbWZRS2Mwam1KUjlqdmdWUkxla1dDeXU2TndNUGJ5QTREOXVLRnpuMFNldHdvQXEwQ3gyemZlazVOV3haTTBVUUptY1dXN0c2a0VkazFkRzdqX09B?oc=5",
+   "source": "글로벌이코노믹",
+   "date": "2026-12-07",
+   "datetime": "2026-12-07 09:40 KST",
+   "signal": {
+    "cls": "up",
+    "label": "호재",
+    "emoji": "🟢"
+   }
+  },
+  {
+   "title": "[핀셋+] [SK하이닉스] 재고 20조 육박…창고보다 생산라인서 늘어",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE54YmpRelhDSzZDc0R6aHlEVTFtOEQ2MFZnRXBST2pQYzhhbHI2YTQ1ajJrNlpfUHdEU0FycnBza2IydnY0Q01nUF9WTlRxS0U?oc=5",
+   "source": "딜사이트",
+   "date": "2026-12-07",
+   "datetime": "2026-12-07 08:00 KST",
+   "signal": {
+    "cls": "flat",
+    "label": "중립",
+    "emoji": "⚪"
+   }
+  },
+  {
+   "title": "반도체 호황 끝나면 SK하이닉스도 끝일까…이미 확보한 ‘50%’에 쏠리는 눈",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5zeURiTWxicEZkNjFGMXRxT0R4b0V1UmNmNnlTX0E4NURjczZlZVhINzREN3pTZS1lWTVkNWNQUFN4OWJPb3pKQ2hTNUEtUlBMOHVqX0NDSm5XZlpUdE1LaW1LOFdxTEYtdTB5WQ?oc=5",
+   "source": "데일리25",
+   "date": "2026-12-07",
+   "datetime": "2026-12-07 06:10 KST",
+   "signal": {
+    "cls": "flat",
+    "label": "중립",
+    "emoji": "⚪"
+   }
+  },
   {
    "title": "\"소부장 협력 중요해진다\"…SK하이닉스, 日 조직 강화 배경은?",
    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE84NGw0T0JRcnBDbU1KRk0zbmRvaXo4cjFpTjVqZXlpalVvTG50VjNlYUt6ZnI2ZHFQa2xab1E1b0FtNG02TVhBUU9tVzB5S3JQYXIteXMyQzJuODNYMGJOQdIBeEFVX3lxTE8wYUZpTDk3ckVhajg4RjdzTGlIYk8wZkRaMmxQdHc2OTNnNkNKTXBZTi1oMlNVZUI3bXd1RDdMRUNJcVRiQm5Ib1RwMFZkZzloSGwwN2R6MGo3SFVCNUlqb0h0dmF4QzBBcUZhcEtTaWZWVEFFMV9WZg?oc=5",
@@ -28,110 +124,6 @@
     "emoji": "⚪"
    },
    "summary": "SK하이닉스 매출에서 HBM 비중이 70%로 편중됐다는 추산 속에 14개 고객사와 장기계약을 추진하는 배경을 다룬 글로벌이코노믹 기사(12/7 03:05, 제목 기준, 수치는 원문 미확인)."
-  },
-  {
-   "title": "SK하이닉스, 엔비디아 의존도 낮춘다…HBM 고객 다변화 속도",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNajBGT1FFVFE0SWRLWXhhMnVzdEoxRlBjMExLbk9IWWVYX1M4MHUwTGRyMWd1ZTdYblJsV2hKX0FRUkRSZTRKcGxlcUY2WlR2TlhidUpqcnpRQjI1bmgzNUNhNk9RdXRSY1Zvb09lcE5pVWN1LXJDYXlVb3d3bGJOTjN3?oc=5",
-   "source": "글로벌이코노믹",
-   "date": "2026-12-07",
-   "datetime": "2026-12-07 01:00 KST",
-   "signal": {
-    "cls": "flat",
-    "label": "중립",
-    "emoji": "⚪"
-   },
-   "summary": "SK하이닉스가 HBM 고객을 다변화해 엔비디아 의존도를 낮추고 있다는 글로벌이코노믹 기사(12/7 01:00, 제목 기준)."
-  },
-  {
-   "title": "SK하이닉스, 24GB LPDDR5X 내년 생산 중단",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBuV29ReFgxeXNMeXZRMEZERXRGTzVzSENncE1JWktpMWoyUURwbnYwb1JoSkNxZ2hwTWhOYTNad1BtNXYzRHdzVllvRkRUQQ?oc=5",
-   "source": "전자신문",
-   "date": "2026-12-06",
-   "datetime": "2026-12-06 18:46 KST",
-   "signal": {
-    "cls": "down",
-    "label": "악재",
-    "emoji": "🔴"
-   },
-   "summary": "SK하이닉스가 24GB LPDDR5X 제품을 내년 생산 중단한다는 전자신문 기사(12/6 18:46, 제목 기준; 제품 포트폴리오 조정으로 해석되나 원문 미확인)."
-  },
-  {
-   "title": "삼성전자·SK하이닉스, AI 메모리 집중…中 구형 D램 시장 공략",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNMzU3NWItaEpucTQ4UWNuVzlTWHBWVUYwYlVpNkU5TjM0dzRGT0ZDWFVqczZXa3Y1YkVRVk5NRU83a2F4X3FvNklRdmJFeGs0REg2bmhEcVFmZFNrMnphTlQxaXJzRWl1ZXdKVUpqUkRjTEhrTTJxRTZQTFVqN3A0MTl0Y2g?oc=5",
-   "source": "글로벌이코노믹",
-   "date": "2026-12-06",
-   "datetime": "2026-12-06 11:08 KST",
-   "signal": {
-    "cls": "flat",
-    "label": "중립",
-    "emoji": "⚪"
-   },
-   "summary": "삼성전자·SK하이닉스가 AI 메모리에 집중하는 사이 중국 업체가 구형 D램 시장을 공략한다는 글로벌이코노믹 기사(12/6 11:08, 제목 기준; 경쟁 구도 참고)."
-  },
-  {
-   "title": "5년 만에 주가 10배 뛴 SK하이닉스, 왜 수익 배수는 반도체 평균 3분의 1에 멈췄나",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPZDRCNGNvOVhJQlRnN0lfbzdjSXlwQmVxMUJtRWM0MlZXTkVLR2M4dWxRRWltNmZhbFczM0xVLWNMdlpEZmRqY2pNbi1uLTBLZWJYZ1YtN0tfeVRpdmFtZmhBdFBNZEtCUFdhQ01lZkNMSndaTW0zcjRfVE9nb2ZSRHNn?oc=5",
-   "source": "글로벌이코노믹",
-   "date": "2026-12-06",
-   "datetime": "2026-12-06 09:24 KST",
-   "signal": {
-    "cls": "flat",
-    "label": "중립",
-    "emoji": "⚪"
-   },
-   "summary": "5년 새 주가가 10배 오른 SK하이닉스의 주가수익배수(PER)가 반도체 평균의 3분의 1 수준에 머무는 이유를 분석한 글로벌이코노믹 기사(12/6 09:24, 제목 기준)."
-  },
-  {
-   "title": "SK하이닉스, 美 이어 일본 조직도 격상…AI 메모리 현지 협력 강화",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAyWUFXb3pwcExtSEV2Q3NGVEt1dW82d08wM2oyVFVLMGk4NXBOMWJBcjU3U245aUVqWXBFRFE0MUVxdXFCeXRNbk5LMTIyNHJ3aVNiVVl2ZndURUktdzA4MEVOcFE?oc=5",
-   "source": "서울경제TV",
-   "date": "2026-12-06",
-   "datetime": "2026-12-06 09:19 KST",
-   "signal": {
-    "cls": "flat",
-    "label": "중립",
-    "emoji": "⚪"
-   },
-   "summary": "SK하이닉스가 미국에 이어 일본 조직도 격상해 AI 메모리 현지 협력을 강화한다는 서울경제TV 기사(12/6 09:19, 조직개편 소식, 제목 기준)."
-  },
-  {
-   "title": "다시 돌아온 AI 우려…SK하이닉스 주가, 자사주 매입이 떠받칠까",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9JdXdOQm5mSVRwTDR6b3pjZFZiQjVENTl0cXF1bjNBeVBrdXNXcmVzMjVaUFZORU9BQU1Yamh0RW54Mmk4M0NHaHYxRXBleVBPQVpRSW01NXh2WUE5ZXRzMFZGcERyVzRNMlI0a1lVU08?oc=5",
-   "source": "연합인포맥스",
-   "date": "2026-12-06",
-   "datetime": "2026-12-06 08:55 KST",
-   "signal": {
-    "cls": "up",
-    "label": "호재",
-    "emoji": "🟢"
-   },
-   "summary": "오픈AI 매출 쇼크로 AI 우려가 다시 부각된 가운데 SK하이닉스 주가를 자사주 매입이 받칠 수 있을지 짚은 연합인포맥스 기사(12/6 08:55, 제목 기준)."
-  },
-  {
-   "title": "양쯔메모리, 내년 4분기 웨이퍼 생산 SK하이닉스 추월 전망",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQTUdhT0s3Wm9sWWFGQ0pQM3BBcE0yaG1xWmVNYzhJVHFMWkYtdjMtRGhFXzZuaEt0cy00MjlHLTFZOHlxdTViQW1jQUlFZ2xPZmVqQmVXUmlsS2R3UE5OdlFpdGg5Zm11ZXVBbV9CYVRzLWZnTC15UHplTGhBUGotOHl3?oc=5",
-   "source": "글로벌이코노믹",
-   "date": "2026-12-06",
-   "datetime": "2026-12-06 06:52 KST",
-   "signal": {
-    "cls": "flat",
-    "label": "중립",
-    "emoji": "⚪"
-   },
-   "summary": "중국 양쯔메모리(YMTC)가 내년 4분기 웨이퍼 생산량에서 SK하이닉스를 추월할 것이라는 전망을 전한 글로벌이코노믹 기사(12/6 06:52, 낸드 경쟁 관련, 제목 기준·출처 전망 원문 미확인)."
-  },
-  {
-   "title": "\"SK하이닉스, 美 60조원 낸드 공장 계획 철회\"",
-   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5XMXlQREphcF83WjhncHRrTElpeFloTkYzZUs3LUpNNHdKejlVSGhUaWdiUjJ0U203dmZUYWN0bVd3dkR4YmpqbzJoTQ?oc=5",
-   "source": "아이뉴스24",
-   "date": "2026-12-05",
-   "datetime": "2026-12-05 19:59 KST",
-   "signal": {
-    "cls": "flat",
-    "label": "중립",
-    "emoji": "⚪"
-   },
-   "summary": "SK하이닉스가 미국에 계획했던 약 60조원 규모 낸드 공장 계획을 철회했다는 아이뉴스24 기사(12/5 19:59, 제목 기준·원문 미확인; 美 증시에서는 샌디스크 반사 수혜로 해석, 투자비 부담 축소 측면도 있어 마감 재평가 참고)."
   }
  ]
 }
