@@ -1,133 +1,127 @@
 {
- "fetchedAt": "2026-12-05 00:53 KST",
+ "fetchedAt": "2026-12-07 09:07 KST",
  "query": "SK하이닉스 when:7d",
  "source": "Google News RSS",
  "items": [
   {
-   "title": "\"SK하이닉스, 美뉴욕주 60조원 규모 낸드 공장 계획 철회\"(종합)",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBmWU54NmV5YURFNTJtNWJqYWJTcnZ4SHB6MFVReHR6VnFpSGhVYl9WLWhFODc3LVZ3bXFVOHBKUkVNSl85ekRmZjltb2Y2aUlUMlQyaWlIOHZwZTTSAWBBVV95cUxPUzZob3hYeGpZakdBUDJtclNscGNvUHRTZjZPRmJ1TkhXbWowc1BfRi1pNjViVDdfNjJSWHc0Nnh2OUk1eTdaazV3bFFUb0NIVXZBRmZsdlotOVc3VC1nREk?oc=5",
-   "source": "연합뉴스",
+   "title": "\"소부장 협력 중요해진다\"…SK하이닉스, 日 조직 강화 배경은?",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE84NGw0T0JRcnBDbU1KRk0zbmRvaXo4cjFpTjVqZXlpalVvTG50VjNlYUt6ZnI2ZHFQa2xab1E1b0FtNG02TVhBUU9tVzB5S3JQYXIteXMyQzJuODNYMGJOQdIBeEFVX3lxTE8wYUZpTDk3ckVhajg4RjdzTGlIYk8wZkRaMmxQdHc2OTNnNkNKTXBZTi1oMlNVZUI3bXd1RDdMRUNJcVRiQm5Ib1RwMFZkZzloSGwwN2R6MGo3SFVCNUlqb0h0dmF4QzBBcUZhcEtTaWZWVEFFMV9WZg?oc=5",
+   "source": "뉴시스",
+   "date": "2026-12-07",
+   "datetime": "2026-12-07 05:00 KST",
+   "signal": {
+    "cls": "flat",
+    "label": "중립",
+    "emoji": "⚪"
+   }
+  },
+  {
+   "title": "SK하이닉스, 고대역폭메모리 70% 편중 추산에 14개사 장기계약 꺼낸 속사정",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOWlpxcVRlZ04tOW8wMV94cmkyQ3k1RWp6VnpHaHhMRG4xM3lJVVV4N0tNZVVyZ1Q0eklvcWZWTHc0bjlpU0xMSU1SWWl3Qmc1cDNsZ3o0eVZqemk5MG1hUFNfaEYySXROUGVjdjZLSzVkQnBPdlNIUXAyVVZPR0hmZjRn?oc=5",
+   "source": "글로벌이코노믹",
+   "date": "2026-12-07",
+   "datetime": "2026-12-07 03:05 KST",
+   "signal": {
+    "cls": "flat",
+    "label": "중립",
+    "emoji": "⚪"
+   }
+  },
+  {
+   "title": "SK하이닉스, 엔비디아 의존도 낮춘다…HBM 고객 다변화 속도",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNajBGT1FFVFE0SWRLWXhhMnVzdEoxRlBjMExLbk9IWWVYX1M4MHUwTGRyMWd1ZTdYblJsV2hKX0FRUkRSZTRKcGxlcUY2WlR2TlhidUpqcnpRQjI1bmgzNUNhNk9RdXRSY1Zvb09lcE5pVWN1LXJDYXlVb3d3bGJOTjN3?oc=5",
+   "source": "글로벌이코노믹",
+   "date": "2026-12-07",
+   "datetime": "2026-12-07 01:00 KST",
+   "signal": {
+    "cls": "flat",
+    "label": "중립",
+    "emoji": "⚪"
+   }
+  },
+  {
+   "title": "SK하이닉스, 24GB LPDDR5X 내년 생산 중단",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBuV29ReFgxeXNMeXZRMEZERXRGTzVzSENncE1JWktpMWoyUURwbnYwb1JoSkNxZ2hwTWhOYTNad1BtNXYzRHdzVllvRkRUQQ?oc=5",
+   "source": "전자신문",
+   "date": "2026-12-06",
+   "datetime": "2026-12-06 18:46 KST",
+   "signal": {
+    "cls": "down",
+    "label": "악재",
+    "emoji": "🔴"
+   }
+  },
+  {
+   "title": "삼성전자·SK하이닉스, AI 메모리 집중…中 구형 D램 시장 공략",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNMzU3NWItaEpucTQ4UWNuVzlTWHBWVUYwYlVpNkU5TjM0dzRGT0ZDWFVqczZXa3Y1YkVRVk5NRU83a2F4X3FvNklRdmJFeGs0REg2bmhEcVFmZFNrMnphTlQxaXJzRWl1ZXdKVUpqUkRjTEhrTTJxRTZQTFVqN3A0MTl0Y2g?oc=5",
+   "source": "글로벌이코노믹",
+   "date": "2026-12-06",
+   "datetime": "2026-12-06 11:08 KST",
+   "signal": {
+    "cls": "flat",
+    "label": "중립",
+    "emoji": "⚪"
+   }
+  },
+  {
+   "title": "5년 만에 주가 10배 뛴 SK하이닉스, 왜 수익 배수는 반도체 평균 3분의 1에 멈췄나",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPZDRCNGNvOVhJQlRnN0lfbzdjSXlwQmVxMUJtRWM0MlZXTkVLR2M4dWxRRWltNmZhbFczM0xVLWNMdlpEZmRqY2pNbi1uLTBLZWJYZ1YtN0tfeVRpdmFtZmhBdFBNZEtCUFdhQ01lZkNMSndaTW0zcjRfVE9nb2ZSRHNn?oc=5",
+   "source": "글로벌이코노믹",
+   "date": "2026-12-06",
+   "datetime": "2026-12-06 09:24 KST",
+   "signal": {
+    "cls": "flat",
+    "label": "중립",
+    "emoji": "⚪"
+   }
+  },
+  {
+   "title": "SK하이닉스, 美 이어 일본 조직도 격상…AI 메모리 현지 협력 강화",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAyWUFXb3pwcExtSEV2Q3NGVEt1dW82d08wM2oyVFVLMGk4NXBOMWJBcjU3U245aUVqWXBFRFE0MUVxdXFCeXRNbk5LMTIyNHJ3aVNiVVl2ZndURUktdzA4MEVOcFE?oc=5",
+   "source": "서울경제TV",
+   "date": "2026-12-06",
+   "datetime": "2026-12-06 09:19 KST",
+   "signal": {
+    "cls": "flat",
+    "label": "중립",
+    "emoji": "⚪"
+   }
+  },
+  {
+   "title": "다시 돌아온 AI 우려…SK하이닉스 주가, 자사주 매입이 떠받칠까",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9JdXdOQm5mSVRwTDR6b3pjZFZiQjVENTl0cXF1bjNBeVBrdXNXcmVzMjVaUFZORU9BQU1Yamh0RW54Mmk4M0NHaHYxRXBleVBPQVpRSW01NXh2WUE5ZXRzMFZGcERyVzRNMlI0a1lVU08?oc=5",
+   "source": "연합인포맥스",
+   "date": "2026-12-06",
+   "datetime": "2026-12-06 08:55 KST",
+   "signal": {
+    "cls": "up",
+    "label": "호재",
+    "emoji": "🟢"
+   }
+  },
+  {
+   "title": "양쯔메모리, 내년 4분기 웨이퍼 생산 SK하이닉스 추월 전망",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQTUdhT0s3Wm9sWWFGQ0pQM3BBcE0yaG1xWmVNYzhJVHFMWkYtdjMtRGhFXzZuaEt0cy00MjlHLTFZOHlxdTViQW1jQUlFZ2xPZmVqQmVXUmlsS2R3UE5OdlFpdGg5Zm11ZXVBbV9CYVRzLWZnTC15UHplTGhBUGotOHl3?oc=5",
+   "source": "글로벌이코노믹",
+   "date": "2026-12-06",
+   "datetime": "2026-12-06 06:52 KST",
+   "signal": {
+    "cls": "flat",
+    "label": "중립",
+    "emoji": "⚪"
+   }
+  },
+  {
+   "title": "\"SK하이닉스, 美 60조원 낸드 공장 계획 철회\"",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5XMXlQREphcF83WjhncHRrTElpeFloTkYzZUs3LUpNNHdKejlVSGhUaWdiUjJ0U203dmZUYWN0bVd3dkR4YmpqbzJoTQ?oc=5",
+   "source": "아이뉴스24",
    "date": "2026-12-05",
-   "datetime": "2026-12-05 00:23 KST",
+   "datetime": "2026-12-05 19:59 KST",
    "signal": {
     "cls": "flat",
     "label": "중립",
     "emoji": "⚪"
    }
-  },
-  {
-   "title": "SK하이닉스 美 뉴욕주 공장 철회 왜?…ADR 주가 5%대 하락",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0zRWpYakZtOWZLeVoxOFE0S09fbm1LdkRUMHFsODFwWVNIaFZadGlKNkhxcnNUT2Z4VEcySDVaWEFUQlFfS0stYjU0aFlGUW5xWUFxVzcxQjVJdw?oc=5",
-   "source": "한국경제",
-   "date": "2026-12-04",
-   "datetime": "2026-12-04 23:42 KST",
-   "signal": {
-    "cls": "down",
-    "label": "악재",
-    "emoji": "🔴"
-   }
-  },
-  {
-   "title": "SK하이닉스 주가가 오늘 급락한 이유는?",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA1akMxUGcxRWtuSVFSRjlDVHdhV1pDMEs4VnVyRWdaN2VQZVdPYmlaZUkwQUJCN3FmZnlQUzgzWnJvY3RvRnRIU3NZc2ZPVkFnN3p0elctbnBTRHVIYkpxLTdLMWFwYnpfSkNYcDB0TndKaHByU1RB?oc=5",
-   "source": "Investing.com 한국어",
-   "date": "2026-12-04",
-   "datetime": "2026-12-04 19:38 KST",
-   "signal": {
-    "cls": "down",
-    "label": "악재",
-    "emoji": "🔴"
-   }
-  },
-  {
-   "title": "SK하이닉스 강진수 부사장, ‘무역의 날 기념식’서 금탑산업훈장 수훈… 해외 생산 기반 확보해 대한민국 수출 경쟁력 강화",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE0wUm5iNy1SOXIycWFDMzhmeWNkTGRKUzNYZFJ5dFktcEc5WGNsbl9iNXRxTEc0bVNYNTE0SlZuVkh3bjlnTWZUOFlzLVJNdXkyM1RJZQ?oc=5",
-   "source": "SK hynix",
-   "date": "2026-12-04",
-   "datetime": "2026-12-04 16:59 KST",
-   "signal": {
-    "cls": "up",
-    "label": "호재",
-    "emoji": "🟢"
-   }
-  },
-  {
-   "title": "[인사]SK하이닉스",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE02NHlfdF9KcG5zVWVYOTBYeGFKc29mSHdVMER5blR2WWNsMFljZy00bndqQ0VZLXl1OXVyMXNDbmd1TDJZZVBnNjgtaGNKWGJyall3TkFkUHI0M2V4VHIyTUVicTk3d3ctR2FN0gFwQVVfeXFMTWlhR2F6Sk9TVGQwSk5nWXc3cFkwYWtjZ19jenhFTVZDQWQ1c0xnSTBiRk1NNHl0RjRUVTctVzA0ZWQ0dUppWWF1RzFiamdpcnQzTWdlOUhfbW85MGpWQ0U2bnNHbXNOb2hrMm5rOTloWA?oc=5",
-   "source": "머니투데이",
-   "date": "2026-12-04",
-   "datetime": "2026-12-04 15:31 KST",
-   "signal": {
-    "cls": "flat",
-    "label": "중립",
-    "emoji": "⚪"
-   },
-   "summary": "SK하이닉스 인사 소식을 전한 연합뉴스 안내(제목 기준, 세부 내용 확인 불가)."
-  },
-  {
-   "title": "지정학 연구하는 SK하이닉스…\"리스크 파악해야 기회 선점\"",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1DTjRuV2g3Y3hEeXJwam5ab19xeHVudVZHOFpId2FQeWM1RG85ZkJmbmQ5SXhiMHJaZEktRnYzVmZsMzVmVWFISUl4c1dldEZSYVhwdUNrZkhGTGszSlZMMFJoTFFZWFEwZ1EtU3p6MjM3SmE0?oc=5",
-   "source": "연합인포맥스",
-   "date": "2026-12-04",
-   "datetime": "2026-12-04 14:22 KST",
-   "signal": {
-    "cls": "down",
-    "label": "악재",
-    "emoji": "🔴"
-   },
-   "summary": "SK하이닉스가 지정학 리스크를 연구하는 조직을 두고 “리스크를 파악해야 기회를 선점한다”는 방침을 밝혔다는 연합인포맥스 기사(12/4 14:22, 제목 기준)."
-  },
-  {
-   "title": "SK하이닉스, 고삼저수지 하류로 우회방류…관로 23㎞ 매설",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBudEhmSGpacHViWThmTU1VWldwRkRZam1HM2lTcVVjd1E3T2J3X2dCQlg1RjRFYlR5dUNKOWdFS2IwRmhicVZycnFidFN6VTloM3l4a2hQTHNZdmJfVnBiNtIBYEFVX3lxTFBudEhmSGpacHViWThmTU1VWldwRkRZam1HM2lTcVVjd1E3T2J3X2dCQlg1RjRFYlR5dUNKOWdFS2IwRmhicVZycnFidFN6VTloM3l4a2hQTHNZdmJfVnBiNg?oc=5",
-   "source": "연합뉴스",
-   "date": "2026-12-04",
-   "datetime": "2026-12-04 14:21 KST",
-   "signal": {
-    "cls": "flat",
-    "label": "중립",
-    "emoji": "⚪"
-   },
-   "summary": "SK하이닉스가 용인 반도체 클러스터 방류수를 고삼저수지 하류로 우회 방류하기 위해 관로 23㎞를 매설한다는 연합뉴스 기사(12/4 14:21, 제목 기준; 인프라 소식으로 판정 요인 아님)."
-  },
-  {
-   "title": "삼성전자, 3분기 글로벌 낸드 매출·점유율 1위…SK하이닉스 2위",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5nMHhEOHRDU3E1RVFUbG53V1pKUzM3VzlXV1ZYamR2Qnh2RzV2TVc4ZWxESEh1WUhiQ3F6bUhZaHNPX2JnYzg3Zk5JaVp0SUwzVlZ4SFMxaF9hUnhodk5jYVhWc3VyTDNoR0JTd3BTLWQ?oc=5",
-   "source": "연합인포맥스",
-   "date": "2026-12-04",
-   "datetime": "2026-12-04 14:10 KST",
-   "signal": {
-    "cls": "flat",
-    "label": "중립",
-    "emoji": "⚪"
-   },
-   "summary": "3분기 글로벌 낸드 시장에서 삼성전자가 매출·점유율 1위, SK하이닉스가 2위를 기록했다는 연합인포맥스 기사(12/4 14:14, 조사기관 집계 인용, 수치는 원문 미확인)."
-  },
-  {
-   "title": "[오전시황] 코스피 2%대 상승… SK하이닉스 시총 1000조 탈환",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9pd1Z0U01CREpEdnlfUlVWNDFaRlhIX0x2eFJjbzBzZkdYSlV6TGF4dXpoM2dFSHpLeGh6WEdzNUpoRHVkclRNRGJHUEJ2MENSTF9ZQmkyeE0zUQ?oc=5",
-   "source": "한국경제",
-   "date": "2026-12-04",
-   "datetime": "2026-12-04 11:42 KST",
-   "signal": {
-    "cls": "up",
-    "label": "호재",
-    "emoji": "🟢"
-   },
-   "summary": "오전 코스피가 2%대 오르고 SK하이닉스가 시가총액 1,000조원을 회복했다는 한국경제 오전 시황(12/4 11:42, 장중 시점; 이후 급반락해 코스피 -5.01%·SK하이닉스 -6.28% 마감)."
-  },
-  {
-   "title": "하이닉스 140만원 찍고, 삼성전자 21만원 ‘조준’…반도체 투자심리 훈풍",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1nRWIwdGZSMGozdVk2WG45anVYQlQyNEl4ay1xZUlKc3pvZUdUeVd3dWlYMi12cHFfWjFKRF9PS1RaQlJmVkJQNDF3UmVORVVtQnc?oc=5",
-   "source": "매일경제",
-   "date": "2026-12-04",
-   "datetime": "2026-12-04 10:07 KST",
-   "signal": {
-    "cls": "up",
-    "label": "호재",
-    "emoji": "🟢"
-   },
-   "summary": "SK하이닉스가 140만원을 찍고 삼성전자가 21만원을 넘보는 등 반도체 투자심리가 살아났다는 매일경제 기사(12/4 10:07, 장중 시점; 이후 오픈AI 보도와 외국인 매도로 급반락)."
   }
  ]
 }
