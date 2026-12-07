@@ -1,8 +1,116 @@
 {
- "fetchedAt": "2026-12-07 15:53 KST",
+ "fetchedAt": "2026-12-08 05:42 KST",
  "query": "SK하이닉스 when:7d",
  "source": "Google News RSS",
  "items": [
+  {
+   "title": "마이크론 목표가 42%낮춘 번스타인…삼성·SK하이닉스와 달라진 운명?",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5GMDd4OVgxTWR1V0JQVjFzbE96QjZ6REQyRlV0MTFkNVpmeG4wa1RJRks2YW1mbWFNdlBITGxrZUhVek45dk9TR2M2di02eDZVNDZaTDdkUHUtZw?oc=5",
+   "source": "한국경제",
+   "date": "2026-12-07",
+   "datetime": "2026-12-07 23:47 KST",
+   "signal": {
+    "cls": "flat",
+    "label": "중립",
+    "emoji": "⚪"
+   }
+  },
+  {
+   "title": "뱅크오브아메리카 \"2030년 메모리 매출 2774조 원\"…SK하이닉스 최선호주 꼽은 이유",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQUG8yNUhMb21zbjBQV1lsX3VPYjE2aUVqRGZST0hNanNMZEJMaC1Sb003OTI4TlczbGlVUzlCTUZUQlNmRDlFT0dHUGh0bUo4ZGFBWm8xR3pTaU1CU01RckZ0bGdMTGNrc245Um41Ym5XLW10SWJudDZUT1FuSDhDUXlR?oc=5",
+   "source": "글로벌이코노믹",
+   "date": "2026-12-07",
+   "datetime": "2026-12-07 18:39 KST",
+   "signal": {
+    "cls": "up",
+    "label": "호재",
+    "emoji": "🟢"
+   }
+  },
+  {
+   "title": "美 59조 낸드 팹 접은 SK하이닉스…‘日 키옥시아 카드’ 만지작",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5Nc3pVcmpNV2VRcW5LSmVaRk9JakRsa0VEc1hJTXIxTHdXNXhSTEFSdVBhQjRnazlEQy04NFNFQ3dOX1pSS3lqU3p5dDVLRG5wVHg3TGpHc3o1ZGR4SkM3UDY5X0c?oc=5",
+   "source": "서울경제TV",
+   "date": "2026-12-07",
+   "datetime": "2026-12-07 18:38 KST",
+   "signal": {
+    "cls": "flat",
+    "label": "중립",
+    "emoji": "⚪"
+   }
+  },
+  {
+   "title": "SK하이닉스·TSMC, '젠슨 황 리스크'에 공급망 다변화 주목",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5HeGdqR3h2VTV3VzRnd2ZJRkZqMUM0dHY2UVcwUU9PRk5pLU1MdkhYdXhEVWxzZnVidUdrNWxVa2MzckRiWXJoSmlpRnFkbTI1clFKNU91VWRxUzZGWnEyUdIBeEFVX3lxTE5IOEFPSlNIY1p6TlFya0M3MTl3Wl9JdzV1RVNPd2RRSko1cFVrVFJ4TWZmNWYyalJ5NEh2VkRfVDV1VjdYaVJoeDdkUHd6YzRQeTdvWWpPLVJ4TExOZmhCN1I1X0FQQ1k1VGZMWmxTbVgzZ1hNQ3dKYQ?oc=5",
+   "source": "뉴시스",
+   "date": "2026-12-07",
+   "datetime": "2026-12-07 18:04 KST",
+   "signal": {
+    "cls": "down",
+    "label": "악재",
+    "emoji": "🔴"
+   }
+  },
+  {
+   "title": "SK하이닉스, 美 낸드 투자 철회 배경엔 ‘中 장비 규제’",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOVUtoNWNNWTBlVWc4RUNIdTUwblRRYTQxZ1lrVWliMTFpMWFVX2VCU09pdzVkN3FId0hMV3RLNE45OUFlRHhKOUYwQlVObU54VU1KM2ljZEVFTXo3M0xQdGZDMnJFdHVWT29mc29Vb2NNbjRpX0VsNll5ZWVFY0pZS1EyWFV4TUJWc2NFMWpiQQ?oc=5",
+   "source": "Naver Blog",
+   "date": "2026-12-07",
+   "datetime": "2026-12-07 17:31 KST",
+   "signal": {
+    "cls": "down",
+    "label": "악재",
+    "emoji": "🔴"
+   }
+  },
+  {
+   "title": "삼성전자·SK하이닉스 이틀째 하락…AI 성장 우려에 반등 실패",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBqQ3dCbHBTY2lCQzlrQWJ5ejlRM19BOHFDYW5sR0xzRWUwRHFCaG1GNl92OEd3b0Z5ekRMVXpPN0VjQi1HN0VsamRad2JMbXVsbG1XSnN6NTF6U1ZmSERiWjRWVTFUMWZBNkNTcTJJYmNJNDBk0gF0QVVfeXFMUGpDd0JscFNjaUJDOWtBYnl6OVEzX0E4cUNhbmxHTHNFZTBEcUJobUY2X3Y4R3dvRnl6RExVek83RWNCLUc3RWxqZFp3YkxtdWxsbVdKc3o1MXpTVmZIRGJaNFZVMVQxZkE2Q1NxMkliY0k0MGQ?oc=5",
+   "source": "산경투데이",
+   "date": "2026-12-07",
+   "datetime": "2026-12-07 17:05 KST",
+   "signal": {
+    "cls": "flat",
+    "label": "중립",
+    "emoji": "⚪"
+   }
+  },
+  {
+   "title": "SK하이닉스 청주 인력 1만7천명 전망… 기숙사 3천500실 확충",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE93aVlZVm1LaTFtODJSNjdub0hpOS1jNm5lMGZzXzlQZXNMZnB3ZEhiMlB1c082NkNWNDI2RHNRa3VsT3lDOTFvZm5jVXI4cndRaUpTSGo0eC1lck9oQV9Hc1YzQmFybWR1dHNfek5R0gFuQVVfeXFMT3dpWVlWbUtpMW04MlI2N25vSGk5LWM2bmUwZnNfOVBlc0xmcHdkSGIyUHVzTzY2Q1Y0MjZEc1FrdWxPeUM5MW9mbmNVcjhyd1FpSlNIajR4LWVyT2hBX0dzVjNCYXJtZHV0c196TlE?oc=5",
+   "source": "중부매일",
+   "date": "2026-12-07",
+   "datetime": "2026-12-07 16:48 KST",
+   "signal": {
+    "cls": "flat",
+    "label": "중립",
+    "emoji": "⚪"
+   }
+  },
+  {
+   "title": "SK하이닉스 미국서 집단소송 직면, D램 가격 담합 의혹에 투자자 손실 혐의",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB0UDRBWTFYQnNTakZJTTYweWoxWTlkRXVqNjRubVR1bVItT3NXVjlLUEtvbElZaW01TGh6TWhxQ3B2cFVob2MzNXFRSGhBTVhLa2poZWVOaG9Ca2lCbmQwcnZhaDZKY2g0anJrbTVURnZWVWc?oc=5",
+   "source": "비즈니스포스트",
+   "date": "2026-12-07",
+   "datetime": "2026-12-07 15:35 KST",
+   "signal": {
+    "cls": "down",
+    "label": "악재",
+    "emoji": "🔴"
+   }
+  },
+  {
+   "title": "전남광주 ‘반도체 투톱’에 삼성전자·SK하이닉스 출신 임명",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5OUFpWTGs2dFExTy1nNUxqRVJ1eXdkMlhMVkRPRmVmS0ZXN1JzWExTXzZOTFAzTGNfVzRpeEZGRUtXWUFiVVhRa3Jjd2syU1ZBRXU1b3cwWTMxcHhlMXowNQ?oc=5",
+   "source": "한겨레",
+   "date": "2026-12-07",
+   "datetime": "2026-12-07 14:33 KST",
+   "signal": {
+    "cls": "up",
+    "label": "호재",
+    "emoji": "🟢"
+   }
+  },
   {
    "title": "SK하이닉스, 美·日·대만 기술거점 재편…AI 메모리 '공동개발' 승부수",
    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9tU3JCdndPN0d3aE1HYzZsX3laRlNGNGJIVFlZbmp0Nzg2SGNYeXhCRTNrMER2VFlJUXpVQ1AzdkJHdWdjeWFRNjBHWmdSLVBvQ2xINUpfZHNISHJkTy1hSUFZWF91S0lw?oc=5",
@@ -15,123 +123,6 @@
     "emoji": "⚪"
    },
    "summary": "SK하이닉스가 미국·일본·대만 기술 거점을 재편해 AI 메모리 공동개발에 나선다는 녹색경제신문 기사(12/7 13:35, 조직개편 소식, 제목 기준)."
-  },
-  {
-   "title": "SK하이닉스·TSMC, 엔비디아 의존도 줄이기 나서…매출 20% 집중 부담",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBIUkMxMFRmMTd4bUl0M2k4cm4xUlJWQVJMYThyenFQZDh4U3E3VXVPODFkUjNWUVFyN3ctbF90TmV0M0pPQ2hZNlBsNGMyQnVXc1cyb1VDRmN5Zm90NktZSlgwalM5UzhOR0E?oc=5",
-   "source": "AI타임스",
-   "date": "2026-12-07",
-   "datetime": "2026-12-07 12:48 KST",
-   "signal": {
-    "cls": "flat",
-    "label": "중립",
-    "emoji": "⚪"
-   },
-   "summary": "SK하이닉스와 TSMC가 매출의 약 20%가 엔비디아에 집중된 부담을 줄이려 고객 다변화에 나선다는 AI타임스 기사(12/7 12:48, 제목 기준 수치)."
-  },
-  {
-   "title": "전남광주, 삼성·SK하이닉스 전 임원 영입… 반도체 투자·기술정책 맡겨",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBZRmZxNjRhU3J2THl4cE9jaU5QbjRoTzl5Yld4bUhOOTYwS3YzMWRfdXRtX0ZLNmlvay10cC1QVWhvTEcxdlVnY3ZBMENDcXUzZm5ydU8zVklWUXVDcmpTckkwb1RrVlhnd0E?oc=5",
-   "source": "천지일보",
-   "date": "2026-12-07",
-   "datetime": "2026-12-07 12:11 KST",
-   "signal": {
-    "cls": "flat",
-    "label": "중립",
-    "emoji": "⚪"
-   },
-   "summary": "전남·광주가 삼성전자·SK하이닉스 전직 임원을 영입해 반도체 투자·기술정책을 맡긴다는 천지일보 기사(12/7 12:11, 지역 정책 소식, 판정 요인 아님)."
-  },
-  {
-   "title": "SK하이닉스 손자회사 솔리다임, 美 뉴욕 공장 건설 계획 철회",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFAxMk9veDI0NG1LVnF6SmFTUVlwWXNEQ0tsel9kaXU5R1hlQ2x1XzZYRnBna3dRcThmeTBHRlVuTHN5am5VYWVqek5MWmxyOW9tb3E4N2I1M1VZaXdjeUFnVTk2LVktdw?oc=5",
-   "source": "디일렉",
-   "date": "2026-12-07",
-   "datetime": "2026-12-07 11:27 KST",
-   "signal": {
-    "cls": "flat",
-    "label": "중립",
-    "emoji": "⚪"
-   },
-   "summary": "SK하이닉스 손자회사 솔리다임이 미국 뉴욕 공장 건설 계획을 철회했다는 디일렉 기사(12/7 11:27, 제목 기준; 주말 ‘美 60조원 낸드 공장 철회’ 보도의 주체가 솔리다임임을 밝힌 기사로 해석, 투자비 부담 축소 측면)."
-  },
-  {
-   "title": "[특징주] 삼성전자·SK하이닉스, 美 반도체주 급락 여파.. '혼조세'",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQdjVnb2k5aUFlVmNvajdlRXVzc2ZKN3FzUXhLenZzM2ItQk9Dakd6TVVOUXQ2VkFxUU1tbU15cHpFNzVHMEhTTU8wOEFFdmxUZ3BOMVVsaXgwWGNMQ2dXR0hydU9lVUMwMWpnYzBrY01XTHpjNy1oZDFWWFJRZGNXcHEyczg?oc=5",
-   "source": "글로벌이코노믹",
-   "date": "2026-12-07",
-   "datetime": "2026-12-07 09:59 KST",
-   "signal": {
-    "cls": "down",
-    "label": "악재",
-    "emoji": "🔴"
-   },
-   "summary": "12/4 美 반도체주 급락 여파로 삼성전자·SK하이닉스가 개장 초 혼조세를 보였다는 글로벌이코노믹 특징주(12/7 09:59, 장중 시점; SK하이닉스는 반등 출발 후 123.4만(-1.52%) 마감)."
-  },
-  {
-   "title": "삼성·SK하이닉스 HBM 완판 행진 속 '전력 99% 절감' 칩의 도전…AI 반도체 판도 바뀌나",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQamJUdy1rTHBYRVMxTXJQR2FidDZ6bmFFMDhOS09VeDBxd0lOeDFqbWZRS2Mwam1KUjlqdmdWUkxla1dDeXU2TndNUGJ5QTREOXVLRnpuMFNldHdvQXEwQ3gyemZlazVOV3haTTBVUUptY1dXN0c2a0VkazFkRzdqX09B?oc=5",
-   "source": "글로벌이코노믹",
-   "date": "2026-12-07",
-   "datetime": "2026-12-07 09:40 KST",
-   "signal": {
-    "cls": "up",
-    "label": "호재",
-    "emoji": "🟢"
-   },
-   "summary": "삼성·SK하이닉스 HBM 완판 속에 전력을 99% 줄인다는 신형 칩이 AI 반도체 판도를 바꿀지 짚은 글로벌이코노믹 기사(12/7 09:40, 제목 기준, 기술 주장 원문 미확인)."
-  },
-  {
-   "title": "[핀셋+] [SK하이닉스] 재고 20조 육박…창고보다 생산라인서 늘어",
-   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE54YmpRelhDSzZDc0R6aHlEVTFtOEQ2MFZnRXBST2pQYzhhbHI2YTQ1ajJrNlpfUHdEU0FycnBza2IydnY0Q01nUF9WTlRxS0U?oc=5",
-   "source": "딜사이트",
-   "date": "2026-12-07",
-   "datetime": "2026-12-07 08:00 KST",
-   "signal": {
-    "cls": "flat",
-    "label": "중립",
-    "emoji": "⚪"
-   },
-   "summary": "SK하이닉스 재고자산이 20조원에 육박하며 창고보다 생산라인(재공품)에서 늘었다는 딜사이트 분석(12/7 08:00, 제목 기준 수치; 수요 둔화보다 생산 확대 해석 가능하나 원문 미확인)."
-  },
-  {
-   "title": "반도체 호황 끝나면 SK하이닉스도 끝일까…이미 확보한 ‘50%’에 쏠리는 눈",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5zeURiTWxicEZkNjFGMXRxT0R4b0V1UmNmNnlTX0E4NURjczZlZVhINzREN3pTZS1lWTVkNWNQUFN4OWJPb3pKQ2hTNUEtUlBMOHVqX0NDSm5XZlpUdE1LaW1LOFdxTEYtdTB5WQ?oc=5",
-   "source": "데일리25",
-   "date": "2026-12-07",
-   "datetime": "2026-12-07 06:10 KST",
-   "signal": {
-    "cls": "flat",
-    "label": "중립",
-    "emoji": "⚪"
-   },
-   "summary": "반도체 호황이 끝나도 SK하이닉스가 이미 확보한 물량(50%)에 주목한다는 데일리25 기사(12/7 06:10, 제목 기준, 수치 의미는 원문 미확인)."
-  },
-  {
-   "title": "\"소부장 협력 중요해진다\"…SK하이닉스, 日 조직 강화 배경은?",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE84NGw0T0JRcnBDbU1KRk0zbmRvaXo4cjFpTjVqZXlpalVvTG50VjNlYUt6ZnI2ZHFQa2xab1E1b0FtNG02TVhBUU9tVzB5S3JQYXIteXMyQzJuODNYMGJOQdIBeEFVX3lxTE8wYUZpTDk3ckVhajg4RjdzTGlIYk8wZkRaMmxQdHc2OTNnNkNKTXBZTi1oMlNVZUI3bXd1RDdMRUNJcVRiQm5Ib1RwMFZkZzloSGwwN2R6MGo3SFVCNUlqb0h0dmF4QzBBcUZhcEtTaWZWVEFFMV9WZg?oc=5",
-   "source": "뉴시스",
-   "date": "2026-12-07",
-   "datetime": "2026-12-07 05:00 KST",
-   "signal": {
-    "cls": "flat",
-    "label": "중립",
-    "emoji": "⚪"
-   },
-   "summary": "SK하이닉스가 일본 조직을 강화하는 배경으로 소재·부품·장비 협력의 중요성이 커졌다는 점을 짚은 뉴시스 기사(12/7 05:00, 제목 기준)."
-  },
-  {
-   "title": "SK하이닉스, 고대역폭메모리 70% 편중 추산에 14개사 장기계약 꺼낸 속사정",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOWlpxcVRlZ04tOW8wMV94cmkyQ3k1RWp6VnpHaHhMRG4xM3lJVVV4N0tNZVVyZ1Q0eklvcWZWTHc0bjlpU0xMSU1SWWl3Qmc1cDNsZ3o0eVZqemk5MG1hUFNfaEYySXROUGVjdjZLSzVkQnBPdlNIUXAyVVZPR0hmZjRn?oc=5",
-   "source": "글로벌이코노믹",
-   "date": "2026-12-07",
-   "datetime": "2026-12-07 03:05 KST",
-   "signal": {
-    "cls": "flat",
-    "label": "중립",
-    "emoji": "⚪"
-   },
-   "summary": "SK하이닉스 매출에서 HBM 비중이 70%로 편중됐다는 추산 속에 14개 고객사와 장기계약을 추진하는 배경을 다룬 글로벌이코노믹 기사(12/7 03:05, 제목 기준, 수치는 원문 미확인)."
   }
  ]
 }
