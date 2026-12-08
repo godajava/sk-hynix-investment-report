@@ -1,8 +1,116 @@
 {
- "fetchedAt": "2026-12-08 15:53 KST",
+ "fetchedAt": "2026-12-09 04:28 KST",
  "query": "SK하이닉스 when:7d",
  "source": "Google News RSS",
  "items": [
+  {
+   "title": "SK하이닉스 \"中 충칭법인 지분 매각 계획 없다\"",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1DVUoydFVoQjRDRDNWMkhHbXBpdjFrcVpxUGFBZ2RReWhPT0hrYm9udFEwVkFhaGkzVnZBZmFxX1RVeFAwRlRWcDA5dw?oc=5",
+   "source": "아이뉴스24",
+   "date": "2026-12-09",
+   "datetime": "2026-12-09 01:36 KST",
+   "signal": {
+    "cls": "flat",
+    "label": "중립",
+    "emoji": "⚪"
+   }
+  },
+  {
+   "title": "[단독] 대구 대학서 반도체 배워 SK하이닉스로…대구시·SK 협업안 살펴보니",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE42QVRESzI3aXBVNndDYXFLeXVvNVVvYXRhZjJVWkpFV1NHMzJjWEt6ZzBlQnBjVzlRUlJkVVpEbGxOOUhSUnZzQV92VE1GS1pncFR1dDhHcC1INXpiRjl6Nzd3?oc=5",
+   "source": "매일신문",
+   "date": "2026-12-08",
+   "datetime": "2026-12-08 22:00 KST",
+   "signal": {
+    "cls": "flat",
+    "label": "중립",
+    "emoji": "⚪"
+   }
+  },
+  {
+   "title": "글로벌 AI 거물 최태원 \"대구서 SK하이닉스 인재 키운다\"",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBIbnAwX1l4Ym9OQnU4ZXJSSUlSV3ZtZGM0eWNRT3dDODJfcXZobmxuQ056eC1qSE9HeGZkUE9HZWFyY3FJNXQ1T2tVVnU5LWgyaEowNVRCZW5XcW5heVE0dmF3?oc=5",
+   "source": "매일신문",
+   "date": "2026-12-08",
+   "datetime": "2026-12-08 22:00 KST",
+   "signal": {
+    "cls": "flat",
+    "label": "중립",
+    "emoji": "⚪"
+   }
+  },
+  {
+   "title": "[연금] SK하이닉스 자사주 매입 12월 15일 종료예정... 75% 매입완료, 매일 8천8백억 사는 중",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQSUZzTk1YU3FxOENjOWJhR2NhV2xXdjRESnlQOThVeTVGZ1ZhQTlDWG14cm9pUGtKZjl0SUgzZEdpTHFKcG9teldDbXVvb3hPb2FlUnozYVJuUXZDdVR3YmZPWm0yWG1XRmh0VXFDa1J6M1dia1JEWXA1aDczY0lHX3ZEZGR5QQ?oc=5",
+   "source": "네이버 프리미엄콘텐츠",
+   "date": "2026-12-08",
+   "datetime": "2026-12-08 20:18 KST",
+   "signal": {
+    "cls": "up",
+    "label": "호재",
+    "emoji": "🟢"
+   }
+  },
+  {
+   "title": "‘사이버 해킹’ 반도체도 긴장… 삼성·SK하이닉스 보안체계 주목",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5vMEplYm5TOFNZSEFZN01TMEpSZDJIaldhVy1lTG92Tm92d1dfUnBjYVV4YzlZRUp4ZzVuRlBWbTZLUUU3NWNhX1hzdHdIVkhub3A2ODVBUEtIWnkxZHhmNGhLTS1waDdCaFQxSld5bnLSAXRBVV95cUxQZFlQcWh4R2ZVTkdRcnVMRXF1S0JSSU91TDVCd1Q0bDhQbm41VU9Zd2ZMZVJCQ0NpV3VqMnZ0MzJFRlhWdVN2NHFxS0txNFR3elFfcUdBeW5ZNng5Y0xEZjhEd2FoOE52QV9yTTR5aURkUmNtdQ?oc=5",
+   "source": "IT조선",
+   "date": "2026-12-08",
+   "datetime": "2026-12-08 17:30 KST",
+   "signal": {
+    "cls": "flat",
+    "label": "중립",
+    "emoji": "⚪"
+   }
+  },
+  {
+   "title": "SK하이닉스, 협력사 '돈줄' 넓힌다…반도체 생태계 경쟁력 키우기",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9sREY3UFhJQ0pMWndBdjM0NWxLVXVsU0hOVW85V2F6MXNCaHR1RlNTTms2YllQUUMzckRVczFaT0gyLUNrZEpYSklBZ3BGSEhFUk12eHZkeWdkZWtmQ3RnT3JCYjZFelVL?oc=5",
+   "source": "www.ebn.co.kr",
+   "date": "2026-12-08",
+   "datetime": "2026-12-08 17:07 KST",
+   "signal": {
+    "cls": "flat",
+    "label": "중립",
+    "emoji": "⚪"
+   }
+  },
+  {
+   "title": "삼성전자·SK하이닉스, 사흘 만에 동반 반등…AI 불확실성 여전",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9HRVphNXZPb29MVy1BdDVWWjh2WVlsMlJwX2l6X0cyTzhkWENXdkhndUxoTHZrMEVQZlpRQW5QbEY0QTU4eG1Ld3cxdURGdG9NTjY0THN2LTFLVG1YdmhTVjhCX2dXdzh4RVZMbWFmNll6RkF40gF0QVVfeXFMT0dFWmE1dk9vb0xXLUF0NVZaOHZZWWwyUnBfaXpfRzJPOGRYQ1d2SGd1TGhMdmswRVBmWlFBblBsRjRBNTh4bUt3dzF1REZ0b01ONjRMc3YtMUtUbVh2aFNWOEJfZ1d3OHhFVkxtYWY2WXpGQXg?oc=5",
+   "source": "산경투데이",
+   "date": "2026-12-08",
+   "datetime": "2026-12-08 17:05 KST",
+   "signal": {
+    "cls": "up",
+    "label": "호재",
+    "emoji": "🟢"
+   }
+  },
+  {
+   "title": "SK하이닉스, 금융 지원으로 소부장 협력사와의 상생협력 실현",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE93RHJVd2J5b1FvbE5wS3ZGaVZRdkFaN0xiNW8tbXlOd1Q3RzBfX2JYNjRyb2U3RFdKbFBXNklfdURCVjBMeVJVdVRwbXJneEluZUN1QVlpNk9QTzIyYlFsY0ZFbjRyYjBK?oc=5",
+   "source": "한국NGO신문",
+   "date": "2026-12-08",
+   "datetime": "2026-12-08 16:06 KST",
+   "signal": {
+    "cls": "flat",
+    "label": "중립",
+    "emoji": "⚪"
+   }
+  },
+  {
+   "title": "SK하이닉스, '긍정적' 전망 상향…AAA 향한 신용도 검증 본격화",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPSTlhTmphSEtwcHlDWFdmaENzOFd1S0ppV1FnSlNxcmFrRURraVAzSGpKa2pwZ0xkWmEyNmlGa2h4OVRwMmdMZHA2c3NaVkp5SHNQbldXT2NtMVZyUFpPUzBmUzZuSjFyaERCTElMYW03RC1ucU1kR3dmOXZHblVieFIzNA?oc=5",
+   "source": "인베스트조선",
+   "date": "2026-12-08",
+   "datetime": "2026-12-08 14:26 KST",
+   "signal": {
+    "cls": "up",
+    "label": "호재",
+    "emoji": "🟢"
+   }
+  },
   {
    "title": "SK하이닉스, 거래관계 넘어 금융 지원…반도체 정책펀드 800억원 약정",
    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE13bEgyUEVuU1JmXy00UC03RDM4T3ppQm1HN1BIaUVlR2ZKRHRqTUtCSHFJbzlYQm82YlRPd2xwTTd5SW5BWGl0b1lFYy1aWEtZMVEwYVJqclBILWp1ZHJtVWVrTGo?oc=5",
@@ -15,123 +123,6 @@
     "emoji": "⚪"
    },
    "summary": "SK하이닉스가 거래 관계를 넘어 협력사 금융 지원에 나서 반도체 정책펀드에 800억원을 약정했다는 매일일보 기사(12/8 14:20, 제목 기준 수치, 판정 요인 아님)."
-  },
-  {
-   "title": "SK하이닉스, 협력사 금융지원 확대…저금리·무이자 대출에 보증료 전액 지원",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1FR2k4TjRiVEhQcE1QSmxUSHZjTmZZbTNxNTRIR0gyU3UwZklYUXBiNTRLcEN2ZHQtbEhDNXFZS1R6c2plRkVGTDdWeTVQcEhlMlZEX3hzbUhrb3dpUVNWdHFudGxtX2JmUHpPbg?oc=5",
-   "source": "메디컬투데이",
-   "date": "2026-12-08",
-   "datetime": "2026-12-08 14:11 KST",
-   "signal": {
-    "cls": "flat",
-    "label": "중립",
-    "emoji": "⚪"
-   },
-   "summary": "SK하이닉스가 협력사에 저금리·무이자 대출을 늘리고 보증료를 전액 지원한다는 메디컬투데이 기사(12/8 14:11, 상생 금융 소식, 제목 기준)."
-  },
-  {
-   "title": "\"'해킹 공포' 퍼지는데\"···SK하이닉스, 정보보호 투자 '제자리'",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA2Zl9Qc0YzQmEyRE9SalFvUENnWEhRLTkyNkFoUFlxbHlac1R2MnZ1cF9Xem5ZRmFqTEJpV0t1MEdVV1Y4amNmeUlaN0RCZUxBUHMxcURmMUtmLXZmZVhRY0ZYYWNMNF9BblE?oc=5",
-   "source": "서울파이낸스",
-   "date": "2026-12-08",
-   "datetime": "2026-12-08 13:00 KST",
-   "signal": {
-    "cls": "flat",
-    "label": "중립",
-    "emoji": "⚪"
-   },
-   "summary": "해킹 우려가 커지는데 SK하이닉스의 정보보호 투자는 제자리라는 서울파이낸스 기사(12/8 13:00, 제목 기준, 실적·판정 요인 아님)."
-  },
-  {
-   "title": "삼성전자·SK하이닉스 국내 투자 확대에 코스닥 장비기업 수주 확대 '호재'",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5ZZ193VVhSLWdEQks2cVpxVXRnWi1reWxxLVQ3cWJ5ckpybnNZVF9ZLXozNDFFczVURE9reVBlSnQyWlNJOGt4dThFSnZ6RlI2SlpXbWhlSVR2MWxY?oc=5",
-   "source": "뉴스핌",
-   "date": "2026-12-08",
-   "datetime": "2026-12-08 11:31 KST",
-   "signal": {
-    "cls": "up",
-    "label": "호재",
-    "emoji": "🟢"
-   },
-   "summary": "삼성전자·SK하이닉스의 국내 투자 확대가 코스닥 반도체 장비기업 수주 확대로 이어질 것이라는 뉴스핌 기사(12/8 11:31, 장비주 관점의 호재, 제목 기준)."
-  },
-  {
-   "title": "SK하이닉스 가동 목전…환경 카드 꺼낸 안성시",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBPdmVXOE5aSDI5VTNYb01yN0dVMzV2MWNaMXE1M0RYSUFBTDRjTFQ4c0tRMEZnaWNkQmMzczliRVltbjhiV3lkMHpXd1hhOWlzQzRz0gFYQVVfeXFMTUVHWnV5TFhlYnZRMEprMHk4V0ZXZ1I2RGRZVEw1Z1FUX2k4cWFQakIyNXN1Nlk3ZGNIUXRmeXk2cGVhN2E4ZWIyZ0F6YjlvbkJJelItb1NTRw?oc=5",
-   "source": "SBS Biz",
-   "date": "2026-12-08",
-   "datetime": "2026-12-08 11:28 KST",
-   "signal": {
-    "cls": "flat",
-    "label": "중립",
-    "emoji": "⚪"
-   },
-   "summary": "SK하이닉스 관련 시설 가동을 앞두고 안성시가 환경 관련 조건을 내걸었다는 SBS Biz 기사(12/8 11:28, 지역 이슈, 제목 기준)."
-  },
-  {
-   "title": "초고수들, 오전 현대모비스·삼성전자 담아…SK하이닉스 '팔자'",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE11OTBtYVloNWkwVDN5YUZyNmMwYWpsYmthRm0yekJlOTB6MF9LdFJXVTJ3WlZBcGwxRVU0R2NxQlRuTG4yY3F5b3BCZ09ldUxuWGRTdThBYTFPdw?oc=5",
-   "source": "한국경제",
-   "date": "2026-12-08",
-   "datetime": "2026-12-08 10:47 KST",
-   "signal": {
-    "cls": "flat",
-    "label": "중립",
-    "emoji": "⚪"
-   },
-   "summary": "미래에셋 고수익 투자자들이 오전에 현대모비스·삼성전자를 사고 SK하이닉스는 판 것으로 집계됐다는 한국경제 기사(12/8 10:47, 오전 시점; SK하이닉스는 이후 127.0만(+2.92%) 고가 마감)."
-  },
-  {
-   "title": "“SK하이닉스 -50% 물렸다”는 서동주…존 리 “50% 할인된 것”",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1MTDhVTFV3dHI2SHVoQ3kxNWRuWEl3NkJDY01CTEtHNHozRTBlbndGS0drZlJNYl9xY01lRldXUUtsNTFKQ0NOYTZVMmlKZTBRdTZ3aG5NNThCWFBtdlVXai1LUXo?oc=5",
-   "source": "디지털데일리",
-   "date": "2026-12-08",
-   "datetime": "2026-12-08 10:47 KST",
-   "signal": {
-    "cls": "flat",
-    "label": "중립",
-    "emoji": "⚪"
-   },
-   "summary": "방송인 서동주의 ‘SK하이닉스 -50% 손실’ 발언에 존 리가 ‘50% 할인된 것’이라고 답했다는 디지털데일리 기사(12/8 10:47, 투자 심리 화제성 기사, 판정 요인 아님)."
-  },
-  {
-   "title": "中매체 \"SK하이닉스 美공장 계획 철회, 대중국 기술통제 부작용\"",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9WenZfM3YzMnJxTkJPS2dkOFVaYmlES0RjNUFQbFJ5VEFYN2JuNWItSTZYLXRVbDZnYkdzS0poV2hGcXRXbjJ3Z1BiTVFsR1NRd0JzQVVTQW53NzTSAWBBVV95cUxNRzdvZWhObndUV0V2c1AwMjRhWEZvVFAwejlvTXBwUTI3NnAxM19GSm9FMkNSQVZybTY4SFRJb0wzc3NSaUkxVnpRUnNuSXpSeENFX08yX2tmYm5iMTh6b2I?oc=5",
-   "source": "연합뉴스",
-   "date": "2026-12-08",
-   "datetime": "2026-12-08 10:35 KST",
-   "signal": {
-    "cls": "flat",
-    "label": "중립",
-    "emoji": "⚪"
-   },
-   "summary": "중국 매체가 SK하이닉스 미국 공장 계획 철회를 미국 대중국 기술통제의 부작용이라고 주장했다는 연합뉴스 기사(12/8 10:35; 앞서 보도된 솔리다임 뉴욕 공장 철회 관련 해석, 제목 기준)."
-  },
-  {
-   "title": "SK하이닉스, 협력사에 저리 대출·보증 지원 … 반도체 공급망 금융 안전망 강화",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9pN1pWMkhOb3ZPMUVQMlIwbENSTE1oQjVRY19BckRaakd6RnBqWmxaSFNwTktZaG84ZlFvQUFPMHRSUENKWWYxZGJpQTMzRTYwdXVJN3RoZGRNbWZvcVBKZDJyTXJUVWN5Sk5tcG44eVRJQkRyUXh3WmI0Z9IBgAFBVV95cUxPcWdCYXBBR1JSd1hqdEtFR3VMb1dqVGt3dFRfa3ZBa0twQ1gzdjJHRnFWYzFwdWo5WWFVWFRjcV9SM1R6WmlnOWtJcHlJRWxOS2VUUW5LM1pBVEctWGRVR2JTRExackNfNFktdXQ1RDlrdVI4NllSUDVnTmdtSlpwZg?oc=5",
-   "source": "뉴데일리 경제",
-   "date": "2026-12-08",
-   "datetime": "2026-12-08 10:20 KST",
-   "signal": {
-    "cls": "flat",
-    "label": "중립",
-    "emoji": "⚪"
-   },
-   "summary": "SK하이닉스가 협력사에 저리 대출·보증을 지원해 반도체 공급망 금융 안전망을 강화한다는 뉴데일리 기사(12/8 10:20, 상생 금융 소식, 제목 기준)."
-  },
-  {
-   "title": "코스피, 미국 AI주 급락 여파에 하락…삼성전자·SK하이닉스 약세",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9WODJkUGM2OS1KSmJsZ0tZYnIyaDZMdTJhLTN0VjBkaWFQN2F6Q2pMXzczWS04djdZV2F6Z3J6cU5ZbE9DdnM0TWdjY0ZkajJIbW9pcVpDSVhyTkZaamNzSExlZzBmWE5DMDFxN1lURQ?oc=5",
-   "source": "전남일보|진일보",
-   "date": "2026-12-08",
-   "datetime": "2026-12-08 10:17 KST",
-   "signal": {
-    "cls": "down",
-    "label": "악재",
-    "emoji": "🔴"
-   },
-   "summary": "美 AI주 급락 여파로 코스피가 하락 출발하고 삼성전자·SK하이닉스가 약세라는 전남일보 장 초반 기사(12/8 10:17; 이후 코스피 +2.00%·SK하이닉스 +2.92%로 상승 마감해 하락 신호는 장 초반 기준)."
   }
  ]
 }
