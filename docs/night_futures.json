@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-08 16:05 KST",
+  "fetchedAt": "2026-12-08 17:33 KST",
   "note": "night_futures=KRX:K2I1!(트레이딩뷰, 20분 지연). 야간 세션(18:00~익일 06:00) 종료 후에는 야간 종가에 해당. 근사 지표이며 투자 판단은 종가 기준.",
   "night_futures": {
     "symbol": "KRX:K2I1!",
@@ -31,8 +31,8 @@
     "mode": "streaming",
     "perfWPct": 0.35,
     "perf1MPct": 0.06,
-    "updateTime": 1796711431,
-    "updateTimeKST": "12-08 15:30:31"
+    "updateTime": 1796718448,
+    "updateTimeKST": "12-08 17:27:28"
   },
   "sox": {
     "symbol": "NASDAQ:SOX",
@@ -133,18 +133,18 @@
   "usdkrw": {
     "symbol": "FX_IDC:USDKRW",
     "name": "U.S. DOLLAR / SOUTH KOREAN WON",
-    "last": 1321.08,
-    "changePct": 0.7,
-    "change": 9.14,
+    "last": 1322.35,
+    "changePct": 0.79,
+    "change": 10.41,
     "open": 1312.11,
-    "high": 1322.22,
+    "high": 1324.47,
     "low": 1312.11,
     "volume": 0,
     "mode": "streaming",
-    "perfWPct": -0.34,
-    "perf1MPct": -2.71,
-    "updateTime": 1796713501,
-    "updateTimeKST": "12-08 16:05:01"
+    "perfWPct": -0.25,
+    "perf1MPct": -2.62,
+    "updateTime": 1796718810,
+    "updateTimeKST": "12-08 17:33:30"
   },
   "sk_hynix": {
     "symbol": "KRX:000660",
@@ -155,12 +155,12 @@
     "open": 1190000.0,
     "high": 1270000.0,
     "low": 1185000.0,
-    "volume": 3094974,
+    "volume": 3119749,
     "mode": "delayed_streaming_1200",
     "perfWPct": -0.39,
     "perf1MPct": 16.62,
-    "updateTime": 1796713503,
-    "updateTimeKST": "12-08 16:05:03"
+    "updateTime": 1796718805,
+    "updateTimeKST": "12-08 17:33:25"
   },
   "samsung": {
     "symbol": "KRX:005930",
@@ -171,12 +171,12 @@
     "open": 180500.0,
     "high": 187000.0,
     "low": 180300.0,
-    "volume": 10978706,
+    "volume": 11115717,
     "mode": "delayed_streaming_1200",
     "perfWPct": -3.66,
     "perf1MPct": 3.89,
-    "updateTime": 1796713505,
-    "updateTimeKST": "12-08 16:05:05"
+    "updateTime": 1796718812,
+    "updateTimeKST": "12-08 17:33:32"
   },
   "kospi": {
     "symbol": "KRX:KOSPI",
@@ -191,8 +191,8 @@
     "mode": "streaming",
     "perfWPct": 1.0,
     "perf1MPct": 1.24,
-    "updateTime": 1796711440,
-    "updateTimeKST": "12-08 15:30:40"
+    "updateTime": 1796718458,
+    "updateTimeKST": "12-08 17:27:38"
   },
   "kosdaq": {
     "symbol": "KRX:KOSDAQ",
@@ -207,22 +207,22 @@
     "mode": "streaming",
     "perfWPct": -0.9,
     "perf1MPct": 11.48,
-    "updateTime": 1796711560,
-    "updateTimeKST": "12-08 15:32:40"
+    "updateTime": 1796718457,
+    "updateTimeKST": "12-08 17:27:37"
   },
   "vix": {
     "symbol": "CBOE:VIX",
     "name": "CBOE Volatility Index",
-    "last": 23.26,
-    "changePct": 7.34,
-    "change": 1.59,
-    "open": 22.24,
-    "high": 24.71,
-    "low": 21.33,
+    "last": 22.37,
+    "changePct": -3.83,
+    "change": -0.89,
+    "open": 22.39,
+    "high": 22.42,
+    "low": 22.37,
     "volume": null,
     "mode": "delayed_streaming_900",
-    "perfWPct": 0.0,
-    "perf1MPct": -15.97,
+    "perfWPct": 4.68,
+    "perf1MPct": -19.18,
     "updateTime": 1796678071,
     "updateTimeKST": "12-08 06:14:31"
   },
@@ -388,8 +388,8 @@
   },
   "day_futures_naver": {
     "month": "26.12.",
-    "last": "820.40",
-    "changePct": "1.69",
+    "last": "820.75",
+    "changePct": "1.73",
     "status": "CLOSE",
     "tradedAt": "2026-12-08T15:34:59+09:00"
   },
