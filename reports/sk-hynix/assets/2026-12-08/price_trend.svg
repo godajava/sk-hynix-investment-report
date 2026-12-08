@@ -1,0 +1,243 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="400" viewBox="0 0 760 400" font-family='system-ui,-apple-system,"Segoe UI","Malgun Gothic","Apple SD Gothic Neo",sans-serif'>
+<rect width="760" height="400" fill="#fcfcfb" stroke="rgba(11,11,11,0.10)"/>
+<text x="24" y="34" font-size="17" font-weight="700" fill="#0b0b0b">SK하이닉스 주가 흐름 (7/10 ~ 10/14)</text>
+<text x="24" y="54" font-size="12" fill="#52514e">종가 기준, 원. 12/7 종가 123.4만(-1.52%, 선반영 반등 출발 후 외국인·기관 순매도로 하락·저가 120.7만). 지표는 12/7 종가 확정. 12/8은 개장 전 점검(SK하이닉스 개장 시세 미확인).</text>
+<line x1="88" y1="335.8" x2="724" y2="335.8" stroke="#e1e0d9" stroke-width="1"/>
+<text x="80" y="339.8" font-size="11" fill="#898781" text-anchor="end" style="font-variant-numeric:tabular-nums">100만</text>
+<line x1="88" y1="315.6" x2="724" y2="315.6" stroke="#e1e0d9" stroke-width="1"/>
+<text x="80" y="319.6" font-size="11" fill="#898781" text-anchor="end" style="font-variant-numeric:tabular-nums">110만</text>
+<line x1="88" y1="295.4" x2="724" y2="295.4" stroke="#e1e0d9" stroke-width="1"/>
+<text x="80" y="299.4" font-size="11" fill="#898781" text-anchor="end" style="font-variant-numeric:tabular-nums">120만</text>
+<line x1="88" y1="275.2" x2="724" y2="275.2" stroke="#e1e0d9" stroke-width="1"/>
+<text x="80" y="279.2" font-size="11" fill="#898781" text-anchor="end" style="font-variant-numeric:tabular-nums">130만</text>
+<line x1="88" y1="254.9" x2="724" y2="254.9" stroke="#e1e0d9" stroke-width="1"/>
+<text x="80" y="258.9" font-size="11" fill="#898781" text-anchor="end" style="font-variant-numeric:tabular-nums">140만</text>
+<line x1="88" y1="234.7" x2="724" y2="234.7" stroke="#e1e0d9" stroke-width="1"/>
+<text x="80" y="238.7" font-size="11" fill="#898781" text-anchor="end" style="font-variant-numeric:tabular-nums">150만</text>
+<line x1="88" y1="214.5" x2="724" y2="214.5" stroke="#e1e0d9" stroke-width="1"/>
+<text x="80" y="218.5" font-size="11" fill="#898781" text-anchor="end" style="font-variant-numeric:tabular-nums">160만</text>
+<line x1="88" y1="194.3" x2="724" y2="194.3" stroke="#e1e0d9" stroke-width="1"/>
+<text x="80" y="198.3" font-size="11" fill="#898781" text-anchor="end" style="font-variant-numeric:tabular-nums">170만</text>
+<line x1="88" y1="174.1" x2="724" y2="174.1" stroke="#e1e0d9" stroke-width="1"/>
+<text x="80" y="178.1" font-size="11" fill="#898781" text-anchor="end" style="font-variant-numeric:tabular-nums">180만</text>
+<line x1="88" y1="153.8" x2="724" y2="153.8" stroke="#e1e0d9" stroke-width="1"/>
+<text x="80" y="157.8" font-size="11" fill="#898781" text-anchor="end" style="font-variant-numeric:tabular-nums">190만</text>
+<line x1="88" y1="133.6" x2="724" y2="133.6" stroke="#e1e0d9" stroke-width="1"/>
+<text x="80" y="137.6" font-size="11" fill="#898781" text-anchor="end" style="font-variant-numeric:tabular-nums">200만</text>
+<line x1="88" y1="113.4" x2="724" y2="113.4" stroke="#e1e0d9" stroke-width="1"/>
+<text x="80" y="117.4" font-size="11" fill="#898781" text-anchor="end" style="font-variant-numeric:tabular-nums">210만</text>
+<line x1="88" y1="93.2" x2="724" y2="93.2" stroke="#e1e0d9" stroke-width="1"/>
+<text x="80" y="97.2" font-size="11" fill="#898781" text-anchor="end" style="font-variant-numeric:tabular-nums">220만</text>
+<line x1="88" y1="336" x2="724" y2="336" stroke="#c3c2b7" stroke-width="1"/>
+<path d="M88.0,97.2 L94.4,165.0 L100.7,151.2 L107.1,117.0 L113.4,165.6 L119.8,181.3 L126.2,166.8 L132.5,168.0 L138.9,150.0 L145.2,182.3 L151.6,170.8 L158.0,224.6 L164.3,254.7 L170.7,270.7 L177.0,190.6 L183.4,221.2 L189.8,219.1 L196.1,200.7 L202.5,235.7 L208.8,250.5 L215.2,250.9 L221.6,249.9 L227.9,233.9 L234.3,215.9 L240.6,205.4 L247.0,202.0 L253.4,234.7 L259.7,196.1 L266.1,188.2 L272.4,200.1 L278.8,198.7 L285.2,196.7 L291.5,188.2 L297.9,203.8 L304.2,199.5 L310.6,195.7 L317.0,211.9 L323.3,215.3 L329.7,205.0 L336.0,177.7 L342.4,175.5 L348.8,162.7 L355.1,163.3 L361.5,171.6 L367.8,194.9 L374.2,196.3 L380.6,182.3 L386.9,185.2 L393.3,162.5 L399.6,160.3 L406.0,166.0 L412.4,161.5 L418.7,180.5 L425.1,181.1 L431.4,178.9 L437.8,167.4 L444.2,165.8 L450.5,179.5 L456.9,189.6 L463.2,198.1 L469.6,213.5 L476.0,246.2 L482.3,251.1 L488.7,282.8 L495.0,280.8 L501.4,279.8 L507.8,290.7 L514.1,276.4 L520.5,290.7 L526.8,279.8 L533.2,280.2 L539.6,266.9 L545.9,237.3 L552.3,229.5 L558.6,251.3 L565.0,240.4 L571.4,255.3 L577.7,255.7 L584.1,282.4 L590.4,309.1 L596.8,308.3 L603.2,293.0 L609.5,279.8 L615.9,284.5 L622.2,292.1 L628.6,311.6 L635.0,316.0 L641.3,306.7 L647.7,298.8 L654.0,313.0 L660.4,318.6 L666.8,303.9 L673.1,329.8 L679.5,325.1 L685.8,313.6 L692.2,287.9 L698.6,283.2 L704.9,277.0 L711.3,267.7 L717.6,284.7 L724.0,288.5" fill="none" stroke="#2a78d6" stroke-width="2"/>
+<circle cx="88.0" cy="97.2" r="4.5" fill="#fcfcfb" stroke="#2a78d6" stroke-width="2"/>
+<text x="88.0" y="356" font-size="11" fill="#898781" text-anchor="middle">7/10</text>
+<text x="88.0" y="85.2" font-size="11.5" font-weight="600" fill="#52514e" text-anchor="middle" style="font-variant-numeric:tabular-nums">218만</text>
+<circle cx="94.4" cy="165.0" r="4.5" fill="#2a78d6" stroke="#2a78d6" stroke-width="2"/>
+<text x="94.4" y="356" font-size="11" fill="#898781" text-anchor="middle">7/13</text>
+<circle cx="100.7" cy="151.2" r="4.5" fill="#2a78d6" stroke="#2a78d6" stroke-width="2"/>
+<text x="100.7" y="356" font-size="11" fill="#898781" text-anchor="middle">7/14</text>
+<circle cx="107.1" cy="117.0" r="4.5" fill="#2a78d6" stroke="#2a78d6" stroke-width="2"/>
+<text x="107.1" y="356" font-size="11" fill="#898781" text-anchor="middle">7/15</text>
+<circle cx="113.4" cy="165.6" r="4.5" fill="#2a78d6" stroke="#2a78d6" stroke-width="2"/>
+<text x="113.4" y="356" font-size="11" fill="#898781" text-anchor="middle">7/16</text>
+<circle cx="119.8" cy="181.3" r="4.5" fill="#2a78d6" stroke="#2a78d6" stroke-width="2"/>
+<text x="119.8" y="356" font-size="11" fill="#898781" text-anchor="middle">7/20</text>
+<circle cx="126.2" cy="166.8" r="4.5" fill="#2a78d6" stroke="#2a78d6" stroke-width="2"/>
+<text x="126.2" y="356" font-size="11" fill="#898781" text-anchor="middle">7/21</text>
+<circle cx="132.5" cy="168.0" r="4.5" fill="#2a78d6" stroke="#2a78d6" stroke-width="2"/>
+<text x="132.5" y="356" font-size="11" fill="#898781" text-anchor="middle">7/22</text>
+<circle cx="138.9" cy="150.0" r="4.5" fill="#2a78d6" stroke="#2a78d6" stroke-width="2"/>
+<text x="138.9" y="356" font-size="11" fill="#898781" text-anchor="middle">7/23</text>
+<circle cx="145.2" cy="182.3" r="4.5" fill="#2a78d6" stroke="#2a78d6" stroke-width="2"/>
+<text x="145.2" y="356" font-size="11" fill="#898781" text-anchor="middle">7/24</text>
+<circle cx="151.6" cy="170.8" r="4.5" fill="#2a78d6" stroke="#2a78d6" stroke-width="2"/>
+<text x="151.6" y="356" font-size="11" fill="#898781" text-anchor="middle">7/27</text>
+<circle cx="158.0" cy="224.6" r="4.5" fill="#2a78d6" stroke="#2a78d6" stroke-width="2"/>
+<text x="158.0" y="356" font-size="11" fill="#898781" text-anchor="middle">7/28</text>
+<circle cx="164.3" cy="254.7" r="4.5" fill="#2a78d6" stroke="#2a78d6" stroke-width="2"/>
+<text x="164.3" y="356" font-size="11" fill="#898781" text-anchor="middle">7/29</text>
+<circle cx="170.7" cy="270.7" r="4.5" fill="#2a78d6" stroke="#2a78d6" stroke-width="2"/>
+<text x="170.7" y="356" font-size="11" fill="#898781" text-anchor="middle">7/30</text>
+<circle cx="177.0" cy="190.6" r="4.5" fill="#2a78d6" stroke="#2a78d6" stroke-width="2"/>
+<text x="177.0" y="356" font-size="11" fill="#898781" text-anchor="middle">7/31</text>
+<circle cx="183.4" cy="221.2" r="4.5" fill="#2a78d6" stroke="#2a78d6" stroke-width="2"/>
+<text x="183.4" y="356" font-size="11" fill="#898781" text-anchor="middle">8/3</text>
+<circle cx="189.8" cy="219.1" r="4.5" fill="#2a78d6" stroke="#2a78d6" stroke-width="2"/>
+<text x="189.8" y="356" font-size="11" fill="#898781" text-anchor="middle">8/4</text>
+<circle cx="196.1" cy="200.7" r="4.5" fill="#2a78d6" stroke="#2a78d6" stroke-width="2"/>
+<text x="196.1" y="356" font-size="11" fill="#898781" text-anchor="middle">8/5</text>
+<circle cx="202.5" cy="235.7" r="4.5" fill="#2a78d6" stroke="#2a78d6" stroke-width="2"/>
+<text x="202.5" y="356" font-size="11" fill="#898781" text-anchor="middle">8/6</text>
+<circle cx="208.8" cy="250.5" r="4.5" fill="#2a78d6" stroke="#2a78d6" stroke-width="2"/>
+<text x="208.8" y="356" font-size="11" fill="#898781" text-anchor="middle">8/7</text>
+<circle cx="215.2" cy="250.9" r="4.5" fill="#2a78d6" stroke="#2a78d6" stroke-width="2"/>
+<text x="215.2" y="356" font-size="11" fill="#898781" text-anchor="middle">8/10</text>
+<circle cx="221.6" cy="249.9" r="4.5" fill="#2a78d6" stroke="#2a78d6" stroke-width="2"/>
+<text x="221.6" y="356" font-size="11" fill="#898781" text-anchor="middle">8/11</text>
+<circle cx="227.9" cy="233.9" r="4.5" fill="#2a78d6" stroke="#2a78d6" stroke-width="2"/>
+<text x="227.9" y="356" font-size="11" fill="#898781" text-anchor="middle">8/12</text>
+<circle cx="234.3" cy="215.9" r="4.5" fill="#2a78d6" stroke="#2a78d6" stroke-width="2"/>
+<text x="234.3" y="356" font-size="11" fill="#898781" text-anchor="middle">8/13</text>
+<circle cx="240.6" cy="205.4" r="4.5" fill="#2a78d6" stroke="#2a78d6" stroke-width="2"/>
+<text x="240.6" y="356" font-size="11" fill="#898781" text-anchor="middle">8/14</text>
+<circle cx="247.0" cy="202.0" r="4.5" fill="#2a78d6" stroke="#2a78d6" stroke-width="2"/>
+<text x="247.0" y="356" font-size="11" fill="#898781" text-anchor="middle">8/18</text>
+<circle cx="253.4" cy="234.7" r="4.5" fill="#2a78d6" stroke="#2a78d6" stroke-width="2"/>
+<text x="253.4" y="356" font-size="11" fill="#898781" text-anchor="middle">8/19</text>
+<circle cx="259.7" cy="196.1" r="4.5" fill="#2a78d6" stroke="#2a78d6" stroke-width="2"/>
+<text x="259.7" y="356" font-size="11" fill="#898781" text-anchor="middle">8/20</text>
+<circle cx="266.1" cy="188.2" r="4.5" fill="#2a78d6" stroke="#2a78d6" stroke-width="2"/>
+<text x="266.1" y="356" font-size="11" fill="#898781" text-anchor="middle">8/21</text>
+<circle cx="272.4" cy="200.1" r="4.5" fill="#2a78d6" stroke="#2a78d6" stroke-width="2"/>
+<text x="272.4" y="356" font-size="11" fill="#898781" text-anchor="middle">8/24</text>
+<circle cx="278.8" cy="198.7" r="4.5" fill="#2a78d6" stroke="#2a78d6" stroke-width="2"/>
+<text x="278.8" y="356" font-size="11" fill="#898781" text-anchor="middle">8/25</text>
+<circle cx="285.2" cy="196.7" r="4.5" fill="#2a78d6" stroke="#2a78d6" stroke-width="2"/>
+<text x="285.2" y="356" font-size="11" fill="#898781" text-anchor="middle">8/26</text>
+<circle cx="291.5" cy="188.2" r="4.5" fill="#2a78d6" stroke="#2a78d6" stroke-width="2"/>
+<text x="291.5" y="356" font-size="11" fill="#898781" text-anchor="middle">8/27</text>
+<circle cx="297.9" cy="203.8" r="4.5" fill="#2a78d6" stroke="#2a78d6" stroke-width="2"/>
+<text x="297.9" y="356" font-size="11" fill="#898781" text-anchor="middle">8/28</text>
+<circle cx="304.2" cy="199.5" r="4.5" fill="#2a78d6" stroke="#2a78d6" stroke-width="2"/>
+<text x="304.2" y="356" font-size="11" fill="#898781" text-anchor="middle">8/31</text>
+<circle cx="310.6" cy="195.7" r="4.5" fill="#2a78d6" stroke="#2a78d6" stroke-width="2"/>
+<text x="310.6" y="356" font-size="11" fill="#898781" text-anchor="middle">9/1</text>
+<circle cx="317.0" cy="211.9" r="4.5" fill="#2a78d6" stroke="#2a78d6" stroke-width="2"/>
+<text x="317.0" y="356" font-size="11" fill="#898781" text-anchor="middle">9/2</text>
+<circle cx="323.3" cy="215.3" r="4.5" fill="#2a78d6" stroke="#2a78d6" stroke-width="2"/>
+<text x="323.3" y="356" font-size="11" fill="#898781" text-anchor="middle">9/3</text>
+<circle cx="329.7" cy="205.0" r="4.5" fill="#2a78d6" stroke="#2a78d6" stroke-width="2"/>
+<text x="329.7" y="356" font-size="11" fill="#898781" text-anchor="middle">9/4</text>
+<circle cx="336.0" cy="177.7" r="4.5" fill="#2a78d6" stroke="#2a78d6" stroke-width="2"/>
+<text x="336.0" y="356" font-size="11" fill="#898781" text-anchor="middle">9/7</text>
+<circle cx="342.4" cy="175.5" r="4.5" fill="#2a78d6" stroke="#2a78d6" stroke-width="2"/>
+<text x="342.4" y="356" font-size="11" fill="#898781" text-anchor="middle">9/8</text>
+<circle cx="348.8" cy="162.7" r="4.5" fill="#2a78d6" stroke="#2a78d6" stroke-width="2"/>
+<text x="348.8" y="356" font-size="11" fill="#898781" text-anchor="middle">9/9</text>
+<circle cx="355.1" cy="163.3" r="4.5" fill="#2a78d6" stroke="#2a78d6" stroke-width="2"/>
+<text x="355.1" y="356" font-size="11" fill="#898781" text-anchor="middle">9/10</text>
+<circle cx="361.5" cy="171.6" r="4.5" fill="#2a78d6" stroke="#2a78d6" stroke-width="2"/>
+<text x="361.5" y="356" font-size="11" fill="#898781" text-anchor="middle">9/11</text>
+<circle cx="367.8" cy="194.9" r="4.5" fill="#2a78d6" stroke="#2a78d6" stroke-width="2"/>
+<text x="367.8" y="356" font-size="11" fill="#898781" text-anchor="middle">9/14</text>
+<circle cx="374.2" cy="196.3" r="4.5" fill="#2a78d6" stroke="#2a78d6" stroke-width="2"/>
+<text x="374.2" y="356" font-size="11" fill="#898781" text-anchor="middle">9/15</text>
+<circle cx="380.6" cy="182.3" r="4.5" fill="#2a78d6" stroke="#2a78d6" stroke-width="2"/>
+<text x="380.6" y="356" font-size="11" fill="#898781" text-anchor="middle">9/16</text>
+<circle cx="386.9" cy="185.2" r="4.5" fill="#2a78d6" stroke="#2a78d6" stroke-width="2"/>
+<text x="386.9" y="356" font-size="11" fill="#898781" text-anchor="middle">9/17</text>
+<circle cx="393.3" cy="162.5" r="4.5" fill="#2a78d6" stroke="#2a78d6" stroke-width="2"/>
+<text x="393.3" y="356" font-size="11" fill="#898781" text-anchor="middle">9/18</text>
+<circle cx="399.6" cy="160.3" r="4.5" fill="#2a78d6" stroke="#2a78d6" stroke-width="2"/>
+<text x="399.6" y="356" font-size="11" fill="#898781" text-anchor="middle">9/21</text>
+<circle cx="406.0" cy="166.0" r="4.5" fill="#2a78d6" stroke="#2a78d6" stroke-width="2"/>
+<text x="406.0" y="356" font-size="11" fill="#898781" text-anchor="middle">9/22</text>
+<circle cx="412.4" cy="161.5" r="4.5" fill="#2a78d6" stroke="#2a78d6" stroke-width="2"/>
+<text x="412.4" y="356" font-size="11" fill="#898781" text-anchor="middle">9/23</text>
+<circle cx="418.7" cy="180.5" r="4.5" fill="#2a78d6" stroke="#2a78d6" stroke-width="2"/>
+<text x="418.7" y="356" font-size="11" fill="#898781" text-anchor="middle">9/28</text>
+<circle cx="425.1" cy="181.1" r="4.5" fill="#2a78d6" stroke="#2a78d6" stroke-width="2"/>
+<text x="425.1" y="356" font-size="11" fill="#898781" text-anchor="middle">9/29</text>
+<circle cx="431.4" cy="178.9" r="4.5" fill="#2a78d6" stroke="#2a78d6" stroke-width="2"/>
+<text x="431.4" y="356" font-size="11" fill="#898781" text-anchor="middle">9/30</text>
+<circle cx="437.8" cy="167.4" r="4.5" fill="#2a78d6" stroke="#2a78d6" stroke-width="2"/>
+<text x="437.8" y="356" font-size="11" fill="#898781" text-anchor="middle">10/1</text>
+<circle cx="444.2" cy="165.8" r="4.5" fill="#2a78d6" stroke="#2a78d6" stroke-width="2"/>
+<text x="444.2" y="356" font-size="11" fill="#898781" text-anchor="middle">10/2</text>
+<circle cx="450.5" cy="179.5" r="4.5" fill="#2a78d6" stroke="#2a78d6" stroke-width="2"/>
+<text x="450.5" y="356" font-size="11" fill="#898781" text-anchor="middle">10/6</text>
+<circle cx="456.9" cy="189.6" r="4.5" fill="#2a78d6" stroke="#2a78d6" stroke-width="2"/>
+<text x="456.9" y="356" font-size="11" fill="#898781" text-anchor="middle">10/7</text>
+<circle cx="463.2" cy="198.1" r="4.5" fill="#2a78d6" stroke="#2a78d6" stroke-width="2"/>
+<text x="463.2" y="356" font-size="11" fill="#898781" text-anchor="middle">10/8</text>
+<circle cx="469.6" cy="213.5" r="4.5" fill="#2a78d6" stroke="#2a78d6" stroke-width="2"/>
+<text x="469.6" y="356" font-size="11" fill="#898781" text-anchor="middle">10/12</text>
+<circle cx="476.0" cy="246.2" r="4.5" fill="#2a78d6" stroke="#2a78d6" stroke-width="2"/>
+<text x="476.0" y="356" font-size="11" fill="#898781" text-anchor="middle">10/13</text>
+<circle cx="482.3" cy="251.1" r="4.5" fill="#2a78d6" stroke="#2a78d6" stroke-width="2"/>
+<text x="482.3" y="356" font-size="11" fill="#898781" text-anchor="middle">10/14</text>
+<circle cx="488.7" cy="282.8" r="4.5" fill="#2a78d6" stroke="#2a78d6" stroke-width="2"/>
+<text x="488.7" y="356" font-size="11" fill="#898781" text-anchor="middle">10/15</text>
+<circle cx="495.0" cy="280.8" r="4.5" fill="#2a78d6" stroke="#2a78d6" stroke-width="2"/>
+<text x="495.0" y="356" font-size="11" fill="#898781" text-anchor="middle">10/16</text>
+<circle cx="501.4" cy="279.8" r="4.5" fill="#2a78d6" stroke="#2a78d6" stroke-width="2"/>
+<text x="501.4" y="356" font-size="11" fill="#898781" text-anchor="middle">10/19</text>
+<circle cx="507.8" cy="290.7" r="4.5" fill="#2a78d6" stroke="#2a78d6" stroke-width="2"/>
+<text x="507.8" y="356" font-size="11" fill="#898781" text-anchor="middle">10/20</text>
+<circle cx="514.1" cy="276.4" r="4.5" fill="#2a78d6" stroke="#2a78d6" stroke-width="2"/>
+<text x="514.1" y="356" font-size="11" fill="#898781" text-anchor="middle">10/21</text>
+<circle cx="520.5" cy="290.7" r="4.5" fill="#2a78d6" stroke="#2a78d6" stroke-width="2"/>
+<text x="520.5" y="356" font-size="11" fill="#898781" text-anchor="middle">10/22</text>
+<circle cx="526.8" cy="279.8" r="4.5" fill="#2a78d6" stroke="#2a78d6" stroke-width="2"/>
+<text x="526.8" y="356" font-size="11" fill="#898781" text-anchor="middle">10/23</text>
+<circle cx="533.2" cy="280.2" r="4.5" fill="#2a78d6" stroke="#2a78d6" stroke-width="2"/>
+<text x="533.2" y="356" font-size="11" fill="#898781" text-anchor="middle">10/26</text>
+<circle cx="539.6" cy="266.9" r="4.5" fill="#2a78d6" stroke="#2a78d6" stroke-width="2"/>
+<text x="539.6" y="356" font-size="11" fill="#898781" text-anchor="middle">10/27</text>
+<circle cx="545.9" cy="237.3" r="4.5" fill="#2a78d6" stroke="#2a78d6" stroke-width="2"/>
+<text x="545.9" y="356" font-size="11" fill="#898781" text-anchor="middle">10/28</text>
+<circle cx="552.3" cy="229.5" r="4.5" fill="#2a78d6" stroke="#2a78d6" stroke-width="2"/>
+<text x="552.3" y="356" font-size="11" fill="#898781" text-anchor="middle">10/29</text>
+<circle cx="558.6" cy="251.3" r="4.5" fill="#2a78d6" stroke="#2a78d6" stroke-width="2"/>
+<text x="558.6" y="356" font-size="11" fill="#898781" text-anchor="middle">10/30</text>
+<circle cx="565.0" cy="240.4" r="4.5" fill="#2a78d6" stroke="#2a78d6" stroke-width="2"/>
+<text x="565.0" y="356" font-size="11" fill="#898781" text-anchor="middle">11/2</text>
+<circle cx="571.4" cy="255.3" r="4.5" fill="#2a78d6" stroke="#2a78d6" stroke-width="2"/>
+<text x="571.4" y="356" font-size="11" fill="#898781" text-anchor="middle">11/3</text>
+<circle cx="577.7" cy="255.7" r="4.5" fill="#2a78d6" stroke="#2a78d6" stroke-width="2"/>
+<text x="577.7" y="356" font-size="11" fill="#898781" text-anchor="middle">11/4</text>
+<circle cx="584.1" cy="282.4" r="4.5" fill="#2a78d6" stroke="#2a78d6" stroke-width="2"/>
+<text x="584.1" y="356" font-size="11" fill="#898781" text-anchor="middle">11/5</text>
+<circle cx="590.4" cy="309.1" r="4.5" fill="#2a78d6" stroke="#2a78d6" stroke-width="2"/>
+<text x="590.4" y="356" font-size="11" fill="#898781" text-anchor="middle">11/6</text>
+<circle cx="596.8" cy="308.3" r="4.5" fill="#2a78d6" stroke="#2a78d6" stroke-width="2"/>
+<text x="596.8" y="356" font-size="11" fill="#898781" text-anchor="middle">11/9</text>
+<circle cx="603.2" cy="293.0" r="4.5" fill="#2a78d6" stroke="#2a78d6" stroke-width="2"/>
+<text x="603.2" y="356" font-size="11" fill="#898781" text-anchor="middle">11/10</text>
+<circle cx="609.5" cy="279.8" r="4.5" fill="#2a78d6" stroke="#2a78d6" stroke-width="2"/>
+<text x="609.5" y="356" font-size="11" fill="#898781" text-anchor="middle">11/11</text>
+<circle cx="615.9" cy="284.5" r="4.5" fill="#2a78d6" stroke="#2a78d6" stroke-width="2"/>
+<text x="615.9" y="356" font-size="11" fill="#898781" text-anchor="middle">11/12</text>
+<circle cx="622.2" cy="292.1" r="4.5" fill="#2a78d6" stroke="#2a78d6" stroke-width="2"/>
+<text x="622.2" y="356" font-size="11" fill="#898781" text-anchor="middle">11/13</text>
+<circle cx="628.6" cy="311.6" r="4.5" fill="#2a78d6" stroke="#2a78d6" stroke-width="2"/>
+<text x="628.6" y="356" font-size="11" fill="#898781" text-anchor="middle">11/16</text>
+<circle cx="635.0" cy="316.0" r="4.5" fill="#2a78d6" stroke="#2a78d6" stroke-width="2"/>
+<text x="635.0" y="356" font-size="11" fill="#898781" text-anchor="middle">11/17</text>
+<circle cx="641.3" cy="306.7" r="4.5" fill="#2a78d6" stroke="#2a78d6" stroke-width="2"/>
+<text x="641.3" y="356" font-size="11" fill="#898781" text-anchor="middle">11/18</text>
+<circle cx="647.7" cy="298.8" r="4.5" fill="#2a78d6" stroke="#2a78d6" stroke-width="2"/>
+<text x="647.7" y="356" font-size="11" fill="#898781" text-anchor="middle">11/19</text>
+<circle cx="654.0" cy="313.0" r="4.5" fill="#2a78d6" stroke="#2a78d6" stroke-width="2"/>
+<text x="654.0" y="356" font-size="11" fill="#898781" text-anchor="middle">11/20</text>
+<circle cx="660.4" cy="318.6" r="4.5" fill="#2a78d6" stroke="#2a78d6" stroke-width="2"/>
+<text x="660.4" y="356" font-size="11" fill="#898781" text-anchor="middle">11/23</text>
+<circle cx="666.8" cy="303.9" r="4.5" fill="#2a78d6" stroke="#2a78d6" stroke-width="2"/>
+<text x="666.8" y="356" font-size="11" fill="#898781" text-anchor="middle">11/24</text>
+<circle cx="673.1" cy="329.8" r="4.5" fill="#2a78d6" stroke="#2a78d6" stroke-width="2"/>
+<text x="673.1" y="356" font-size="11" fill="#898781" text-anchor="middle">11/25</text>
+<text x="673.1" y="351.8" font-size="11.5" font-weight="600" fill="#52514e" text-anchor="middle" style="font-variant-numeric:tabular-nums">103만</text>
+<circle cx="679.5" cy="325.1" r="4.5" fill="#2a78d6" stroke="#2a78d6" stroke-width="2"/>
+<text x="679.5" y="356" font-size="11" fill="#898781" text-anchor="middle">11/26</text>
+<circle cx="685.8" cy="313.6" r="4.5" fill="#2a78d6" stroke="#2a78d6" stroke-width="2"/>
+<text x="685.8" y="356" font-size="11" fill="#898781" text-anchor="middle">11/27</text>
+<circle cx="692.2" cy="287.9" r="4.5" fill="#2a78d6" stroke="#2a78d6" stroke-width="2"/>
+<text x="692.2" y="356" font-size="11" fill="#898781" text-anchor="middle">11/30</text>
+<circle cx="698.6" cy="283.2" r="4.5" fill="#2a78d6" stroke="#2a78d6" stroke-width="2"/>
+<text x="698.6" y="356" font-size="11" fill="#898781" text-anchor="middle">12/1</text>
+<circle cx="704.9" cy="277.0" r="4.5" fill="#2a78d6" stroke="#2a78d6" stroke-width="2"/>
+<text x="704.9" y="356" font-size="11" fill="#898781" text-anchor="middle">12/2</text>
+<circle cx="711.3" cy="267.7" r="4.5" fill="#2a78d6" stroke="#2a78d6" stroke-width="2"/>
+<text x="711.3" y="356" font-size="11" fill="#898781" text-anchor="middle">12/3</text>
+<circle cx="717.6" cy="284.7" r="4.5" fill="#2a78d6" stroke="#2a78d6" stroke-width="2"/>
+<text x="717.6" y="356" font-size="11" fill="#898781" text-anchor="middle">12/4</text>
+<circle cx="724.0" cy="288.5" r="4.5" fill="#2a78d6" stroke="#2a78d6" stroke-width="2"/>
+<text x="724.0" y="356" font-size="11" fill="#898781" text-anchor="middle">12/7</text>
+<text x="724.0" y="276.5" font-size="11.5" font-weight="600" fill="#52514e" text-anchor="middle" style="font-variant-numeric:tabular-nums">123만</text>
+<circle cx="484" cy="66" r="4.5" fill="#2a78d6" stroke="#2a78d6" stroke-width="2"/>
+<text x="494" y="70" font-size="11" fill="#52514e">확인 종가</text>
+<circle cx="564" cy="66" r="4.5" fill="#fcfcfb" stroke="#2a78d6" stroke-width="2"/>
+<text x="574" y="70" font-size="11" fill="#52514e">역산·장중(점선)</text>
+<text x="24" y="386" font-size="10.5" fill="#898781">출처: 트레이딩뷰 KRX 피드·야후 파이낸스·과거 리포트 종합</text>
+</svg>
