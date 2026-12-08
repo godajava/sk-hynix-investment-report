@@ -1,137 +1,127 @@
 {
- "fetchedAt": "2026-12-08 09:07 KST",
+ "fetchedAt": "2026-12-08 15:53 KST",
  "query": "SK하이닉스 when:7d",
  "source": "Google News RSS",
  "items": [
   {
-   "title": "[We Do Together] 좋은 기술이 세상에 나올 수 있도록… SK하이닉스가 협력사의 ‘자금 숨통’을 틔우는 법",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9Gb0V5cnZQWFNnSF9vOVRBOUlHZmkzc3lyckFqRV9sUC0xbzJYTkN5X1hodko5T25mVE8xblgybHJuWThDNlJqQXFGRGdRSU5jdmx4aWFDU1kzZw?oc=5",
-   "source": "SK hynix",
+   "title": "SK하이닉스, 거래관계 넘어 금융 지원…반도체 정책펀드 800억원 약정",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE13bEgyUEVuU1JmXy00UC03RDM4T3ppQm1HN1BIaUVlR2ZKRHRqTUtCSHFJbzlYQm82YlRPd2xwTTd5SW5BWGl0b1lFYy1aWEtZMVEwYVJqclBILWp1ZHJtVWVrTGo?oc=5",
+   "source": "매일일보",
    "date": "2026-12-08",
-   "datetime": "2026-12-08 09:00 KST",
+   "datetime": "2026-12-08 14:20 KST",
    "signal": {
     "cls": "flat",
     "label": "중립",
     "emoji": "⚪"
-   },
-   "summary": "SK하이닉스가 협력사 자금 지원 프로그램으로 협력사의 유동성 부담을 덜어준다는 SK하이닉스 뉴스룸 기사(12/8 09:00, 동반성장 소식, 판정 요인 아님)."
+   }
   },
   {
-   "title": "번스타인, 삼성전자·SK하이닉스 목표가 대폭 하향",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxObHZQZXZGMFBQZ014VWU2bWNReVdjX3pKc2lXbi04VnFDaHNLaWhHX2Nxbi1icjZTaEwxdWx2Y25ZVWFQX2t2QUV6bWFabC00MWpJbHQtNjZfZE9wUDMzczBwWDBxSGstR29DdjRMenEtTVlLQXpESWlIZGhXRkN0MWptSkJFUnhu0gGcAUFVX3lxTE1JWmd1S3VlbUJJbFF3VEhvUzdrWTI3Qmg4WmUwYlRIM0owbFBzY3AwWkxjbjhnd0c1YjNFcDAwYmMxRlZMTExNeDJMQm0zbzdLVmxpdDBYYnUyd1dYbllYQXFXTHllNDl5ci1YdERtQjdSNGVJTGlya2U3QWdVQUE3WmFXTEp1NXU4TVFtN0hHcU9tSUtWdG5LcFRnZw?oc=5",
-   "source": "Chosunbiz",
+   "title": "SK하이닉스, 협력사 금융지원 확대…저금리·무이자 대출에 보증료 전액 지원",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1FR2k4TjRiVEhQcE1QSmxUSHZjTmZZbTNxNTRIR0gyU3UwZklYUXBiNTRLcEN2ZHQtbEhDNXFZS1R6c2plRkVGTDdWeTVQcEhlMlZEX3hzbUhrb3dpUVNWdHFudGxtX2JmUHpPbg?oc=5",
+   "source": "메디컬투데이",
    "date": "2026-12-08",
-   "datetime": "2026-12-08 08:27 KST",
-   "signal": {
-    "cls": "down",
-    "label": "악재",
-    "emoji": "🔴"
-   },
-   "summary": "번스타인이 삼성전자·SK하이닉스 목표주가를 대폭 하향했다는 Chosunbiz 기사(12/8 08:27, 제목 기준 — 목표가 수치·근거는 원문 미확인; 12/7 마이크론 투자의견 하향과 같은 맥락으로 보이며 섹션 06·F1 마감 재평가 대상)."
-  },
-  {
-   "title": "中 YMTC, 낸드 물량서 'SK하이닉스' 앞지르나…'청주 19조'로 맞선다",
-   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9qa1N3T3c3N2pWSlJRNmMwZEpRUmQyMVhqOXJhb3RWVm1MYm5xLTFDMkdURndYdFhXMjNZS20wZlQwZEdEOVhjeDB6OA?oc=5",
-   "source": "아이뉴스24",
-   "date": "2026-12-08",
-   "datetime": "2026-12-08 07:00 KST",
+   "datetime": "2026-12-08 14:11 KST",
    "signal": {
     "cls": "flat",
     "label": "중립",
     "emoji": "⚪"
-   },
-   "summary": "중국 YMTC가 낸드 물량에서 SK하이닉스를 앞지를 수 있다는 전망 속에 SK하이닉스가 청주 19조원 투자로 맞선다는 아이뉴스24 기사(12/8 07:00, 제목 기준)."
+   }
   },
   {
-   "title": "마이크론 6.8% 급락, 삼성전자·SK하이닉스가 더 걱정되는 이유",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBUZXpVR0FtLUw4Zi1sb2xHMXRZcy1LTnktbjZEOE9PYW0zWUdFV0xfaHh4Rm1ZNmV0NjNvTnFiYVhaVlFpZ0I2dEt2U0Exd1NyN2NpclBGb3BScDhRYXc?oc=5",
-   "source": "YTN",
+   "title": "\"'해킹 공포' 퍼지는데\"···SK하이닉스, 정보보호 투자 '제자리'",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA2Zl9Qc0YzQmEyRE9SalFvUENnWEhRLTkyNkFoUFlxbHlac1R2MnZ1cF9Xem5ZRmFqTEJpV0t1MEdVV1Y4amNmeUlaN0RCZUxBUHMxcURmMUtmLXZmZVhRY0ZYYWNMNF9BblE?oc=5",
+   "source": "서울파이낸스",
    "date": "2026-12-08",
-   "datetime": "2026-12-08 06:49 KST",
-   "signal": {
-    "cls": "down",
-    "label": "악재",
-    "emoji": "🔴"
-   },
-   "summary": "마이크론이 6.8% 급락한 데 따라 삼성전자·SK하이닉스에 더 큰 우려가 있다는 YTN 기사(12/8 06:49; 12/7 美 정규장 마이크론 -6.73%·Bernstein 하향 보도, 이유는 원문 미확인)."
-  },
-  {
-   "title": "호남 반도체 클러스터에 삼전-SK하이닉스 출신 전문가",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE43Q3RGT3pYR2xUQzVCZS1kbTRaTDlTcklIWmJ6THctY3FqdUJrMVg3X3RjdGdmSDBuYU1rS1BTV3JUZ2lWMUhNVktMeTdkNUVMQWo5TjZXcjBDT0pyVWRZTXBtQWFRN2x5WEV6dElWa1JGbjgyZFHSAWZBVV95cUxNeWtBSG1TNTBESDlJMTVZWEppOUVmRnlrSUgtclhnWTRDZFctbUJHaW1SR2syR3g2RFlRNHJLaW9IZXNjdHJqcGVlYjd6SHUtUW54NS1laURpRUUyZmtjVDBKUmh4TlE?oc=5",
-   "source": "동아일보",
-   "date": "2026-12-08",
-   "datetime": "2026-12-08 04:30 KST",
+   "datetime": "2026-12-08 13:00 KST",
    "signal": {
     "cls": "flat",
     "label": "중립",
     "emoji": "⚪"
-   },
-   "summary": "호남 반도체 클러스터에 삼성전자·SK하이닉스 출신 전문가가 합류했다는 동아일보 기사(12/8 04:30, 지역 정책 소식, 판정 요인 아님)."
+   }
   },
   {
-   "title": "뱅크오브아메리카 \"2030년 메모리 매출 2774조 원\"…SK하이닉스 최선호주 꼽은 이유",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQUG8yNUhMb21zbjBQV1lsX3VPYjE2aUVqRGZST0hNanNMZEJMaC1Sb003OTI4TlczbGlVUzlCTUZUQlNmRDlFT0dHUGh0bUo4ZGFBWm8xR3pTaU1CU01RckZ0bGdMTGNrc245Um41Ym5XLW10SWJudDZUT1FuSDhDUXlR?oc=5",
-   "source": "글로벌이코노믹",
-   "date": "2026-12-07",
-   "datetime": "2026-12-07 18:39 KST",
+   "title": "삼성전자·SK하이닉스 국내 투자 확대에 코스닥 장비기업 수주 확대 '호재'",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5ZZ193VVhSLWdEQks2cVpxVXRnWi1reWxxLVQ3cWJ5ckpybnNZVF9ZLXozNDFFczVURE9reVBlSnQyWlNJOGt4dThFSnZ6RlI2SlpXbWhlSVR2MWxY?oc=5",
+   "source": "뉴스핌",
+   "date": "2026-12-08",
+   "datetime": "2026-12-08 11:31 KST",
    "signal": {
     "cls": "up",
     "label": "호재",
     "emoji": "🟢"
-   },
-   "summary": "뱅크오브아메리카가 2030년 메모리 매출을 약 2,774조원으로 전망하고 SK하이닉스를 최선호주로 꼽았다는 글로벌이코노믹 기사(12/7 18:39, 제목 기준 수치; 업황 장기 긍정 의견)."
+   }
   },
   {
-   "title": "美 59조 낸드 팹 접은 SK하이닉스…‘日 키옥시아 카드’ 만지작",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5Nc3pVcmpNV2VRcW5LSmVaRk9JakRsa0VEc1hJTXIxTHdXNXhSTEFSdVBhQjRnazlEQy04NFNFQ3dOX1pSS3lqU3p5dDVLRG5wVHg3TGpHc3o1ZGR4SkM3UDY5X0c?oc=5",
-   "source": "서울경제TV",
-   "date": "2026-12-07",
-   "datetime": "2026-12-07 18:38 KST",
+   "title": "SK하이닉스 가동 목전…환경 카드 꺼낸 안성시",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBPdmVXOE5aSDI5VTNYb01yN0dVMzV2MWNaMXE1M0RYSUFBTDRjTFQ4c0tRMEZnaWNkQmMzczliRVltbjhiV3lkMHpXd1hhOWlzQzRz0gFYQVVfeXFMTUVHWnV5TFhlYnZRMEprMHk4V0ZXZ1I2RGRZVEw1Z1FUX2k4cWFQakIyNXN1Nlk3ZGNIUXRmeXk2cGVhN2E4ZWIyZ0F6YjlvbkJJelItb1NTRw?oc=5",
+   "source": "SBS Biz",
+   "date": "2026-12-08",
+   "datetime": "2026-12-08 11:28 KST",
    "signal": {
     "cls": "flat",
     "label": "중립",
     "emoji": "⚪"
-   },
-   "summary": "미국 59조원 낸드 팹 계획을 접은 SK하이닉스가 일본 키옥시아 지분 활용 카드를 검토한다는 서울경제TV 기사(12/7 18:38, 제목 기준)."
+   }
   },
   {
-   "title": "SK하이닉스·TSMC, '젠슨 황 리스크'에 공급망 다변화 주목",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5HeGdqR3h2VTV3VzRnd2ZJRkZqMUM0dHY2UVcwUU9PRk5pLU1MdkhYdXhEVWxzZnVidUdrNWxVa2MzckRiWXJoSmlpRnFkbTI1clFKNU91VWRxUzZGWnEyUdIBeEFVX3lxTE5IOEFPSlNIY1p6TlFya0M3MTl3Wl9JdzV1RVNPd2RRSko1cFVrVFJ4TWZmNWYyalJ5NEh2VkRfVDV1VjdYaVJoeDdkUHd6YzRQeTdvWWpPLVJ4TExOZmhCN1I1X0FQQ1k1VGZMWmxTbVgzZ1hNQ3dKYQ?oc=5",
-   "source": "뉴시스",
-   "date": "2026-12-07",
-   "datetime": "2026-12-07 18:04 KST",
-   "signal": {
-    "cls": "down",
-    "label": "악재",
-    "emoji": "🔴"
-   },
-   "summary": "SK하이닉스·TSMC가 엔비디아(젠슨 황) 리스크에 대비해 공급망·고객 다변화에 주목한다는 뉴시스 기사(12/7 18:04; 엔비디아 보고서 지연 이슈 관련, 제목 기준)."
-  },
-  {
-   "title": "SK하이닉스, 美 낸드 투자 철회 배경엔 ‘中 장비 규제’",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOVUtoNWNNWTBlVWc4RUNIdTUwblRRYTQxZ1lrVWliMTFpMWFVX2VCU09pdzVkN3FId0hMV3RLNE45OUFlRHhKOUYwQlVObU54VU1KM2ljZEVFTXo3M0xQdGZDMnJFdHVWT29mc29Vb2NNbjRpX0VsNll5ZWVFY0pZS1EyWFV4TUJWc2NFMWpiQQ?oc=5",
-   "source": "Naver Blog",
-   "date": "2026-12-07",
-   "datetime": "2026-12-07 17:31 KST",
-   "signal": {
-    "cls": "down",
-    "label": "악재",
-    "emoji": "🔴"
-   },
-   "summary": "SK하이닉스의 美 낸드 투자 철회 배경에 중국 장비 규제가 있다는 블로그 글(12/7 17:31, 개인 블로그·출처 불명확이라 참고만)."
-  },
-  {
-   "title": "[핀셋+][SK하이닉스] 재고 20조 육박…창고보다 생산라인서 늘어 : 네이버 블로그",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPcTl0R0c3OE9nTUxMZ3BSenFqNXkxcVg3VUdKODNzZjZSRWFFbzAxMFVqTGp2UjRfTGVxN2xUcmNwaGpQTGZKWUtIMmphcDdJN1lkS21xd1VGVDdtbHd3cmwxOEo1c0lVOHhsSlhPU3g0dEl6cVlFQlpaaGNuQkxXaEdXZTJnVUdlb20xVXBfdw?oc=5",
-   "source": "Naver Blog",
-   "date": "2026-12-07",
-   "datetime": "2026-12-07 17:18 KST",
+   "title": "초고수들, 오전 현대모비스·삼성전자 담아…SK하이닉스 '팔자'",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE11OTBtYVloNWkwVDN5YUZyNmMwYWpsYmthRm0yekJlOTB6MF9LdFJXVTJ3WlZBcGwxRVU0R2NxQlRuTG4yY3F5b3BCZ09ldUxuWGRTdThBYTFPdw?oc=5",
+   "source": "한국경제",
+   "date": "2026-12-08",
+   "datetime": "2026-12-08 10:47 KST",
    "signal": {
     "cls": "flat",
     "label": "중립",
     "emoji": "⚪"
-   },
-   "summary": "SK하이닉스 재고자산이 20조원에 육박하며 생산라인(재공품)에서 늘었다는 딜사이트 분석을 옮긴 블로그 글(12/7 17:18, 제목 기준)."
+   }
+  },
+  {
+   "title": "“SK하이닉스 -50% 물렸다”는 서동주…존 리 “50% 할인된 것”",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1MTDhVTFV3dHI2SHVoQ3kxNWRuWEl3NkJDY01CTEtHNHozRTBlbndGS0drZlJNYl9xY01lRldXUUtsNTFKQ0NOYTZVMmlKZTBRdTZ3aG5NNThCWFBtdlVXai1LUXo?oc=5",
+   "source": "디지털데일리",
+   "date": "2026-12-08",
+   "datetime": "2026-12-08 10:47 KST",
+   "signal": {
+    "cls": "flat",
+    "label": "중립",
+    "emoji": "⚪"
+   }
+  },
+  {
+   "title": "中매체 \"SK하이닉스 美공장 계획 철회, 대중국 기술통제 부작용\"",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9WenZfM3YzMnJxTkJPS2dkOFVaYmlES0RjNUFQbFJ5VEFYN2JuNWItSTZYLXRVbDZnYkdzS0poV2hGcXRXbjJ3Z1BiTVFsR1NRd0JzQVVTQW53NzTSAWBBVV95cUxNRzdvZWhObndUV0V2c1AwMjRhWEZvVFAwejlvTXBwUTI3NnAxM19GSm9FMkNSQVZybTY4SFRJb0wzc3NSaUkxVnpRUnNuSXpSeENFX08yX2tmYm5iMTh6b2I?oc=5",
+   "source": "연합뉴스",
+   "date": "2026-12-08",
+   "datetime": "2026-12-08 10:35 KST",
+   "signal": {
+    "cls": "flat",
+    "label": "중립",
+    "emoji": "⚪"
+   }
+  },
+  {
+   "title": "SK하이닉스, 협력사에 저리 대출·보증 지원 … 반도체 공급망 금융 안전망 강화",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9pN1pWMkhOb3ZPMUVQMlIwbENSTE1oQjVRY19BckRaakd6RnBqWmxaSFNwTktZaG84ZlFvQUFPMHRSUENKWWYxZGJpQTMzRTYwdXVJN3RoZGRNbWZvcVBKZDJyTXJUVWN5Sk5tcG44eVRJQkRyUXh3WmI0Z9IBgAFBVV95cUxPcWdCYXBBR1JSd1hqdEtFR3VMb1dqVGt3dFRfa3ZBa0twQ1gzdjJHRnFWYzFwdWo5WWFVWFRjcV9SM1R6WmlnOWtJcHlJRWxOS2VUUW5LM1pBVEctWGRVR2JTRExackNfNFktdXQ1RDlrdVI4NllSUDVnTmdtSlpwZg?oc=5",
+   "source": "뉴데일리 경제",
+   "date": "2026-12-08",
+   "datetime": "2026-12-08 10:20 KST",
+   "signal": {
+    "cls": "flat",
+    "label": "중립",
+    "emoji": "⚪"
+   }
+  },
+  {
+   "title": "코스피, 미국 AI주 급락 여파에 하락…삼성전자·SK하이닉스 약세",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9WODJkUGM2OS1KSmJsZ0tZYnIyaDZMdTJhLTN0VjBkaWFQN2F6Q2pMXzczWS04djdZV2F6Z3J6cU5ZbE9DdnM0TWdjY0ZkajJIbW9pcVpDSVhyTkZaamNzSExlZzBmWE5DMDFxN1lURQ?oc=5",
+   "source": "전남일보|진일보",
+   "date": "2026-12-08",
+   "datetime": "2026-12-08 10:17 KST",
+   "signal": {
+    "cls": "down",
+    "label": "악재",
+    "emoji": "🔴"
+   }
   }
  ]
 }
