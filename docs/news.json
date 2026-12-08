@@ -1,14 +1,62 @@
 {
- "fetchedAt": "2026-12-08 05:42 KST",
+ "fetchedAt": "2026-12-08 09:07 KST",
  "query": "SK하이닉스 when:7d",
  "source": "Google News RSS",
  "items": [
   {
-   "title": "마이크론 목표가 42%낮춘 번스타인…삼성·SK하이닉스와 달라진 운명?",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5GMDd4OVgxTWR1V0JQVjFzbE96QjZ6REQyRlV0MTFkNVpmeG4wa1RJRks2YW1mbWFNdlBITGxrZUhVek45dk9TR2M2di02eDZVNDZaTDdkUHUtZw?oc=5",
-   "source": "한국경제",
-   "date": "2026-12-07",
-   "datetime": "2026-12-07 23:47 KST",
+   "title": "[We Do Together] 좋은 기술이 세상에 나올 수 있도록… SK하이닉스가 협력사의 ‘자금 숨통’을 틔우는 법",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9Gb0V5cnZQWFNnSF9vOVRBOUlHZmkzc3lyckFqRV9sUC0xbzJYTkN5X1hodko5T25mVE8xblgybHJuWThDNlJqQXFGRGdRSU5jdmx4aWFDU1kzZw?oc=5",
+   "source": "SK hynix",
+   "date": "2026-12-08",
+   "datetime": "2026-12-08 09:00 KST",
+   "signal": {
+    "cls": "flat",
+    "label": "중립",
+    "emoji": "⚪"
+   }
+  },
+  {
+   "title": "번스타인, 삼성전자·SK하이닉스 목표가 대폭 하향",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxObHZQZXZGMFBQZ014VWU2bWNReVdjX3pKc2lXbi04VnFDaHNLaWhHX2Nxbi1icjZTaEwxdWx2Y25ZVWFQX2t2QUV6bWFabC00MWpJbHQtNjZfZE9wUDMzczBwWDBxSGstR29DdjRMenEtTVlLQXpESWlIZGhXRkN0MWptSkJFUnhu0gGcAUFVX3lxTE1JWmd1S3VlbUJJbFF3VEhvUzdrWTI3Qmg4WmUwYlRIM0owbFBzY3AwWkxjbjhnd0c1YjNFcDAwYmMxRlZMTExNeDJMQm0zbzdLVmxpdDBYYnUyd1dYbllYQXFXTHllNDl5ci1YdERtQjdSNGVJTGlya2U3QWdVQUE3WmFXTEp1NXU4TVFtN0hHcU9tSUtWdG5LcFRnZw?oc=5",
+   "source": "Chosunbiz",
+   "date": "2026-12-08",
+   "datetime": "2026-12-08 08:27 KST",
+   "signal": {
+    "cls": "down",
+    "label": "악재",
+    "emoji": "🔴"
+   }
+  },
+  {
+   "title": "中 YMTC, 낸드 물량서 'SK하이닉스' 앞지르나…'청주 19조'로 맞선다",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9qa1N3T3c3N2pWSlJRNmMwZEpRUmQyMVhqOXJhb3RWVm1MYm5xLTFDMkdURndYdFhXMjNZS20wZlQwZEdEOVhjeDB6OA?oc=5",
+   "source": "아이뉴스24",
+   "date": "2026-12-08",
+   "datetime": "2026-12-08 07:00 KST",
+   "signal": {
+    "cls": "flat",
+    "label": "중립",
+    "emoji": "⚪"
+   }
+  },
+  {
+   "title": "마이크론 6.8% 급락, 삼성전자·SK하이닉스가 더 걱정되는 이유",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBUZXpVR0FtLUw4Zi1sb2xHMXRZcy1LTnktbjZEOE9PYW0zWUdFV0xfaHh4Rm1ZNmV0NjNvTnFiYVhaVlFpZ0I2dEt2U0Exd1NyN2NpclBGb3BScDhRYXc?oc=5",
+   "source": "YTN",
+   "date": "2026-12-08",
+   "datetime": "2026-12-08 06:49 KST",
+   "signal": {
+    "cls": "down",
+    "label": "악재",
+    "emoji": "🔴"
+   }
+  },
+  {
+   "title": "호남 반도체 클러스터에 삼전-SK하이닉스 출신 전문가",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE43Q3RGT3pYR2xUQzVCZS1kbTRaTDlTcklIWmJ6THctY3FqdUJrMVg3X3RjdGdmSDBuYU1rS1BTV3JUZ2lWMUhNVktMeTdkNUVMQWo5TjZXcjBDT0pyVWRZTXBtQWFRN2x5WEV6dElWa1JGbjgyZFHSAWZBVV95cUxNeWtBSG1TNTBESDlJMTVZWEppOUVmRnlrSUgtclhnWTRDZFctbUJHaW1SR2syR3g2RFlRNHJLaW9IZXNjdHJqcGVlYjd6SHUtUW54NS1laURpRUUyZmtjVDBKUmh4TlE?oc=5",
+   "source": "동아일보",
+   "date": "2026-12-08",
+   "datetime": "2026-12-08 04:30 KST",
    "signal": {
     "cls": "flat",
     "label": "중립",
@@ -64,65 +112,16 @@
    }
   },
   {
-   "title": "삼성전자·SK하이닉스 이틀째 하락…AI 성장 우려에 반등 실패",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBqQ3dCbHBTY2lCQzlrQWJ5ejlRM19BOHFDYW5sR0xzRWUwRHFCaG1GNl92OEd3b0Z5ekRMVXpPN0VjQi1HN0VsamRad2JMbXVsbG1XSnN6NTF6U1ZmSERiWjRWVTFUMWZBNkNTcTJJYmNJNDBk0gF0QVVfeXFMUGpDd0JscFNjaUJDOWtBYnl6OVEzX0E4cUNhbmxHTHNFZTBEcUJobUY2X3Y4R3dvRnl6RExVek83RWNCLUc3RWxqZFp3YkxtdWxsbVdKc3o1MXpTVmZIRGJaNFZVMVQxZkE2Q1NxMkliY0k0MGQ?oc=5",
-   "source": "산경투데이",
+   "title": "[핀셋+][SK하이닉스] 재고 20조 육박…창고보다 생산라인서 늘어 : 네이버 블로그",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPcTl0R0c3OE9nTUxMZ3BSenFqNXkxcVg3VUdKODNzZjZSRWFFbzAxMFVqTGp2UjRfTGVxN2xUcmNwaGpQTGZKWUtIMmphcDdJN1lkS21xd1VGVDdtbHd3cmwxOEo1c0lVOHhsSlhPU3g0dEl6cVlFQlpaaGNuQkxXaEdXZTJnVUdlb20xVXBfdw?oc=5",
+   "source": "Naver Blog",
    "date": "2026-12-07",
-   "datetime": "2026-12-07 17:05 KST",
+   "datetime": "2026-12-07 17:18 KST",
    "signal": {
     "cls": "flat",
     "label": "중립",
     "emoji": "⚪"
    }
-  },
-  {
-   "title": "SK하이닉스 청주 인력 1만7천명 전망… 기숙사 3천500실 확충",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE93aVlZVm1LaTFtODJSNjdub0hpOS1jNm5lMGZzXzlQZXNMZnB3ZEhiMlB1c082NkNWNDI2RHNRa3VsT3lDOTFvZm5jVXI4cndRaUpTSGo0eC1lck9oQV9Hc1YzQmFybWR1dHNfek5R0gFuQVVfeXFMT3dpWVlWbUtpMW04MlI2N25vSGk5LWM2bmUwZnNfOVBlc0xmcHdkSGIyUHVzTzY2Q1Y0MjZEc1FrdWxPeUM5MW9mbmNVcjhyd1FpSlNIajR4LWVyT2hBX0dzVjNCYXJtZHV0c196TlE?oc=5",
-   "source": "중부매일",
-   "date": "2026-12-07",
-   "datetime": "2026-12-07 16:48 KST",
-   "signal": {
-    "cls": "flat",
-    "label": "중립",
-    "emoji": "⚪"
-   }
-  },
-  {
-   "title": "SK하이닉스 미국서 집단소송 직면, D램 가격 담합 의혹에 투자자 손실 혐의",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB0UDRBWTFYQnNTakZJTTYweWoxWTlkRXVqNjRubVR1bVItT3NXVjlLUEtvbElZaW01TGh6TWhxQ3B2cFVob2MzNXFRSGhBTVhLa2poZWVOaG9Ca2lCbmQwcnZhaDZKY2g0anJrbTVURnZWVWc?oc=5",
-   "source": "비즈니스포스트",
-   "date": "2026-12-07",
-   "datetime": "2026-12-07 15:35 KST",
-   "signal": {
-    "cls": "down",
-    "label": "악재",
-    "emoji": "🔴"
-   }
-  },
-  {
-   "title": "전남광주 ‘반도체 투톱’에 삼성전자·SK하이닉스 출신 임명",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5OUFpWTGs2dFExTy1nNUxqRVJ1eXdkMlhMVkRPRmVmS0ZXN1JzWExTXzZOTFAzTGNfVzRpeEZGRUtXWUFiVVhRa3Jjd2syU1ZBRXU1b3cwWTMxcHhlMXowNQ?oc=5",
-   "source": "한겨레",
-   "date": "2026-12-07",
-   "datetime": "2026-12-07 14:33 KST",
-   "signal": {
-    "cls": "up",
-    "label": "호재",
-    "emoji": "🟢"
-   }
-  },
-  {
-   "title": "SK하이닉스, 美·日·대만 기술거점 재편…AI 메모리 '공동개발' 승부수",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9tU3JCdndPN0d3aE1HYzZsX3laRlNGNGJIVFlZbmp0Nzg2SGNYeXhCRTNrMER2VFlJUXpVQ1AzdkJHdWdjeWFRNjBHWmdSLVBvQ2xINUpfZHNISHJkTy1hSUFZWF91S0lw?oc=5",
-   "source": "녹색경제신문",
-   "date": "2026-12-07",
-   "datetime": "2026-12-07 13:35 KST",
-   "signal": {
-    "cls": "flat",
-    "label": "중립",
-    "emoji": "⚪"
-   },
-   "summary": "SK하이닉스가 미국·일본·대만 기술 거점을 재편해 AI 메모리 공동개발에 나선다는 녹색경제신문 기사(12/7 13:35, 조직개편 소식, 제목 기준)."
   }
  ]
 }
