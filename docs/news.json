@@ -1,8 +1,44 @@
 {
- "fetchedAt": "2026-12-09 04:28 KST",
+ "fetchedAt": "2026-12-09 09:07 KST",
  "query": "SK하이닉스 when:7d",
  "source": "Google News RSS",
  "items": [
+  {
+   "title": "SK하이닉스 300만원 VS 160만원 반도체 전망 극과 극, 무엇을 믿어야 할까",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBCbVYybld2Y0o1QWZ2a21iZnVpVkhGSVJmNlpVQUtQYUtCYlNHdEdPZllZT3JOcTRidlYyZ25XQmJObDZJZjU2VG1qUU1Ndk9JRFF5TTBOV2xRcE5HSDFhYzZmS3NURjJuaEpHQ21Bd3rSAXRBVV95cUxOYnZqa0xWdGVQY2lhTDRqNGhSVUw0d01jTGV6N0NVVnZNNVFnVTIyN0F0Y01MU3pxSXlveEZCNHlIRXFzMFBKV1dPeUY5TVp5VkFya3JNZTVjWldpZ2djU25aMDI0VElIUWFHNXVTM0lkVmZMMg?oc=5",
+   "source": "연합인포맥스",
+   "date": "2026-12-09",
+   "datetime": "2026-12-09 08:48 KST",
+   "signal": {
+    "cls": "flat",
+    "label": "중립",
+    "emoji": "⚪"
+   }
+  },
+  {
+   "title": "한투證 “SK하이닉스보다 삼성전자 주목…연말 숏커버 기대감”",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOVFZTNUt4OUtUSHNVR1ZoRjFmMGJSNzZJcC11STJmNDZOM0h6M3NlTk1XYktxZnJvcVRFZ21ZVmxOaG1uMTh4b2J3TnA4T2VrTDZzRnpyWGdmdS0tUmNPdmRXckpaRnhLWEI0MGJ3aUxJVWgtbkRQX3dFWHdkd3VDYWpqSFg1WW510gGcAUFVX3lxTE1yZThSS09ITmJsVllEZDNBazB1YXRVT1E3ZTZNUE92dXA3VjlaZHNEQkw2MDZWWUd5ZF8ySTAxTElqQmZ2eTFpRktON2hpMUpXUmFjM21fQUZrbTZvMi1nek11Y2xvZlU5SjhreTBPSVh4VDV3N2h3Zjk3Ymx5anVWdXJTLXAwNC1rVGpFdTBRTW9ZZm1mRi1JRFNJZw?oc=5",
+   "source": "Chosunbiz",
+   "date": "2026-12-09",
+   "datetime": "2026-12-09 08:33 KST",
+   "signal": {
+    "cls": "up",
+    "label": "호재",
+    "emoji": "🟢"
+   }
+  },
+  {
+   "title": "초고수들, SK하이닉스 보통주 담고 레버리지 던져…변동성 강화 대비",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1pVUllcGRmQmMtSnAyaEFFa2lwNXZYamkySGxmRUF1MjNkQTFVeGt2ODVvZ2FqbzUtOWRlekJubWhmTU9PcGV1b0ZCT0NZNlBxSExMZnctZ3F3UQ?oc=5",
+   "source": "한국경제",
+   "date": "2026-12-09",
+   "datetime": "2026-12-09 08:29 KST",
+   "signal": {
+    "cls": "flat",
+    "label": "중립",
+    "emoji": "⚪"
+   }
+  },
   {
    "title": "SK하이닉스 \"中 충칭법인 지분 매각 계획 없다\"",
    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1DVUoydFVoQjRDRDNWMkhHbXBpdjFrcVpxUGFBZ2RReWhPT0hrYm9udFEwVkFhaGkzVnZBZmFxX1RVeFAwRlRWcDA5dw?oc=5",
@@ -33,6 +69,18 @@
    "source": "매일신문",
    "date": "2026-12-08",
    "datetime": "2026-12-08 22:00 KST",
+   "signal": {
+    "cls": "flat",
+    "label": "중립",
+    "emoji": "⚪"
+   }
+  },
+  {
+   "title": "SK하이닉스 \"충칭 팔지 않는다\"…4달 끌던 매각설 일단락",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9JclhOZzF6OTFQRlBDUU9ZNVBKM3o5WHc2aF9MN3lQYmhLVXBtQnBaMGY3MTVvY1FuQWViR0tyTWVnMGhOb2pCR2pLMlA1UlBYNExtbXdoNGhlZXRFLUt2cjJGSWplMHU2UG9N?oc=5",
+   "source": "한스경제",
+   "date": "2026-12-08",
+   "datetime": "2026-12-08 21:18 KST",
    "signal": {
     "cls": "flat",
     "label": "중립",
@@ -74,55 +122,6 @@
     "label": "중립",
     "emoji": "⚪"
    }
-  },
-  {
-   "title": "삼성전자·SK하이닉스, 사흘 만에 동반 반등…AI 불확실성 여전",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9HRVphNXZPb29MVy1BdDVWWjh2WVlsMlJwX2l6X0cyTzhkWENXdkhndUxoTHZrMEVQZlpRQW5QbEY0QTU4eG1Ld3cxdURGdG9NTjY0THN2LTFLVG1YdmhTVjhCX2dXdzh4RVZMbWFmNll6RkF40gF0QVVfeXFMT0dFWmE1dk9vb0xXLUF0NVZaOHZZWWwyUnBfaXpfRzJPOGRYQ1d2SGd1TGhMdmswRVBmWlFBblBsRjRBNTh4bUt3dzF1REZ0b01ONjRMc3YtMUtUbVh2aFNWOEJfZ1d3OHhFVkxtYWY2WXpGQXg?oc=5",
-   "source": "산경투데이",
-   "date": "2026-12-08",
-   "datetime": "2026-12-08 17:05 KST",
-   "signal": {
-    "cls": "up",
-    "label": "호재",
-    "emoji": "🟢"
-   }
-  },
-  {
-   "title": "SK하이닉스, 금융 지원으로 소부장 협력사와의 상생협력 실현",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE93RHJVd2J5b1FvbE5wS3ZGaVZRdkFaN0xiNW8tbXlOd1Q3RzBfX2JYNjRyb2U3RFdKbFBXNklfdURCVjBMeVJVdVRwbXJneEluZUN1QVlpNk9QTzIyYlFsY0ZFbjRyYjBK?oc=5",
-   "source": "한국NGO신문",
-   "date": "2026-12-08",
-   "datetime": "2026-12-08 16:06 KST",
-   "signal": {
-    "cls": "flat",
-    "label": "중립",
-    "emoji": "⚪"
-   }
-  },
-  {
-   "title": "SK하이닉스, '긍정적' 전망 상향…AAA 향한 신용도 검증 본격화",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPSTlhTmphSEtwcHlDWFdmaENzOFd1S0ppV1FnSlNxcmFrRURraVAzSGpKa2pwZ0xkWmEyNmlGa2h4OVRwMmdMZHA2c3NaVkp5SHNQbldXT2NtMVZyUFpPUzBmUzZuSjFyaERCTElMYW03RC1ucU1kR3dmOXZHblVieFIzNA?oc=5",
-   "source": "인베스트조선",
-   "date": "2026-12-08",
-   "datetime": "2026-12-08 14:26 KST",
-   "signal": {
-    "cls": "up",
-    "label": "호재",
-    "emoji": "🟢"
-   }
-  },
-  {
-   "title": "SK하이닉스, 거래관계 넘어 금융 지원…반도체 정책펀드 800억원 약정",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE13bEgyUEVuU1JmXy00UC03RDM4T3ppQm1HN1BIaUVlR2ZKRHRqTUtCSHFJbzlYQm82YlRPd2xwTTd5SW5BWGl0b1lFYy1aWEtZMVEwYVJqclBILWp1ZHJtVWVrTGo?oc=5",
-   "source": "매일일보",
-   "date": "2026-12-08",
-   "datetime": "2026-12-08 14:20 KST",
-   "signal": {
-    "cls": "flat",
-    "label": "중립",
-    "emoji": "⚪"
-   },
-   "summary": "SK하이닉스가 거래 관계를 넘어 협력사 금융 지원에 나서 반도체 정책펀드에 800억원을 약정했다는 매일일보 기사(12/8 14:20, 제목 기준 수치, 판정 요인 아님)."
   }
  ]
 }
