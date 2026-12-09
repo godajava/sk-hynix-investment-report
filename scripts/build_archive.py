@@ -147,6 +147,16 @@ td a:hover {{ text-decoration: underline; }}
 .badge {{ font-size: 12px; font-weight: 700; padding: 2px 8px; border-radius: 3px; background: var(--neutral-bg); color: var(--neutral); white-space: nowrap; }}
 .badge.v-buy {{ background: var(--buy-bg); color: var(--buy); }}
 .badge.v-sell {{ background: var(--sell-bg); color: var(--up); }}
+/* 모바일: 날짜·종가 셀이 nowrap이라 표가 494px로 늘어 가로 스크롤이 생기던 문제 — 여백·글자를 줄이고 줄바꿈 허용 */
+@media (max-width: 640px) {{
+  .sheet {{ padding: 12px 10px 48px; }}
+  h1 {{ font-size: 20px; }}
+  table {{ font-size: 12.5px; }}
+  th, td {{ padding: 8px 6px; }}
+  td.num {{ white-space: normal; }}
+  .pct {{ margin-left: 0; display: inline-block; }}
+  .badge {{ padding: 2px 6px; }}
+}}
 footer {{ margin-top: 32px; padding-top: 16px; border-top: 1px solid var(--hairline-strong); font-size: 12px; color: var(--muted); }}
 </style>
 <script>
