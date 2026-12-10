@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="760" height="400" viewBox="0 0 760 400" font-family='system-ui,-apple-system,"Segoe UI","Malgun Gothic","Apple SD Gothic Neo",sans-serif'>
 <rect width="760" height="400" fill="#fcfcfb" stroke="rgba(11,11,11,0.10)"/>
 <text x="24" y="34" font-size="17" font-weight="700" fill="#0b0b0b">SK하이닉스 주가 흐름 (7/10 ~ 12/10)</text>
-<text x="24" y="54" font-size="12" fill="#52514e">종가 기준, 원. 12/9 종가 122.9만(-3.23%). 12/10은 11:23 장중 잠정 127.3만(+3.58%, 12/9 종가 대비·시가 129.8만·고가 131.2만·저가 125.0만, 야후 지연 시세). 지표는 12/10 11:23 잠정.</text>
+<text x="24" y="54" font-size="12" fill="#52514e">종가 기준, 원. 12/9 종가 122.9만(-3.23%). 12/10은 12:23 장중 잠정 128.3만(+4.39%, 12/9 종가 대비·시가 129.8만·고가 131.2만·저가 125.0만, 야후 지연 시세). 지표는 12/10 12:23 잠정.</text>
 <line x1="88" y1="335.8" x2="724" y2="335.8" stroke="#e1e0d9" stroke-width="1"/>
 <text x="80" y="339.8" font-size="11" fill="#898781" text-anchor="end" style="font-variant-numeric:tabular-nums">100만</text>
 <line x1="88" y1="315.6" x2="724" y2="315.6" stroke="#e1e0d9" stroke-width="1"/>
@@ -30,7 +30,7 @@
 <text x="80" y="97.2" font-size="11" fill="#898781" text-anchor="end" style="font-variant-numeric:tabular-nums">220만</text>
 <line x1="88" y1="336" x2="724" y2="336" stroke="#c3c2b7" stroke-width="1"/>
 <path d="M88.0,97.2 L94.2,165.0 L100.3,151.2 L106.5,117.0 L112.7,165.6 L118.9,181.3 L125.0,166.8 L131.2,168.0 L137.4,150.0 L143.6,182.3 L149.7,170.8 L155.9,224.6 L162.1,254.7 L168.3,270.7 L174.4,190.6 L180.6,221.2 L186.8,219.1 L193.0,200.7 L199.1,235.7 L205.3,250.5 L211.5,250.9 L217.7,249.9 L223.8,233.9 L230.0,215.9 L236.2,205.4 L242.4,202.0 L248.5,234.7 L254.7,196.1 L260.9,188.2 L267.1,200.1 L273.2,198.7 L279.4,196.7 L285.6,188.2 L291.8,203.8 L297.9,199.5 L304.1,195.7 L310.3,211.9 L316.5,215.3 L322.6,205.0 L328.8,177.7 L335.0,175.5 L341.2,162.7 L347.3,163.3 L353.5,171.6 L359.7,194.9 L365.9,196.3 L372.0,182.3 L378.2,185.2 L384.4,162.5 L390.6,160.3 L396.7,166.0 L402.9,161.5 L409.1,180.5 L415.3,181.1 L421.4,178.9 L427.6,167.4 L433.8,165.8 L440.0,179.5 L446.1,189.6 L452.3,198.1 L458.5,213.5 L464.7,246.2 L470.8,251.1 L477.0,282.8 L483.2,280.8 L489.4,279.8 L495.5,290.7 L501.7,276.4 L507.9,290.7 L514.1,279.8 L520.2,280.2 L526.4,266.9 L532.6,237.3 L538.8,229.5 L544.9,251.3 L551.1,240.4 L557.3,255.3 L563.5,255.7 L569.6,282.4 L575.8,309.1 L582.0,308.3 L588.2,293.0 L594.3,279.8 L600.5,284.5 L606.7,292.1 L612.9,311.6 L619.0,316.0 L625.2,306.7 L631.4,298.8 L637.6,313.0 L643.7,318.6 L649.9,303.9 L656.1,329.8 L662.3,325.1 L668.4,313.6 L674.6,287.9 L680.8,283.2 L687.0,277.0 L693.1,267.7 L699.3,284.7 L705.5,288.5 L711.7,281.2 L717.8,289.5" fill="none" stroke="#2a78d6" stroke-width="2"/>
-<path d="M717.8,289.5 L724.0,280.6" fill="none" stroke="#2a78d6" stroke-width="2" stroke-dasharray="5 4"/>
+<path d="M717.8,289.5 L724.0,278.6" fill="none" stroke="#2a78d6" stroke-width="2" stroke-dasharray="5 4"/>
 <circle cx="88.0" cy="97.2" r="4.5" fill="#fcfcfb" stroke="#2a78d6" stroke-width="2"/>
 <text x="88.0" y="356" font-size="11" fill="#898781" text-anchor="middle">7/10</text>
 <text x="88.0" y="85.2" font-size="11.5" font-weight="600" fill="#52514e" text-anchor="middle" style="font-variant-numeric:tabular-nums">218만</text>
@@ -141,9 +141,9 @@
 <circle cx="705.5" cy="288.5" r="4.5" fill="#2a78d6" stroke="#2a78d6" stroke-width="2"/>
 <circle cx="711.7" cy="281.2" r="4.5" fill="#2a78d6" stroke="#2a78d6" stroke-width="2"/>
 <circle cx="717.8" cy="289.5" r="4.5" fill="#2a78d6" stroke="#2a78d6" stroke-width="2"/>
-<circle cx="724.0" cy="280.6" r="4.5" fill="#fcfcfb" stroke="#2a78d6" stroke-width="2"/>
+<circle cx="724.0" cy="278.6" r="4.5" fill="#fcfcfb" stroke="#2a78d6" stroke-width="2"/>
 <text x="724.0" y="356" font-size="11" fill="#898781" text-anchor="middle">12/10</text>
-<text x="724.0" y="268.6" font-size="11.5" font-weight="600" fill="#52514e" text-anchor="middle" style="font-variant-numeric:tabular-nums">127만</text>
+<text x="724.0" y="266.6" font-size="11.5" font-weight="600" fill="#52514e" text-anchor="middle" style="font-variant-numeric:tabular-nums">128만</text>
 <circle cx="484" cy="66" r="4.5" fill="#2a78d6" stroke="#2a78d6" stroke-width="2"/>
 <text x="494" y="70" font-size="11" fill="#52514e">확인 종가</text>
 <circle cx="564" cy="66" r="4.5" fill="#fcfcfb" stroke="#2a78d6" stroke-width="2"/>
