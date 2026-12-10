@@ -1,8 +1,20 @@
 {
- "fetchedAt": "2026-12-10 07:21 KST",
+ "fetchedAt": "2026-12-10 09:08 KST",
  "query": "SK하이닉스 when:7d",
  "source": "Google News RSS",
  "items": [
+  {
+   "title": "초고수들, 삼성전자 쓸어담아…SK하이닉스·코스피 인버스는 매도",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1SeHZsaERUeWwzazJhWkxYVG9NNTZ4dEltTlF4VURkVXQyMmdGLUZLOGNPcXpOcmEwNVdPZnVSZU04V0xidGFZUFNVNmpkcUc0ZmlQSmtIV0xwZw?oc=5",
+   "source": "한국경제",
+   "date": "2026-12-10",
+   "datetime": "2026-12-10 08:30 KST",
+   "signal": {
+    "cls": "down",
+    "label": "악재",
+    "emoji": "🔴"
+   }
+  },
   {
    "title": "日 장비기업도 한국에 공장 짓는다…삼성·SK하이닉스가 끌어당긴 투자",
    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9XeDR5VHpkLWYyWHJXWHYzRkZ3ZXNyeG81RzNWWEU2eXZCQkdwWFk3Vm91SnpmUktPUWE2dlBqT3ZYOWdYejcxZ3laa09UV25KYlFydkFGeUpyYl9q?oc=5",
@@ -113,18 +125,6 @@
     "emoji": "⚪"
    },
    "summary": "SK하이닉스 목표가가 300만원과 160만원으로 갈릴 만큼 반도체 전망이 극과 극이라는 연합인포맥스 기사(12/9 08:48, 제목 기준; 160만원은 모건스탠리 11월 하향과 같은 수준)."
-  },
-  {
-   "title": "중국 충칭법인 지분 매각설 부인!AI가 분석해주는 SK하이닉스 (000660) 상승확률은?",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNR080UmJUdnBhb1FTUTRaejFXMFY3emZRb0NNNnhMN0g3OUlYQXJrdmRqWEhlWEZvTmozdVhpeUhtbHZucTllUld5WG9NYzRmOGZ5MzV0d2pSbzZnZmh6LXVYbUJEMGN5eFNvTkFMVGg2MHVfNnF1cTVwUmYtT2F3YU5pUVlSZw?oc=5",
-   "source": "네이버 프리미엄콘텐츠",
-   "date": "2026-12-09",
-   "datetime": "2026-12-09 08:44 KST",
-   "signal": {
-    "cls": "up",
-    "label": "호재",
-    "emoji": "🟢"
-   }
   }
  ]
 }
