@@ -78,7 +78,9 @@ def price_trend(d, out):
     """일별 종가 라인 차트. 역산치는 흰 채움(hollow) 마커로 구분."""
     h = 400
     pts = d["price_trend"]["points"]  # [{date, close, derived?, intraday?}]
-    p = svg_open(h, d["price_trend"]["title"], d["price_trend"]["subtitle"])
+    # 제목의 기간은 저장된 문자열을 쓰면 일일 갱신 때 이월돼 낡으므로(예: "7/10 ~ 10/14") 점 목록에서 매번 만든다
+    title = f"SK하이닉스 주가 흐름 ({pts[0]['date']} ~ {pts[-1]['date']})"
+    p = svg_open(h, title, d["price_trend"]["subtitle"])
     L, R, T, B = 88, 36, 84, 64
     pw, ph = W - L - R, h - T - B
     vals = [q["close"] for q in pts]
@@ -111,11 +113,36 @@ def price_trend(d, out):
 
     lo_i = vals.index(min(vals))
     hi_i = vals.index(max(vals))
+
+    # x축 날짜 라벨: 점이 많아지면(100개 이상) 전부 찍을 때 서로 겹치므로 월초 위주로 솎는다.
+    # 점이 적으면(<=14) 예전처럼 전부 표시. 마지막 점(현재)의 라벨은 항상 남긴다.
+    def _month(s):
+        try:
+            return int(str(s).split("/")[0])
+        except ValueError:
+            return None
+
+    if len(pts) <= 14:
+        label_idx = set(range(len(pts)))
+    else:
+        kept = [0]
+        for i in range(1, len(pts)):
+            m, pm = _month(pts[i]["date"]), _month(pts[i - 1]["date"])
+            if m is not None and m != pm and X(i) - X(kept[-1]) >= 44:
+                kept.append(i)
+        last = len(pts) - 1
+        while len(kept) > 1 and X(last) - X(kept[-1]) < 44:
+            kept.pop()
+        if kept[-1] != last:
+            kept.append(last)
+        label_idx = set(kept)
+
     for i, q in enumerate(pts):
         x, y = X(i), Y(q["close"])
         fill = SURFACE if (q.get("derived") or q.get("intraday")) else BLUE
         p.append(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="4.5" fill="{fill}" stroke="{BLUE}" stroke-width="2"/>')
-        p.append(f'<text x="{x:.1f}" y="{T + ph + 20}" font-size="11" fill="{MUTED}" text-anchor="middle">{esc(q["date"])}</text>')
+        if i in label_idx:
+            p.append(f'<text x="{x:.1f}" y="{T + ph + 20}" font-size="11" fill="{MUTED}" text-anchor="middle">{esc(q["date"])}</text>')
         if i in (lo_i, hi_i, len(pts) - 1):
             dy = 22 if i == lo_i else -12
             p.append(f'<text x="{x:.1f}" y="{y + dy:.1f}" font-size="11.5" font-weight="600" fill="{INK2}" '
