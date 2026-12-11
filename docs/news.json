@@ -1,137 +1,128 @@
 {
- "fetchedAt": "2026-12-11 09:08 KST",
+ "fetchedAt": "2026-12-11 15:53 KST",
  "query": "SK하이닉스 when:7d",
  "source": "Google News RSS",
  "items": [
   {
-   "title": "SK하이닉스, 말레이에 후공정 거점 구축",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBIbFFSakdKdUxLclZtWHFpajN5NmxoUzVxcjBNUGxYYUg2VDFoWjhyMVg1UHdHZ295OEZ5UF81cXJCRmxzbGZhYlVKdHNPVHMzMGE2aUZ5blbSAVRBVV95cUxQY0VsRmFycHZkbzhQVnJvX1lvbENLMjZVb3lQMEpNUkJlU2hmZnNycFhJTFBsMkdKWTBjVHJWT2tQd0J1NTRMME5mSk5PVl9UUVI4TTQ?oc=5",
-   "source": "세계일보",
+   "title": "[속보] SK하이닉스 -8%‘ 털썩’…코스피 5%대 급락 마감",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5jRElKQmpQRDhBV2ExZEJWUUFWRkVXN0xYSXV0dlJFeXVuSFRjQXFoc0Y3QTl1SEM5cEdxY2tCa1RrdGpPazhlWWFjSzhKN0ZaRDE5LTNzb0NQd1FDRDNXRmw5YU1TNHRKUVpodl81MmpWUzM1a2pVeWdzSFd4Zw?oc=5",
+   "source": "서울신문",
    "date": "2026-12-11",
-   "datetime": "2026-12-11 06:00 KST",
+   "datetime": "2026-12-11 15:33 KST",
+   "signal": {
+    "cls": "down",
+    "label": "악재",
+    "emoji": "🔴"
+   }
+  },
+  {
+   "title": "삼성 기술 빼돌려 SK하이닉스에 시연… 유출 사실 알고 있었나",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOZ0pNRzVLck13V0wtVDZ6amNKRWtMUnZZRG5hai1yZHFsVmhYTVNyQ21iVlpvajNMcDFKODRQY0pWSk1pSnRvMnAtSHFZMHpLaU1xbGVvMW9tRmp2cW04OC1sT1JmdWRoRlZxR0ZWMFFVeXJqNWRsVkIzWElEdk9KVHlNRdIBlwFBVV95cUxOdUJqLXF3ZUI5cTVlZE9UWEhNNzhJcEJBMDFicWpMRS1HS2tjcmVGZl9TVFNuRFljNGlWSTJPeDE5MUFTZjhPQi10YWNXZ2dWckpyUmFFcmI3cVRCSndEeTVsY2pkTGVBN0JhMFBiVTNvY3Myb0hhRWFFMHpQUzBlclowQzFtaUZ2eFRmRk5fNHZLOFZqbkM4?oc=5",
+   "source": "Chosunbiz",
+   "date": "2026-12-11",
+   "datetime": "2026-12-11 14:57 KST",
+   "signal": {
+    "cls": "flat",
+    "label": "중립",
+    "emoji": "⚪"
+   }
+  },
+  {
+   "title": "SK하이닉스, 말레이시아 후공정 기지 신설…국내 증설 맞춰 공급망 재편",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1iajN1OVdHMzhyUkllVlJoeFBIMmk5c0RqOVZwcXVRWnZmVmE5dnVFNVdzenItdEVrbWZjZ3pGb0d6dTlxQklVZElaVElfZ3phaXBGeDFjTTFOWUs2bEdUSHkwTkNzdzhw?oc=5",
+   "source": "녹색경제신문",
+   "date": "2026-12-11",
+   "datetime": "2026-12-11 14:07 KST",
+   "signal": {
+    "cls": "flat",
+    "label": "중립",
+    "emoji": "⚪"
+   }
+  },
+  {
+   "title": "삼성전자·반도체 기술 빼돌려 SK하이닉스 납품 시도…대륙아주 전 대표 구속기소",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1FS0ZsN2pjU0hJN1ByVkdQeEpFaHBRcEJvMU1FUEFrcHBKc2diWUlabUdPY2NyenlOU0ZqQS0xRFRMcnFuUlJuSzc2ZzJaVXMtOUh5eVE0VDEzaS1DcHdZMjBSWjNWb1VXR2lLeVIxenBWUVE?oc=5",
+   "source": "대한경제",
+   "date": "2026-12-11",
+   "datetime": "2026-12-11 13:21 KST",
+   "signal": {
+    "cls": "flat",
+    "label": "중립",
+    "emoji": "⚪"
+   }
+  },
+  {
+   "title": "SK하이닉스, 특수 유리병 국산화…‘현장 적용’ 검증",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9sNXNUM2JlUWh4Z1lkcmlYS3BrRDUtUm00eVZBcUNhbXU1Z1RVU254djNISTg0Y1k2QS1OOUhzNzBHRlNyNTFsZVpFVEVSN3g4TFNjMTJLeTlySHNZSEpfOFoxWFhuLUtn?oc=5",
+   "source": "FETV",
+   "date": "2026-12-11",
+   "datetime": "2026-12-11 10:55 KST",
+   "signal": {
+    "cls": "flat",
+    "label": "중립",
+    "emoji": "⚪"
+   }
+  },
+  {
+   "title": "SK하이닉스, 영업이익률 70%에도 공모가 밑돈 나스닥 주가…미국 집단소송의 속내",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNa0p6NUhFN2p3LVczQmt3QjlpYTNaTXZacDdaR3c1WXVISVFXX3ZMcHJyUlBIcElrMXFlVk9yNmNzd2h5cDR0aGh5TGptVkxBWXlIVFZ5VUc4TlhRYV83RDZGNnkySzJOc1lzLUN2Q0tWSzdGbG10R3B1cEgzSTI3dGFR?oc=5",
+   "source": "글로벌이코노믹",
+   "date": "2026-12-11",
+   "datetime": "2026-12-11 10:36 KST",
+   "signal": {
+    "cls": "down",
+    "label": "악재",
+    "emoji": "🔴"
+   }
+  },
+  {
+   "title": "삼성·SK하이닉스 700조 벌면 뭐하나…기업에 갇힌 돈",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1fYy01aHVRWTFCYzVyWTRMNV9Db2NMTDBmWnV2T0t4UFV2NkE4a3lRd1VEVWNPZDllVVRpXzYtWXNkbFlqLXMwLXRWcW1fUXluVnhkZFFTSWgyLUZuZ00tWnN2ZWNZWVVhSHZB0gFwQVVfeXFMTllLVFg5cVN4XzRvMDh0Tm1qbjZ2Ym5YVTZxM3lMbndOa3hPZFZMVG5OWDM3eVgwTkxldWdBZjRJeTl4cTYxTVlEQnRoRU5NWWNrblMyQmVlZ3RqN3BQdEdoTVlZdjktdUc0Q1ROOWpVZA?oc=5",
+   "source": "머니투데이",
+   "date": "2026-12-11",
+   "datetime": "2026-12-11 10:24 KST",
    "signal": {
     "cls": "flat",
     "label": "중립",
     "emoji": "⚪"
    },
-   "summary": "SK하이닉스가 말레이시아에 후공정 거점을 구축한다는 세계일보 기사(12/11 06:00, 제목 기준, 투자 규모·시점은 원문 미확인)."
+   "summary": "삼성전자·SK하이닉스가 번 돈이 기업 안에 쌓여 있는 문제를 짚은 머니투데이 기사(12/10 12:00, 제목 기준 ‘700조’ 수치 원문 미확인, 주주환원·현금 보유 논의, 판정 요인 아님)."
   },
   {
-   "title": "SK하이닉스, 동남아 투자로 공급 유연성 높인다",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE11Wk5ad0FQRk05WmNSdVE4TlZ1S2JicTg5WHNGMUJIeUJmRVFHZllNMHhCWWVnbnlQU0gwd2Y3X0FEb1hJcVk0eFI5OUF3WE5aekhZMkpIWmpBRnloWHRCSXEwSE4?oc=5",
-   "source": "매일일보",
-   "date": "2026-12-10",
-   "datetime": "2026-12-10 20:39 KST",
+   "title": "HBM 넘는 반도체 호황…SK하이닉스, 범용 메모리 공장도 말레이에 건설",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBVYUQ3VnFRUDVDaC1fZW85eDZpM19qMkZFZHBSVW45dGtIXy1yMURUX2s3ZTU1R0FVd3FwSUxtNlotYkJ1Yk5fREZLblpHNVVJSWhQQXFBVDhYUjBM?oc=5",
+   "source": "뉴스핌",
+   "date": "2026-12-11",
+   "datetime": "2026-12-11 10:01 KST",
    "signal": {
     "cls": "flat",
     "label": "중립",
     "emoji": "⚪"
-   },
-   "summary": "SK하이닉스가 동남아 투자로 공급 유연성을 높인다는 매일일보 기사(12/10 20:39, 말레이시아 거점 보도와 같은 맥락, 제목 기준)."
+   }
   },
   {
-   "title": "SK하이닉스, 日 예비 반도체 인재에 개발 노하우 전한다",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBmeTRRWW0tNXVxN2hPVWJWUm11Q2xwYTd6S3gtOVFHMGVIMnpoZXlfUy1scVl6QldqWVFsUjhfOU5LdkFRNUtGM0U0YnpCb09WNkplNXR3ZWVMRFRGTkxTcWphakY?oc=5",
-   "source": "매일일보",
-   "date": "2026-12-10",
-   "datetime": "2026-12-10 20:39 KST",
+   "title": "SK하이닉스, 소부장 상생금융 전선 넓힌다…2조 수출보증·정책펀드 800억 출자",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1wRVRfNkExdjRFTkJtc0NPcVQzQ0tIeVFNZlFLMHotSUFoNnljN1l4MW9yVkNoRUN5QTlTMkNXREx5dFpGMGtyUjdZQjVzQjNFZUZwNVAzM3hxRklYX2RQQXRLVkY2WGd0c1YzN0tReFE?oc=5",
+   "source": "위키리크스한국",
+   "date": "2026-12-11",
+   "datetime": "2026-12-11 09:57 KST",
    "signal": {
     "cls": "flat",
     "label": "중립",
     "emoji": "⚪"
-   },
-   "summary": "SK하이닉스가 일본 예비 반도체 인재에게 개발 노하우를 전한다는 매일일보 기사(12/10 20:39, 인재 교류 소식, 제목 기준, 판정 요인 아님)."
+   }
   },
   {
-   "title": "[속보] 이 대통령, 청주 먹자골목 방문…SK하이닉스 직원과 셀카도",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE50azFWWm9UVXhUMTFoQ1VqN19BT2dBaHhUeU9yeWIzMVFNOE50TV9GZlM1QS1mQnE0VXprNjRYbjh1Z3BSVFFEaHM5bTU5UE04cm15ZVFpZmN4bnh4Q3ZUVC0xY0JXamtva19PUTFUOXRKblM4WG16Mw?oc=5",
-   "source": "부산일보",
-   "date": "2026-12-10",
-   "datetime": "2026-12-10 19:21 KST",
-   "signal": {
-    "cls": "flat",
-    "label": "중립",
-    "emoji": "⚪"
-   },
-   "summary": "이 대통령이 청주 먹자골목을 방문해 SK하이닉스 직원과 셀카를 찍었다는 부산일보 속보(12/10 19:21, 제목 기준, 판정 요인 아님)."
-  },
-  {
-   "title": "SK하이닉스·소부장 또 던진 외국인! 그런데 삼성SDI·LG전자에 3,100억 양매수? (12.10)",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPNXh3RUxSLURGNmFEcnlIWF9ERGEwTFd4Q2ctT216Q0xxSzVERVV6dC1FWVRSZWlSbHJRYllwV1N3c2dkbTRmMEs1VnVITEt1QTNuWE95N2staUVaTl9sMGpTVzEzNUxFSm80OGlCODBpUE9FUDFkdE1ScHc0SmVZTVRTaV9QY2FiTGc?oc=5",
-   "source": "네이버 프리미엄콘텐츠",
-   "date": "2026-12-10",
-   "datetime": "2026-12-10 18:41 KST",
+   "title": "삼성전자·SK하이닉스 특별배당에 ETF 분배율 2% 돌파",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNQTNCUjg2ZUpTQnVSVDVYMF9NT3lKLXdGdWZkWTBJVmdNZUlUZm9iUzFPZEZlYldmNzBQZ0RLWlJEVC1Wdm1tdWVTLUJ4Rm9laEVoUHpqb3puMDAtY0tYcTdOM25SMXhyRlBFZ1ZaTG1nQTI3M01oV0VoeDJUS0VGS29IUDk?oc=5",
+   "source": "글로벌이코노믹",
+   "date": "2026-12-11",
+   "datetime": "2026-12-11 09:39 KST",
    "signal": {
     "cls": "up",
     "label": "호재",
     "emoji": "🟢"
-   },
-   "summary": "외국인이 SK하이닉스·소부장을 또 순매도했지만 삼성SDI·LG전자에는 3,100억원 양매수가 들어왔다는 네이버 프리미엄콘텐츠(12/10 18:41, 제목 기준, 원문 미확인; 5거래일 연속 순매도 흐름과 같은 방향)."
-  },
-  {
-   "title": "SK하이닉스, 자기주식 처분 결정...주식매수선택권 행사로 최대 3만1,019주·약 27억7,000만 원 규모",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE4wdmFkYTRKeFRCanhMQ1JRelNIUU1JTWtZOUk0Sy1EUGFrenc0WlE0XzdUWml6aDRoR0ZFZFpGUnM1T0w2SzMwMkQ3ZXQtZThTdTROU1BjU0JnMVBHZHNhVHY0UGltRVg4QkhNZ01PQ0ZzRE0?oc=5",
-   "source": "Investing.com 한국어",
-   "date": "2026-12-10",
-   "datetime": "2026-12-10 18:31 KST",
-   "signal": {
-    "cls": "up",
-    "label": "호재",
-    "emoji": "🟢"
-   },
-   "summary": "SK하이닉스가 주식매수선택권 행사에 따라 최대 3만1,019주·약 27억7,000만원 규모 자기주식을 처분하기로 했다는 Investing.com 한국어 기사(12/10 18:31, 공시 요약, 규모가 작아 판정 요인 아님·신호등은 키워드 분류)."
-  },
-  {
-   "title": "SK하이닉스, 말레이시아에 범용 메모리 패키징 기지 구축",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQcndGZHluX091enlpNEtMMW80alFyMWxjQWN1ZzRLS3RKTUE2RUhTYXN2TGNueTFNaWVVSjI3MGxzMzZPdzBIdFdUcmxxTm5zbl85bGpVT0RMcENWREtaWlRLY0diNnpCX01WZE1xYXpKNVZzVzJWeVFXUzdoNEhGTXYwdw?oc=5",
-   "source": "조선일보",
-   "date": "2026-12-10",
-   "datetime": "2026-12-10 18:05 KST",
-   "signal": {
-    "cls": "flat",
-    "label": "중립",
-    "emoji": "⚪"
-   },
-   "summary": "SK하이닉스가 말레이시아에 범용 메모리 패키징 기지를 구축한다는 조선일보 기사(12/10 18:05, 제목 기준, 세부 내용 원문 미확인)."
-  },
-  {
-   "title": "SK하이닉스, 日 도쿄대서 첫 기술세미나…반도체 인재 교류 확대",
-   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9DV0JKWUx0VXNrOUd3ZjhEQ0w5T2pFYUo2WWx1cWs5Y3JraDNmVDh5ZTVIRGtIYi1QcmlvZEJRT0xNVUNzUlNlZm41WQ?oc=5",
-   "source": "아이뉴스24",
-   "date": "2026-12-10",
-   "datetime": "2026-12-10 17:56 KST",
-   "signal": {
-    "cls": "flat",
-    "label": "중립",
-    "emoji": "⚪"
-   },
-   "summary": "SK하이닉스가 일본 도쿄대에서 첫 기술세미나를 열어 반도체 인재 교류를 넓힌다는 아이뉴스24 기사(12/10 17:56, 제목 기준, 판정 요인 아님)."
-  },
-  {
-   "title": "[단독]‘日 독점’ 반도체 유리병…SK하이닉스가 국산화",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5PY0YtNUwzWGxWb0l4WWt2eFFYVnkwQnIySVdmbElqSWV2cXJOYWNzWEI2TDFoM3I0WDVLa29mMWQtRGtkTGVLdDlkUTlWSkhUSnfSAVNBVV95cUxQT0V1ZXpyTnlOVTc3dk1TWVQtSzlHYWpoQmIwNW1rZm1tMG8yTTktb0FObGxVb2FrQ29EMkp2WlJldHh1c0lRTk04NzFqMTRiTmtzSQ?oc=5",
-   "source": "서울경제",
-   "date": "2026-12-10",
-   "datetime": "2026-12-10 17:47 KST",
-   "signal": {
-    "cls": "flat",
-    "label": "중립",
-    "emoji": "⚪"
-   },
-   "summary": "일본이 독점해 온 반도체용 유리병을 SK하이닉스가 국산화했다는 서울경제 단독 기사(12/10 17:47, 제목 기준, 원문 미확인)."
-  },
-  {
-   "title": "中 공장 안 판다더니…SK하이닉스, 말레이시아에 10만평 공장 검토",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBpV05Qc2d3dnBXbm1xVUpYdjJybXJCMVlkV0VGMEcxdUtzeG1TRmhpTWJ3Yk1NZmpJRERjZGZGWi01WkluRHR5SVp2T1p3UFNLZU9NNlRCN1g1X0lqeGJF?oc=5",
-   "source": "조세일보",
-   "date": "2026-12-10",
-   "datetime": "2026-12-10 17:22 KST",
-   "signal": {
-    "cls": "flat",
-    "label": "중립",
-    "emoji": "⚪"
-   },
-   "summary": "중국 공장은 팔지 않겠다던 SK하이닉스가 말레이시아에 10만평 규모 공장을 검토한다는 조세일보 기사(12/10 17:22, 제목 기준, 원문 미확인)."
+   }
   }
  ]
 }
