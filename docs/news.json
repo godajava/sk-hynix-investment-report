@@ -1,20 +1,91 @@
 {
- "fetchedAt": "2026-12-11 15:53 KST",
+ "fetchedAt": "2026-12-12 09:25 KST",
  "query": "SK하이닉스 when:7d",
  "source": "Google News RSS",
  "items": [
   {
-   "title": "[속보] SK하이닉스 -8%‘ 털썩’…코스피 5%대 급락 마감",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5jRElKQmpQRDhBV2ExZEJWUUFWRkVXN0xYSXV0dlJFeXVuSFRjQXFoc0Y3QTl1SEM5cEdxY2tCa1RrdGpPazhlWWFjSzhKN0ZaRDE5LTNzb0NQd1FDRDNXRmw5YU1TNHRKUVpodl81MmpWUzM1a2pVeWdzSFd4Zw?oc=5",
-   "source": "서울신문",
+   "title": "SK하이닉스, 자사주 15일 ‘마침표’…삼성전자는 1월 ‘75조 승부수’",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9iMDZPenVqNjN6R196Y05FSHJTN3pWR2t2Q3owaFhSWWJ1V1ZvcHlEQllUTGdxLUdfU0hydVRTYU9YaHVSdVhwYUg2VzhVdVI1eDlwd0E2LVlNTzZPLVU5UEFmTjA?oc=5",
+   "source": "서울경제TV",
+   "date": "2026-12-12",
+   "datetime": "2026-12-12 08:00 KST",
+   "signal": {
+    "cls": "flat",
+    "label": "중립",
+    "emoji": "⚪"
+   }
+  },
+  {
+   "title": "[SK하이닉스 뉴욕 투자 철회] 무색해진 美 협상 카드 …다롄 공장 경쟁력 '빨간불'",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9ESThHN01fa3lNUFh1d3lHWkw2VGVOTE04c1o3NzhtWkh4Nzg2MVp6Wkkwdlg4UjhremJLLVJDTll5SFViM0xRMzllaEszd2oyUlRDTzlB?oc=5",
+   "source": "DealSite경제TV",
+   "date": "2026-12-12",
+   "datetime": "2026-12-12 08:00 KST",
+   "signal": {
+    "cls": "flat",
+    "label": "중립",
+    "emoji": "⚪"
+   }
+  },
+  {
+   "title": "외국인·기관·개인 모두 SK하이닉스 팔았다⋯삼성전자는 '반대로'",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9sdU5KQ3BXQVBwREdsMzBtZmp0Qmx1bHdod202UDRmaGRjMVY3Y1ZOTmFvVUNTTlNyS25MYkVVNC1KNzEzTWNsZmtwOXMwMFM3U0M3UjFxU2sydmlSSkE?oc=5",
+   "source": "뉴스투데이",
+   "date": "2026-12-12",
+   "datetime": "2026-12-12 07:06 KST",
+   "signal": {
+    "cls": "flat",
+    "label": "중립",
+    "emoji": "⚪"
+   }
+  },
+  {
+   "title": "코스피, 인공지능 ‘돈가뭄’ 공포에 파랗게 질렸다…SK하이닉스 8%대 폭락",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9JNWV1d18zMDI0RW11aU5lcVdwR1U4X1Vsb04zMDF2UTduWDdTdkhYc1pFQ1J2XzVTNlNuSVowd0RCTk5HY3dPeHkzS0ZjNHgyaU1MM1NlVWJGbGZ4cTZaQVJpTFIyUk9ObFU5Qzhtem1TZw?oc=5",
+   "source": "한겨레",
    "date": "2026-12-11",
-   "datetime": "2026-12-11 15:33 KST",
+   "datetime": "2026-12-11 21:21 KST",
    "signal": {
     "cls": "down",
     "label": "악재",
     "emoji": "🔴"
-   },
-   "summary": "SK하이닉스가 -8%대로 급락하며 코스피가 5%대 하락 마감했다는 서울신문 속보(12/11 15:33, 제목 기준, 마감 수치는 별도 시황 기사와 일치)."
+   }
+  },
+  {
+   "title": "웨이퍼 쏟아진다…SK하이닉스, 후공정 병목 선제 차단",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE03cTdfZG5CZVpOWkE1bm05cHdQdnRZX2JRRW5XMVQtYWxiLVVXZzYwYUFHLUFWUGtlRmVTeUxyRDFBOTY0TGxkOXVJTkpwcGtzeVlkeXlJN3REU0l5R2hGQkt0TnQ?oc=5",
+   "source": "서울경제TV",
+   "date": "2026-12-11",
+   "datetime": "2026-12-11 18:43 KST",
+   "signal": {
+    "cls": "flat",
+    "label": "중립",
+    "emoji": "⚪"
+   }
+  },
+  {
+   "title": "디아이티, SK하이닉스서 478억8,000만원 규모 반도체 제조장비 수주",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBXSm9hU3dVa2p4QTdESUpfS0U3bllQS18xM1pqWXZuV1F2em1PRWEzeUkyeXhYLUtqYVlwQmZoRzNWUEVTaWo4eVg1b0w5dzdFaWVQWUVTVWlTa2R6UzZEazFvaktkTWM5ZVVJ?oc=5",
+   "source": "FA저널",
+   "date": "2026-12-11",
+   "datetime": "2026-12-11 16:08 KST",
+   "signal": {
+    "cls": "up",
+    "label": "호재",
+    "emoji": "🟢"
+   }
+  },
+  {
+   "title": "[ETF 시황] ETF도 직격탄…SK하이닉스 레버리지 16%↓",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5JRnJ1NElCX3I1dXliU3M4MF8zYlZHWS1nN2NWaTVDWjFtWEVnbHUxeGcwSW42MG5VdG5yalZCR0U4NkxFbVFrUE9BdEc1Y3lvRXV0eHgxWWp6eTl1?oc=5",
+   "source": "뉴스핌",
+   "date": "2026-12-11",
+   "datetime": "2026-12-11 16:01 KST",
+   "signal": {
+    "cls": "flat",
+    "label": "중립",
+    "emoji": "⚪"
+   }
   },
   {
    "title": "삼성 기술 빼돌려 SK하이닉스에 시연… 유출 사실 알고 있었나",
@@ -30,21 +101,8 @@
    "summary": "삼성전자 기술을 빼돌려 SK하이닉스에 시연했다는 혐의 사건에서 SK하이닉스가 유출 사실을 알고 있었는지를 다룬 조선비즈 기사(12/11 14:57, 제목 기준, 수사·기소 내용과 SK하이닉스의 관여 여부는 원문 미확인)."
   },
   {
-   "title": "SK하이닉스, 말레이시아 후공정 기지 신설…국내 증설 맞춰 공급망 재편",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1iajN1OVdHMzhyUkllVlJoeFBIMmk5c0RqOVZwcXVRWnZmVmE5dnVFNVdzenItdEVrbWZjZ3pGb0d6dTlxQklVZElaVElfZ3phaXBGeDFjTTFOWUs2bEdUSHkwTkNzdzhw?oc=5",
-   "source": "녹색경제신문",
-   "date": "2026-12-11",
-   "datetime": "2026-12-11 14:07 KST",
-   "signal": {
-    "cls": "flat",
-    "label": "중립",
-    "emoji": "⚪"
-   },
-   "summary": "SK하이닉스가 말레이시아에 후공정 기지를 신설하고 국내 증설과 맞물려 공급망을 재편한다는 녹색경제신문 기사(12/11 14:07, 제목 기준, 투자 규모는 원문 미확인)."
-  },
-  {
    "title": "삼성전자·반도체 기술 빼돌려 SK하이닉스 납품 시도…대륙아주 전 대표 구속기소",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1FS0ZsN2pjU0hJN1ByVkdQeEpFaHBRcEJvMU1FUEFrcHBKc2diWUlabUdPY2NyenlOU0ZqQS0xRFRMcnFuUlJuSzc2ZzJaVXMtOUh5eVE0VDEzaS1DcHdZMjBSWjNWb1VXR2lLeVIxenBWUVE?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5EZDM0bjlnTElIRy1nd0RWWFBGQ2NaNk9EVnNHLVBxd29ZUDl6VElNMkYtckpucTA2UE42cTNwVzdsUzllY1JPMHdfd29sRk5NSWdVUFRZWVliS3RuYkRnQ2ZubjZKUjJ0VEFDR3FKbkplWWpR?oc=5",
    "source": "대한경제",
    "date": "2026-12-11",
    "datetime": "2026-12-11 13:21 KST",
@@ -56,82 +114,16 @@
    "summary": "삼성전자 반도체 기술을 빼돌려 SK하이닉스에 납품을 시도한 혐의로 대륙아주 전 대표가 구속기소됐다는 대한경제 기사(12/11 13:21, 제목 기준, 사건 세부와 SK하이닉스의 책임 여부는 원문 미확인, 판정 요인 아님)."
   },
   {
-   "title": "SK하이닉스, 특수 유리병 국산화…‘현장 적용’ 검증",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9sNXNUM2JlUWh4Z1lkcmlYS3BrRDUtUm00eVZBcUNhbXU1Z1RVU254djNISTg0Y1k2QS1OOUhzNzBHRlNyNTFsZVpFVEVSN3g4TFNjMTJLeTlySHNZSEpfOFoxWFhuLUtn?oc=5",
-   "source": "FETV",
+   "title": "삼성전자·SK하이닉스·LG전자, 보안공동체 결속...소부장 협력사 지원및 관리 강화",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0wcWRnTVR0X1ZuSHgzYWY3a01hZHhqXzZucXNObXdUcENOcE1IcjZJSl8yTF9PWEpSY3RRbjg0dnFuRUxIaktSU2syZjRKV1MxdnBwb2dSNmdRUmdVR25OcEloVUtWcnRlMm5UWWFn?oc=5",
+   "source": "서울이코노미뉴스",
    "date": "2026-12-11",
-   "datetime": "2026-12-11 10:55 KST",
+   "datetime": "2026-12-11 10:59 KST",
    "signal": {
     "cls": "flat",
     "label": "중립",
     "emoji": "⚪"
-   },
-   "summary": "SK하이닉스가 일본이 독점해 온 특수 유리병을 국산화해 현장 적용 검증을 진행한다는 FETV 기사(12/11 10:55, 제목 기준, 공급망 국산화 소식)."
-  },
-  {
-   "title": "SK하이닉스, 영업이익률 70%에도 공모가 밑돈 나스닥 주가…미국 집단소송의 속내",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNa0p6NUhFN2p3LVczQmt3QjlpYTNaTXZacDdaR3c1WXVISVFXX3ZMcHJyUlBIcElrMXFlVk9yNmNzd2h5cDR0aGh5TGptVkxBWXlIVFZ5VUc4TlhRYV83RDZGNnkySzJOc1lzLUN2Q0tWSzdGbG10R3B1cEgzSTI3dGFR?oc=5",
-   "source": "글로벌이코노믹",
-   "date": "2026-12-11",
-   "datetime": "2026-12-11 10:36 KST",
-   "signal": {
-    "cls": "down",
-    "label": "악재",
-    "emoji": "🔴"
-   },
-   "summary": "영업이익률 70%에도 SK하이닉스의 나스닥 상장 주가가 공모가를 밑돌아 미국 주주 집단소송이 제기됐다는 글로벌이코노믹 기사(12/11 10:36, 제목 기준, 소송 내용·ADR 가격은 원문 미확인; 신호등 🔴은 키워드 분류)."
-  },
-  {
-   "title": "삼성·SK하이닉스 700조 벌면 뭐하나…기업에 갇힌 돈",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1fYy01aHVRWTFCYzVyWTRMNV9Db2NMTDBmWnV2T0t4UFV2NkE4a3lRd1VEVWNPZDllVVRpXzYtWXNkbFlqLXMwLXRWcW1fUXluVnhkZFFTSWgyLUZuZ00tWnN2ZWNZWVVhSHZB0gFwQVVfeXFMTllLVFg5cVN4XzRvMDh0Tm1qbjZ2Ym5YVTZxM3lMbndOa3hPZFZMVG5OWDM3eVgwTkxldWdBZjRJeTl4cTYxTVlEQnRoRU5NWWNrblMyQmVlZ3RqN3BQdEdoTVlZdjktdUc0Q1ROOWpVZA?oc=5",
-   "source": "머니투데이",
-   "date": "2026-12-11",
-   "datetime": "2026-12-11 10:24 KST",
-   "signal": {
-    "cls": "flat",
-    "label": "중립",
-    "emoji": "⚪"
-   },
-   "summary": "삼성전자·SK하이닉스가 번 돈이 기업 안에 쌓여 있는 문제를 짚은 머니투데이 기사(12/10 12:00, 제목 기준 ‘700조’ 수치 원문 미확인, 주주환원·현금 보유 논의, 판정 요인 아님)."
-  },
-  {
-   "title": "HBM 넘는 반도체 호황…SK하이닉스, 범용 메모리 공장도 말레이에 건설",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBVYUQ3VnFRUDVDaC1fZW85eDZpM19qMkZFZHBSVW45dGtIXy1yMURUX2s3ZTU1R0FVd3FwSUxtNlotYkJ1Yk5fREZLblpHNVVJSWhQQXFBVDhYUjBM?oc=5",
-   "source": "뉴스핌",
-   "date": "2026-12-11",
-   "datetime": "2026-12-11 10:01 KST",
-   "signal": {
-    "cls": "flat",
-    "label": "중립",
-    "emoji": "⚪"
-   },
-   "summary": "HBM을 넘어서는 반도체 호황 속에 SK하이닉스가 범용 메모리 공장도 말레이시아에 짓는다는 뉴스핌 기사(12/11 10:01, 제목 기준, 투자 규모는 원문 미확인)."
-  },
-  {
-   "title": "SK하이닉스, 소부장 상생금융 전선 넓힌다…2조 수출보증·정책펀드 800억 출자",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1wRVRfNkExdjRFTkJtc0NPcVQzQ0tIeVFNZlFLMHotSUFoNnljN1l4MW9yVkNoRUN5QTlTMkNXREx5dFpGMGtyUjdZQjVzQjNFZUZwNVAzM3hxRklYX2RQQXRLVkY2WGd0c1YzN0tReFE?oc=5",
-   "source": "위키리크스한국",
-   "date": "2026-12-11",
-   "datetime": "2026-12-11 09:57 KST",
-   "signal": {
-    "cls": "flat",
-    "label": "중립",
-    "emoji": "⚪"
-   },
-   "summary": "SK하이닉스가 소부장 상생금융을 넓혀 2조원 수출보증과 800억원 정책펀드 출자에 나선다는 위키리크스한국 기사(12/11 09:57, 제목 기준, 수치 원문 미확인)."
-  },
-  {
-   "title": "삼성전자·SK하이닉스 특별배당에 ETF 분배율 2% 돌파",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNQTNCUjg2ZUpTQnVSVDVYMF9NT3lKLXdGdWZkWTBJVmdNZUlUZm9iUzFPZEZlYldmNzBQZ0RLWlJEVC1Wdm1tdWVTLUJ4Rm9laEVoUHpqb3puMDAtY0tYcTdOM25SMXhyRlBFZ1ZaTG1nQTI3M01oV0VoeDJUS0VGS29IUDk?oc=5",
-   "source": "글로벌이코노믹",
-   "date": "2026-12-11",
-   "datetime": "2026-12-11 09:39 KST",
-   "signal": {
-    "cls": "up",
-    "label": "호재",
-    "emoji": "🟢"
-   },
-   "summary": "삼성전자·SK하이닉스의 특별배당으로 ETF 분배율이 2%를 넘었다는 글로벌이코노믹 기사(12/11 09:39, 제목 기준, 특별배당 일정·규모는 원문 미확인)."
+   }
   }
  ]
 }
