@@ -1,21 +1,21 @@
 {
-  "fetchedAt": "2026-12-14 18:28 KST",
+  "fetchedAt": "2026-12-14 19:58 KST",
   "note": "night_futures=KRX:K2I1!(트레이딩뷰, 20분 지연). 야간 세션(18:00~익일 06:00) 종료 후에는 야간 종가에 해당. 근사 지표이며 투자 판단은 종가 기준.",
   "night_futures": {
     "symbol": "KRX:K2I1!",
     "name": "KOSPI 200 Futures",
-    "last": 778.55,
-    "changePct": -0.08,
-    "change": -0.6,
+    "last": 774.45,
+    "changePct": -0.6,
+    "change": -4.7,
     "open": 778.15,
-    "high": 779.2,
-    "low": 776.55,
-    "volume": 733,
+    "high": 781.0,
+    "low": 773.65,
+    "volume": 2850,
     "mode": "delayed_streaming_1200",
-    "perfWPct": -4.01,
-    "perf1MPct": -5.48,
-    "updateTime": 1797240518,
-    "updateTimeKST": "12-14 18:28:38"
+    "perfWPct": -4.52,
+    "perf1MPct": -5.97,
+    "updateTime": 1797245909,
+    "updateTimeKST": "12-14 19:58:29"
   },
   "night_futures_next": null,
   "kospi200_cash": {
@@ -31,8 +31,8 @@
     "mode": "streaming",
     "perfWPct": -5.24,
     "perf1MPct": -7.89,
-    "updateTime": 1797238644,
-    "updateTimeKST": "12-14 17:57:24"
+    "updateTime": 1797244026,
+    "updateTimeKST": "12-14 19:27:06"
   },
   "sox": {
     "symbol": "NASDAQ:SOX",
@@ -46,7 +46,7 @@
     "volume": null,
     "mode": "delayed_streaming_900",
     "perfWPct": -3.27,
-    "perf1MPct": -12.43,
+    "perf1MPct": -11.95,
     "updateTime": 1797022913,
     "updateTimeKST": "12-12 06:01:53"
   },
@@ -62,9 +62,9 @@
     "volume": 9811018983,
     "mode": "delayed_streaming_900",
     "perfWPct": -3.25,
-    "perf1MPct": -5.99,
-    "updateTime": 1797038816,
-    "updateTimeKST": "12-12 10:26:56"
+    "perf1MPct": -7.16,
+    "updateTime": 1797038817,
+    "updateTimeKST": "12-12 10:26:57"
   },
   "sp500": {
     "symbol": "SP:SPX",
@@ -78,7 +78,7 @@
     "volume": 3638493087,
     "mode": "delayed_streaming_600",
     "perfWPct": -3.88,
-    "perf1MPct": -6.86,
+    "perf1MPct": -7.23,
     "updateTime": 1797025192,
     "updateTimeKST": "12-12 06:39:52"
   },
@@ -91,10 +91,10 @@
     "open": 727.78,
     "high": 764.42,
     "low": 719.56,
-    "volume": 43555299,
+    "volume": 43555775,
     "mode": "delayed_streaming_900",
     "perfWPct": 5.18,
-    "perf1MPct": -2.62,
+    "perf1MPct": -3.31,
     "updateTime": 1797037199,
     "updateTimeKST": "12-12 09:59:59"
   },
@@ -107,10 +107,10 @@
     "open": 125.34,
     "high": 128.92,
     "low": 123.88,
-    "volume": 273711384,
+    "volume": 273731713,
     "mode": "delayed_streaming_900",
     "perfWPct": -8.94,
-    "perf1MPct": -26.2,
+    "perf1MPct": -24.94,
     "updateTime": 1797037199,
     "updateTimeKST": "12-12 09:59:59"
   },
@@ -123,28 +123,28 @@
     "open": 141.32,
     "high": 143.53,
     "low": 140.78,
-    "volume": 15038512,
+    "volume": 15044001,
     "mode": "delayed_streaming_900",
     "perfWPct": -3.39,
-    "perf1MPct": -2.59,
+    "perf1MPct": -0.59,
     "updateTime": 1797037189,
     "updateTimeKST": "12-12 09:59:49"
   },
   "usdkrw": {
     "symbol": "FX_IDC:USDKRW",
     "name": "U.S. DOLLAR / SOUTH KOREAN WON",
-    "last": 1327.0,
-    "changePct": 0.16,
-    "change": 2.13,
+    "last": 1326.66,
+    "changePct": 0.13,
+    "change": 1.69,
     "open": 1324.97,
-    "high": 1327.22,
+    "high": 1328.25,
     "low": 1319.08,
     "volume": 0,
     "mode": "streaming",
-    "perfWPct": 0.68,
-    "perf1MPct": -0.62,
-    "updateTime": 1797240518,
-    "updateTimeKST": "12-14 18:28:38"
+    "perfWPct": 0.65,
+    "perf1MPct": -0.65,
+    "updateTime": 1797245903,
+    "updateTimeKST": "12-14 19:58:23"
   },
   "sk_hynix": {
     "symbol": "KRX:000660",
@@ -155,12 +155,12 @@
     "open": 1202000.0,
     "high": 1223000.0,
     "low": 1185000.0,
-    "volume": 2523751,
+    "volume": 2546132,
     "mode": "delayed_streaming_1200",
     "perfWPct": -6.95,
     "perf1MPct": -7.82,
-    "updateTime": 1797240524,
-    "updateTimeKST": "12-14 18:28:44"
+    "updateTime": 1797245911,
+    "updateTimeKST": "12-14 19:58:31"
   },
   "samsung": {
     "symbol": "KRX:005930",
@@ -171,12 +171,12 @@
     "open": 179700.0,
     "high": 180300.0,
     "low": 174800.0,
-    "volume": 15010188,
+    "volume": 15230162,
     "mode": "delayed_streaming_1200",
     "perfWPct": -9.07,
     "perf1MPct": -17.99,
-    "updateTime": 1797240522,
-    "updateTimeKST": "12-14 18:28:42"
+    "updateTime": 1797245910,
+    "updateTimeKST": "12-14 19:58:30"
   },
   "kospi": {
     "symbol": "KRX:KOSPI",
@@ -191,8 +191,8 @@
     "mode": "streaming",
     "perfWPct": -3.93,
     "perf1MPct": -5.89,
-    "updateTime": 1797238643,
-    "updateTimeKST": "12-14 17:57:23"
+    "updateTime": 1797244026,
+    "updateTimeKST": "12-14 19:27:06"
   },
   "kosdaq": {
     "symbol": "KRX:KOSDAQ",
@@ -207,24 +207,24 @@
     "mode": "streaming",
     "perfWPct": 1.49,
     "perf1MPct": 4.0,
-    "updateTime": 1797238643,
-    "updateTimeKST": "12-14 17:57:23"
+    "updateTime": 1797244026,
+    "updateTimeKST": "12-14 19:27:06"
   },
   "vix": {
     "symbol": "CBOE:VIX",
     "name": "CBOE Volatility Index",
-    "last": 22.85,
-    "changePct": -1.72,
-    "change": -0.4,
+    "last": 23.83,
+    "changePct": 2.49,
+    "change": 0.58,
     "open": 22.55,
-    "high": 23.1,
+    "high": 24.05,
     "low": 22.52,
     "volume": null,
     "mode": "delayed_streaming_900",
-    "perfWPct": 2.74,
-    "perf1MPct": 21.67,
-    "updateTime": 1797238891,
-    "updateTimeKST": "12-14 18:01:31"
+    "perfWPct": 7.15,
+    "perf1MPct": 26.89,
+    "updateTime": 1797244546,
+    "updateTimeKST": "12-14 19:35:46"
   },
   "aapl": {
     "symbol": "NASDAQ:AAPL",
@@ -235,10 +235,10 @@
     "open": 341.42,
     "high": 342.35,
     "low": 338.15,
-    "volume": 41328688,
+    "volume": 41328814,
     "mode": "delayed_streaming_900",
     "perfWPct": -3.18,
-    "perf1MPct": -3.12,
+    "perf1MPct": -5.39,
     "updateTime": 1797037184,
     "updateTimeKST": "12-12 09:59:44"
   },
@@ -251,10 +251,10 @@
     "open": 436.99,
     "high": 443.25,
     "low": 435.7,
-    "volume": 26952477,
+    "volume": 26952546,
     "mode": "delayed_streaming_900",
     "perfWPct": -3.94,
-    "perf1MPct": -17.66,
+    "perf1MPct": -15.36,
     "updateTime": 1797037199,
     "updateTimeKST": "12-12 09:59:59"
   },
@@ -267,10 +267,10 @@
     "open": 266.22,
     "high": 269.72,
     "low": 262.07,
-    "volume": 44913706,
+    "volume": 44913763,
     "mode": "delayed_streaming_900",
     "perfWPct": -7.14,
-    "perf1MPct": -7.33,
+    "perf1MPct": -11.26,
     "updateTime": 1797037196,
     "updateTimeKST": "12-12 09:59:56"
   },
@@ -283,10 +283,10 @@
     "open": 251.09,
     "high": 255.9,
     "low": 250.6,
-    "volume": 36233321,
+    "volume": 36233623,
     "mode": "delayed_streaming_900",
     "perfWPct": -1.38,
-    "perf1MPct": -7.73,
+    "perf1MPct": -6.37,
     "updateTime": 1797037194,
     "updateTimeKST": "12-12 09:59:54"
   },
@@ -299,12 +299,12 @@
     "open": 686.82,
     "high": 686.82,
     "low": 686.82,
-    "volume": 129517,
+    "volume": 189083,
     "mode": "delayed_streaming_900",
     "perfWPct": 8.82,
     "perf1MPct": 9.5,
-    "updateTime": 1797240521,
-    "updateTimeKST": "12-14 18:28:41"
+    "updateTime": 1797245897,
+    "updateTimeKST": "12-14 19:58:17"
   },
   "tsla": {
     "symbol": "NASDAQ:TSLA",
@@ -315,10 +315,10 @@
     "open": 345.82,
     "high": 352.95,
     "low": 343.6,
-    "volume": 31272598,
+    "volume": 31272601,
     "mode": "delayed_streaming_900",
     "perfWPct": -16.92,
-    "perf1MPct": -9.68,
+    "perf1MPct": -13.07,
     "updateTime": 1797037199,
     "updateTimeKST": "12-12 09:59:59"
   },
@@ -331,10 +331,10 @@
     "open": 330.02,
     "high": 353.22,
     "low": 329.5,
-    "volume": 59665814,
+    "volume": 59666364,
     "mode": "delayed_streaming_900",
     "perfWPct": 6.94,
-    "perf1MPct": 0.23,
+    "perf1MPct": -1.61,
     "updateTime": 1797037199,
     "updateTimeKST": "12-12 09:59:59"
   },
@@ -347,10 +347,10 @@
     "open": 408.44,
     "high": 424.4,
     "low": 402.69,
-    "volume": 24161420,
+    "volume": 24161453,
     "mode": "delayed_streaming_900",
     "perfWPct": -9.65,
-    "perf1MPct": -22.61,
+    "perf1MPct": -25.85,
     "updateTime": 1797037196,
     "updateTimeKST": "12-12 09:59:56"
   },
@@ -366,7 +366,7 @@
     "volume": 7747625,
     "mode": "delayed_streaming_900",
     "perfWPct": -4.48,
-    "perf1MPct": -12.72,
+    "perf1MPct": -11.76,
     "updateTime": 1797037170,
     "updateTimeKST": "12-12 09:59:30"
   },
@@ -379,10 +379,10 @@
     "open": 124.45,
     "high": 129.1,
     "low": 123.37,
-    "volume": 17138600,
+    "volume": 17139653,
     "mode": "delayed_streaming_900",
     "perfWPct": -2.35,
-    "perf1MPct": -7.72,
+    "perf1MPct": -3.82,
     "updateTime": 1797037197,
     "updateTimeKST": "12-12 09:59:57"
   },
@@ -405,7 +405,7 @@
   },
   "night_futures_valid": true,
   "night_futures_note": "개장 전/야간 시간대 수집 — 마지막 세션(야간 포함 여부는 첫 실측으로 검증 필요) 값",
-  "night_vs_day_close_pct": -0.08,
+  "night_vs_day_close_pct": -0.6,
   "errors": {
     "night_futures_next": "no data from ['KRX:K2I2!']"
   }
