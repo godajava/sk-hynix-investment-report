@@ -1,8 +1,116 @@
 {
- "fetchedAt": "2026-12-14 09:07 KST",
+ "fetchedAt": "2026-12-14 15:53 KST",
  "query": "SK하이닉스 when:7d",
  "source": "Google News RSS",
  "items": [
+  {
+   "title": "[속보] 삼성전자, SK하이닉스 독주 깬다...HBM4 업고 역전 시동",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9kWG5nVTVfUXY0d05TbTJ1c0R1TDgzRW90NW1Oc3dCMDdoNGJxTEtYWWlkcmNQVlpoUWdGa2pvcHZ0Q1M5TmtoQUpxUWpXTndhbHFpLUZLcFhoUERVNVc0Y0t3?oc=5",
+   "source": "이코노미스트",
+   "date": "2026-12-14",
+   "datetime": "2026-12-14 15:43 KST",
+   "signal": {
+    "cls": "flat",
+    "label": "중립",
+    "emoji": "⚪"
+   }
+  },
+  {
+   "title": "SK하이닉스, 美독점 이온주입 장비 국산화 추진…협력사 中의존도가 변수",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1ZV3ZFQXZQX3JfNnJjZlpySklrSzJ3WWJvWENiVHd6bmFxVVhGYTlDbENyQll0S0FveUFxalItLU4tVjRHSm5ISWZVX09pck1KTkQ1Y1J1RHBOTTEwSnB0eXFFUU1QZw?oc=5",
+   "source": "디일렉",
+   "date": "2026-12-14",
+   "datetime": "2026-12-14 15:32 KST",
+   "signal": {
+    "cls": "flat",
+    "label": "중립",
+    "emoji": "⚪"
+   }
+  },
+  {
+   "title": "HBM 세대교체에 엇갈린 희비…SK하이닉스 1위 수성할까",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1jRl9mME8wRm04YVkwb2NkVXZwOVRLZDVOQjNCeFJhS3dac05XX0hIUFNWR1l5LXdnem5ITmtVdk9TdEFKR0hBZ3ZCNkg5SkIyNTZyc1EtYVVJaDdzR0Jz?oc=5",
+   "source": "MTN 머니투데이방송",
+   "date": "2026-12-14",
+   "datetime": "2026-12-14 15:16 KST",
+   "signal": {
+    "cls": "up",
+    "label": "호재",
+    "emoji": "🟢"
+   }
+  },
+  {
+   "title": "SK하이닉스, ‘GSA 어워즈’ 2년 연속 수상",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE91VW5ZbWJOZjZUQ2dqSm9oRkluNjd4VjZ2dzVfdDZjZWp3UHdSVlYwbHh6T2FQQXhlMlY0cXVHRlNIeWwxOWZoUU44NUpubldBZUIxT05lNXlGcTJfQmZBOWxDSWI4aWMyMm9WT0l4TTRXNzhm?oc=5",
+   "source": "글로벌뉴스통신GNA",
+   "date": "2026-12-14",
+   "datetime": "2026-12-14 14:39 KST",
+   "signal": {
+    "cls": "flat",
+    "label": "중립",
+    "emoji": "⚪"
+   }
+  },
+  {
+   "title": "SK하이닉스 자사주 매입 막바지…외인 매도에 '수급 절벽' 비상",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOemt4Nnl5dEptWTNGTmRncTR3bmd3YzBwVjhHcDdyNWZRYXcxZHRyUTRxMmd3UzItcWkyU3VHa0VPZVRkdUN1NFhYWHNrQlVCc3lZY0FmQ3ZaTmQ3RndBZ0xIWXZEZlhQcHBtbW1sN1BaOHcyN2drUkdrYnB2eHY4anhuSGk?oc=5",
+   "source": "글로벌이코노믹",
+   "date": "2026-12-14",
+   "datetime": "2026-12-14 13:34 KST",
+   "signal": {
+    "cls": "up",
+    "label": "호재",
+    "emoji": "🟢"
+   }
+  },
+  {
+   "title": "삼성전자, HBM 성장 수혜 확대…SK하이닉스 독주 구도 '흔들'",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1IWmsxeVg5MDdEanE5RXA1U0U2aTVHQXpOaTYyTnBSc1VKdUpjUzBOWFNpSG9iRVVqOWtNNmVYVGYtZUhPRnM3QVJydllRajN2V29URThpckJyM0ZyZ1pXRFhZY0lGekFB?oc=5",
+   "source": "녹색경제신문",
+   "date": "2026-12-14",
+   "datetime": "2026-12-14 13:14 KST",
+   "signal": {
+    "cls": "up",
+    "label": "호재",
+    "emoji": "🟢"
+   }
+  },
+  {
+   "title": "SK하이닉스 바짝 추격한 삼성전자…HBM4로 부활, 내년 역전 전망도",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0xT1VpcE82dWFfLUFIRHZyZUVnaHJXX212MjhRWGZKeGNMVVVoNnoyel9tdFVhaDV0WUhrRk4zcXUyY2lfR2lpbldadk5MNlhNV0VncVkwUkVTQlpu?oc=5",
+   "source": "뉴스핌",
+   "date": "2026-12-14",
+   "datetime": "2026-12-14 10:57 KST",
+   "signal": {
+    "cls": "flat",
+    "label": "중립",
+    "emoji": "⚪"
+   }
+  },
+  {
+   "title": "[장중수급포착] SK하이닉스, 외국인/기관 동시 순매수… 주가 +4.46%",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1mTGVHN1JKSFhtWmIyM3J4RkVpa1lDZGpRYTQ0NjluUzRZVjNKcEk3VlJIOExDRXFVWFNid3poS05ldjZDS0d3YTZjSkdUZXZFM1pjSXhlanRGLVRi?oc=5",
+   "source": "뉴스핌",
+   "date": "2026-12-14",
+   "datetime": "2026-12-14 10:19 KST",
+   "signal": {
+    "cls": "up",
+    "label": "호재",
+    "emoji": "🟢"
+   }
+  },
+  {
+   "title": "[특징주] 삼성전자·SK하이닉스, 美 기술주 반등에 동반 '강세'",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPaWtZbVRsOU9WdjBENURES081QnVhVUZ0WmwzY042Zy1oWEdfdHhvNTJsWlRCSWtSSS01UU1ZdWItbVlyT2NQeXU5LWtVbnRtZE9qMkhlN3JHa1FtSmZiYlJCQ3lPUDZsaDgtT0xQcUlhbDJwTVc4bmc5ZFhwNnBuNzhvaVU?oc=5",
+   "source": "글로벌이코노믹",
+   "date": "2026-12-14",
+   "datetime": "2026-12-14 10:06 KST",
+   "signal": {
+    "cls": "up",
+    "label": "호재",
+    "emoji": "🟢"
+   }
+  },
   {
    "title": "1300% 폭등한 홍콩 SK하이닉스 2배 레버리지 ETF, 80% 폭락…개미들 손실에 규제 강화 By The Guru",
    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE54N0ZWRnVOQThLVEdXeURfcDFneEN2Z2J2dmxfRVZsWFhQWU1OcjFQdVBld1dON1pqZHBaVExpX1JGM2tDUXRlOTRqQzZTekNMUE5KbTM1LVJHSnh4cGZwM05la0JOUzNMOUluN3pETDM?oc=5",
@@ -15,123 +123,6 @@
     "emoji": "🔴"
    },
    "summary": "홍콩 증시에 상장된 SK하이닉스 2배 레버리지 ETF가 한때 1,300% 오른 뒤 80% 폭락해 개인 투자자 손실이 커지고 규제가 강화된다는 Investing.com 한국어 기사(12/14 08:54, 제목 기준, 국내 주가 판정 요인 아님·신호등 🔴은 키워드 분류)."
-  },
-  {
-   "title": "삼성, HBM 점유율 35%…SK하이닉스와 격차 9%p",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0ySXc3dzVmSkZxMXhsX25NNjJXaGtfcksyRDVZdEsyMl9jMXFUdUZ6OEhDdV9weWpLZ0tFRldrRElfTjBFbDloTllVNUpOTk83TkZLaHlOUWpYSnM0WjZkSlJtLTI?oc=5",
-   "source": "서울경제TV",
-   "date": "2026-12-14",
-   "datetime": "2026-12-14 08:23 KST",
-   "signal": {
-    "cls": "flat",
-    "label": "중립",
-    "emoji": "⚪"
-   },
-   "summary": "카운터포인트 집계로 삼성전자의 HBM 점유율이 35%로 올라 SK하이닉스(44%)와의 격차가 9%p로 줄었다는 서울경제TV 기사(12/14 08:23, 제목 기준, 매출 기준 3Q26 집계로 보이나 원문 미확인)."
-  },
-  {
-   "title": "SK하이닉스, ‘GSA 어워즈’ 우수 아시아 태평양 반도체 기업상…2년 연속",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9TZjA3b1pPMTV2R2VNY3U3WlJrU05VTE12eVJEMThjNmNoNHhmbUNzaTdBTXZUS2pEQ1NZVmU4ZWxyM1NIVEhpOWJyQVhURTBQT2JWbmRMVXJFRXQ1eTVYbExGTlVOTUtPelBz?oc=5",
-   "source": "라이센스뉴스",
-   "date": "2026-12-13",
-   "datetime": "2026-12-13 23:32 KST",
-   "signal": {
-    "cls": "flat",
-    "label": "중립",
-    "emoji": "⚪"
-   },
-   "summary": "SK하이닉스가 GSA 어워즈에서 우수 아시아 태평양 반도체 기업상을 2년 연속 받았다는 기사(12/13, 제목 기준, 수상 소식으로 판정 요인 아님)."
-  },
-  {
-   "title": "\"이러다 추월 당할라\"...SK하이닉스 'HBM 왕좌' 흔들",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9rUVF2dk00Zlp1Qmk0V2QzTVJKS09weUJtandqUDFJejViUmxSMEYzUHFKQjYyd3Nab3RsR09PMnU2WHk2NWhyWVo3ZmtzUEMzWnZWOHk4TXhkd1g5cXZVNnpNMG9qcmNkWVpzYw?oc=5",
-   "source": "한경매거진",
-   "date": "2026-12-13",
-   "datetime": "2026-12-13 16:59 KST",
-   "signal": {
-    "cls": "flat",
-    "label": "중립",
-    "emoji": "⚪"
-   },
-   "summary": "삼성전자의 추격으로 SK하이닉스의 HBM 선두 지위가 흔들릴 수 있다는 한경매거진 기사(12/13 16:59, 제목 기준, 카운터포인트 3Q26 점유율 보도와 같은 맥락으로 보이나 원문 미확인)."
-  },
-  {
-   "title": "삼성전자·SK하이닉스 시총 비중 44.6%… 7개월 만에 최저",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOb1B2UnJOWk5tYjRldDBlNVlCaUdQNFBlbVpYdU1IdFVVSGhoU2V0LXVWYVM2VjA0VXVPVFhwR3NpUTRiVkd3RTFTR1ZjNmpFRVFMdTU3T3JJeTYzcHZUU0hGRUNucHhvVkpvQk41dmExdlJDbUlmLVNweUJYZkFiS1FWaFJNTXc20gGcAUFVX3lxTE5vUUxxd3RDN3Z4NlR0blJCcG1QTHNzTE5vOTZRcjVlcHY2eW5YV3V0S2tDZjZJSTN2RERRMFF0dVRmMFJnclBBcHNhTHFXeVBOdWFESHUxOU5uWVRGSWVPR1AxNnYzV0E0Tkt4dmk3VU8zY3Q1ZUNqM3JKNWFZZHduSnF4NnBrdHU5RGRxYVBXRXZaWXFOaS1KcVdrbg?oc=5",
-   "source": "Chosunbiz",
-   "date": "2026-12-13",
-   "datetime": "2026-12-13 16:45 KST",
-   "signal": {
-    "cls": "flat",
-    "label": "중립",
-    "emoji": "⚪"
-   },
-   "summary": "삼성전자·SK하이닉스의 코스피 시가총액 비중이 44.6%로 7개월 만에 가장 낮아졌다는 조선비즈 기사(12/13 16:45, 제목 기준, 12/11 급락 영향으로 보이나 원문 미확인)."
-  },
-  {
-   "title": "[단독] 국내외 대관 강화하는 SK하이닉스…文정부 출신 윤재관 부사장 선임",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9TTjdiYVBBUDZibkppblA4RVR5MEtFczdvb0IweE1CUEh3aDhyaU8yd3o1bEVHallMaTFsblZBVUwtZTIydnl4dlIwc2FvM3dSNFJ1UFNn?oc=5",
-   "source": "중앙일보",
-   "date": "2026-12-13",
-   "datetime": "2026-12-13 16:01 KST",
-   "signal": {
-    "cls": "flat",
-    "label": "중립",
-    "emoji": "⚪"
-   },
-   "summary": "SK하이닉스가 문재인 정부 출신 윤재관 씨를 부사장으로 선임해 국내외 대관 기능을 강화한다는 중앙일보 단독 기사(12/13 16:01, 제목 기준, 인사 소식으로 판정 요인 아님)."
-  },
-  {
-   "title": "SK하이닉스, HBM 선두 속 삼성전자와 격차 줄어",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9jZWp6M3YxUzYwR3FVZmJXMS1HRHBwU25lWU5ieVkwUzhUR29FMkcwdmFmZ2hWV0ZJRXVzUHdUMzFZMVYydERxRERSazBVUGxURjlfRWFhTGNBemdLT1RtUWF3WWlFMVFjcERPblZfMGTSAXRBVV95cUxPOC0wSHpKWGtPQ3JaZXBHVGRKdl82dnJnNUtBR0EzYUdZa3hIY0p4T2hqOThzb05mMkd4ZTNJVlJMaWNfa2xxaEVSbW5CejZXVGVGdmJYUkk1Ump1X2p5LUJNSlFvNVRvR1JaeGtUeWUzSzd1Ug?oc=5",
-   "source": "IT조선",
-   "date": "2026-12-13",
-   "datetime": "2026-12-13 15:24 KST",
-   "signal": {
-    "cls": "flat",
-    "label": "중립",
-    "emoji": "⚪"
-   },
-   "summary": "SK하이닉스가 HBM 선두를 유지하지만 삼성전자와의 격차가 줄었다는 IT조선 기사(12/13 15:24, 제목 기준, 카운터포인트 3Q26 점유율 44% 대 35%와 같은 맥락으로 보이나 원문 미확인)."
-  },
-  {
-   "title": "하루 8000억 매수세 사라진다…SK하이닉스 자사주 매입 종료 초읽기",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE51RWp2eXpNM1BYa19iN0JEVW9zdldvN3hHQ1MzNkxaSzdkUXdSSjhwWGhDV21MN25wNmctbVJnWVV6bDNINWZodUZLUkVBbmxxeWpEazhMWDg2UQ?oc=5",
-   "source": "파이낸셜뉴스",
-   "date": "2026-12-13",
-   "datetime": "2026-12-13 15:06 KST",
-   "signal": {
-    "cls": "up",
-    "label": "호재",
-    "emoji": "🟢"
-   },
-   "summary": "SK하이닉스의 자사주 매입 종료가 임박해 하루 8,000억원 규모의 매수세가 사라진다는 파이낸셜뉴스 기사(12/13 15:06, 제목 기준, 매입 종료 12/15 예정 보도와 같은 맥락, 원문 미확인; 신호등 🟢은 키워드 분류이며 내용은 수급 우려)."
-  },
-  {
-   "title": "‘영업이익률 80%’ SK하이닉스, 차세대 메모리로 성장 잇는다",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5EaXFFd28zcjA3Y2dRVVdfekRyZGJhdWFKY0ozMFBNOFVGczU0MVNTWkRnN2ZFRjQ2QTVlNk5CTG8wcEI0eXR1VEotNVFiX1FqUWN1U0dVREtBc19vcEJPS2R2c1M?oc=5",
-   "source": "매일일보",
-   "date": "2026-12-13",
-   "datetime": "2026-12-13 14:37 KST",
-   "signal": {
-    "cls": "up",
-    "label": "호재",
-    "emoji": "🟢"
-   },
-   "summary": "영업이익률 80%를 기록한 SK하이닉스가 차세대 메모리로 성장을 이어간다는 매일일보 기사(12/13 14:37, 제목 기준, 3Q26 실적 언급으로 보이며 세부 내용 원문 미확인)."
-  },
-  {
-   "title": "SK하이닉스, ‘GSA 어워즈’ 2년 연속 수상...AI 메모리 경쟁력 인정",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE53VEc2bmY5eV9DbzFuN19oOFcteEFiOV8tZmExRVhMajZ4NmhrOE1xekVUM0lVa1h3WG9wbkN3eFNna1ZTZTlLbms3Rk13WUVfSllCam5DSjY?oc=5",
-   "source": "더트래커",
-   "date": "2026-12-13",
-   "datetime": "2026-12-13 13:39 KST",
-   "signal": {
-    "cls": "flat",
-    "label": "중립",
-    "emoji": "⚪"
-   },
-   "summary": "SK하이닉스가 GSA 어워즈에서 우수 아시아 태평양 반도체 기업상을 2년 연속 받았다는 기사(12/13, 제목 기준, 수상 소식으로 판정 요인 아님)."
   }
  ]
 }
