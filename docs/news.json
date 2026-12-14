@@ -1,50 +1,14 @@
 {
- "fetchedAt": "2026-12-12 09:25 KST",
+ "fetchedAt": "2026-12-14 09:07 KST",
  "query": "SK하이닉스 when:7d",
  "source": "Google News RSS",
  "items": [
   {
-   "title": "SK하이닉스, 자사주 15일 ‘마침표’…삼성전자는 1월 ‘75조 승부수’",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9iMDZPenVqNjN6R196Y05FSHJTN3pWR2t2Q3owaFhSWWJ1V1ZvcHlEQllUTGdxLUdfU0hydVRTYU9YaHVSdVhwYUg2VzhVdVI1eDlwd0E2LVlNTzZPLVU5UEFmTjA?oc=5",
-   "source": "서울경제TV",
-   "date": "2026-12-12",
-   "datetime": "2026-12-12 08:00 KST",
-   "signal": {
-    "cls": "flat",
-    "label": "중립",
-    "emoji": "⚪"
-   }
-  },
-  {
-   "title": "[SK하이닉스 뉴욕 투자 철회] 무색해진 美 협상 카드 …다롄 공장 경쟁력 '빨간불'",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9ESThHN01fa3lNUFh1d3lHWkw2VGVOTE04c1o3NzhtWkh4Nzg2MVp6Wkkwdlg4UjhremJLLVJDTll5SFViM0xRMzllaEszd2oyUlRDTzlB?oc=5",
-   "source": "DealSite경제TV",
-   "date": "2026-12-12",
-   "datetime": "2026-12-12 08:00 KST",
-   "signal": {
-    "cls": "flat",
-    "label": "중립",
-    "emoji": "⚪"
-   }
-  },
-  {
-   "title": "외국인·기관·개인 모두 SK하이닉스 팔았다⋯삼성전자는 '반대로'",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9sdU5KQ3BXQVBwREdsMzBtZmp0Qmx1bHdod202UDRmaGRjMVY3Y1ZOTmFvVUNTTlNyS25MYkVVNC1KNzEzTWNsZmtwOXMwMFM3U0M3UjFxU2sydmlSSkE?oc=5",
-   "source": "뉴스투데이",
-   "date": "2026-12-12",
-   "datetime": "2026-12-12 07:06 KST",
-   "signal": {
-    "cls": "flat",
-    "label": "중립",
-    "emoji": "⚪"
-   }
-  },
-  {
-   "title": "코스피, 인공지능 ‘돈가뭄’ 공포에 파랗게 질렸다…SK하이닉스 8%대 폭락",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9JNWV1d18zMDI0RW11aU5lcVdwR1U4X1Vsb04zMDF2UTduWDdTdkhYc1pFQ1J2XzVTNlNuSVowd0RCTk5HY3dPeHkzS0ZjNHgyaU1MM1NlVWJGbGZ4cTZaQVJpTFIyUk9ObFU5Qzhtem1TZw?oc=5",
-   "source": "한겨레",
-   "date": "2026-12-11",
-   "datetime": "2026-12-11 21:21 KST",
+   "title": "1300% 폭등한 홍콩 SK하이닉스 2배 레버리지 ETF, 80% 폭락…개미들 손실에 규제 강화 By The Guru",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE54N0ZWRnVOQThLVEdXeURfcDFneEN2Z2J2dmxfRVZsWFhQWU1OcjFQdVBld1dON1pqZHBaVExpX1JGM2tDUXRlOTRqQzZTekNMUE5KbTM1LVJHSnh4cGZwM05la0JOUzNMOUluN3pETDM?oc=5",
+   "source": "Investing.com 한국어",
+   "date": "2026-12-14",
+   "datetime": "2026-12-14 08:54 KST",
    "signal": {
     "cls": "down",
     "label": "악재",
@@ -52,11 +16,11 @@
    }
   },
   {
-   "title": "웨이퍼 쏟아진다…SK하이닉스, 후공정 병목 선제 차단",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE03cTdfZG5CZVpOWkE1bm05cHdQdnRZX2JRRW5XMVQtYWxiLVVXZzYwYUFHLUFWUGtlRmVTeUxyRDFBOTY0TGxkOXVJTkpwcGtzeVlkeXlJN3REU0l5R2hGQkt0TnQ?oc=5",
+   "title": "삼성, HBM 점유율 35%…SK하이닉스와 격차 9%p",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0ySXc3dzVmSkZxMXhsX25NNjJXaGtfcksyRDVZdEsyMl9jMXFUdUZ6OEhDdV9weWpLZ0tFRldrRElfTjBFbDloTllVNUpOTk83TkZLaHlOUWpYSnM0WjZkSlJtLTI?oc=5",
    "source": "서울경제TV",
-   "date": "2026-12-11",
-   "datetime": "2026-12-11 18:43 KST",
+   "date": "2026-12-14",
+   "datetime": "2026-12-14 08:23 KST",
    "signal": {
     "cls": "flat",
     "label": "중립",
@@ -64,11 +28,71 @@
    }
   },
   {
-   "title": "디아이티, SK하이닉스서 478억8,000만원 규모 반도체 제조장비 수주",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBXSm9hU3dVa2p4QTdESUpfS0U3bllQS18xM1pqWXZuV1F2em1PRWEzeUkyeXhYLUtqYVlwQmZoRzNWUEVTaWo4eVg1b0w5dzdFaWVQWUVTVWlTa2R6UzZEazFvaktkTWM5ZVVJ?oc=5",
-   "source": "FA저널",
-   "date": "2026-12-11",
-   "datetime": "2026-12-11 16:08 KST",
+   "title": "SK하이닉스, ‘GSA 어워즈’ 우수 아시아 태평양 반도체 기업상…2년 연속",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9TZjA3b1pPMTV2R2VNY3U3WlJrU05VTE12eVJEMThjNmNoNHhmbUNzaTdBTXZUS2pEQ1NZVmU4ZWxyM1NIVEhpOWJyQVhURTBQT2JWbmRMVXJFRXQ1eTVYbExGTlVOTUtPelBz?oc=5",
+   "source": "라이센스뉴스",
+   "date": "2026-12-13",
+   "datetime": "2026-12-13 23:32 KST",
+   "signal": {
+    "cls": "flat",
+    "label": "중립",
+    "emoji": "⚪"
+   }
+  },
+  {
+   "title": "\"이러다 추월 당할라\"...SK하이닉스 'HBM 왕좌' 흔들",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9rUVF2dk00Zlp1Qmk0V2QzTVJKS09weUJtandqUDFJejViUmxSMEYzUHFKQjYyd3Nab3RsR09PMnU2WHk2NWhyWVo3ZmtzUEMzWnZWOHk4TXhkd1g5cXZVNnpNMG9qcmNkWVpzYw?oc=5",
+   "source": "한경매거진",
+   "date": "2026-12-13",
+   "datetime": "2026-12-13 16:59 KST",
+   "signal": {
+    "cls": "flat",
+    "label": "중립",
+    "emoji": "⚪"
+   }
+  },
+  {
+   "title": "삼성전자·SK하이닉스 시총 비중 44.6%… 7개월 만에 최저",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOb1B2UnJOWk5tYjRldDBlNVlCaUdQNFBlbVpYdU1IdFVVSGhoU2V0LXVWYVM2VjA0VXVPVFhwR3NpUTRiVkd3RTFTR1ZjNmpFRVFMdTU3T3JJeTYzcHZUU0hGRUNucHhvVkpvQk41dmExdlJDbUlmLVNweUJYZkFiS1FWaFJNTXc20gGcAUFVX3lxTE5vUUxxd3RDN3Z4NlR0blJCcG1QTHNzTE5vOTZRcjVlcHY2eW5YV3V0S2tDZjZJSTN2RERRMFF0dVRmMFJnclBBcHNhTHFXeVBOdWFESHUxOU5uWVRGSWVPR1AxNnYzV0E0Tkt4dmk3VU8zY3Q1ZUNqM3JKNWFZZHduSnF4NnBrdHU5RGRxYVBXRXZaWXFOaS1KcVdrbg?oc=5",
+   "source": "Chosunbiz",
+   "date": "2026-12-13",
+   "datetime": "2026-12-13 16:45 KST",
+   "signal": {
+    "cls": "flat",
+    "label": "중립",
+    "emoji": "⚪"
+   }
+  },
+  {
+   "title": "[단독] 국내외 대관 강화하는 SK하이닉스…文정부 출신 윤재관 부사장 선임",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9TTjdiYVBBUDZibkppblA4RVR5MEtFczdvb0IweE1CUEh3aDhyaU8yd3o1bEVHallMaTFsblZBVUwtZTIydnl4dlIwc2FvM3dSNFJ1UFNn?oc=5",
+   "source": "중앙일보",
+   "date": "2026-12-13",
+   "datetime": "2026-12-13 16:01 KST",
+   "signal": {
+    "cls": "flat",
+    "label": "중립",
+    "emoji": "⚪"
+   }
+  },
+  {
+   "title": "SK하이닉스, HBM 선두 속 삼성전자와 격차 줄어",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9jZWp6M3YxUzYwR3FVZmJXMS1HRHBwU25lWU5ieVkwUzhUR29FMkcwdmFmZ2hWV0ZJRXVzUHdUMzFZMVYydERxRERSazBVUGxURjlfRWFhTGNBemdLT1RtUWF3WWlFMVFjcERPblZfMGTSAXRBVV95cUxPOC0wSHpKWGtPQ3JaZXBHVGRKdl82dnJnNUtBR0EzYUdZa3hIY0p4T2hqOThzb05mMkd4ZTNJVlJMaWNfa2xxaEVSbW5CejZXVGVGdmJYUkk1Ump1X2p5LUJNSlFvNVRvR1JaeGtUeWUzSzd1Ug?oc=5",
+   "source": "IT조선",
+   "date": "2026-12-13",
+   "datetime": "2026-12-13 15:24 KST",
+   "signal": {
+    "cls": "flat",
+    "label": "중립",
+    "emoji": "⚪"
+   }
+  },
+  {
+   "title": "하루 8000억 매수세 사라진다…SK하이닉스 자사주 매입 종료 초읽기",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE51RWp2eXpNM1BYa19iN0JEVW9zdldvN3hHQ1MzNkxaSzdkUXdSSjhwWGhDV21MN25wNmctbVJnWVV6bDNINWZodUZLUkVBbmxxeWpEazhMWDg2UQ?oc=5",
+   "source": "파이낸셜뉴스",
+   "date": "2026-12-13",
+   "datetime": "2026-12-13 15:06 KST",
    "signal": {
     "cls": "up",
     "label": "호재",
@@ -76,49 +100,23 @@
    }
   },
   {
-   "title": "[ETF 시황] ETF도 직격탄…SK하이닉스 레버리지 16%↓",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5JRnJ1NElCX3I1dXliU3M4MF8zYlZHWS1nN2NWaTVDWjFtWEVnbHUxeGcwSW42MG5VdG5yalZCR0U4NkxFbVFrUE9BdEc1Y3lvRXV0eHgxWWp6eTl1?oc=5",
-   "source": "뉴스핌",
-   "date": "2026-12-11",
-   "datetime": "2026-12-11 16:01 KST",
+   "title": "‘영업이익률 80%’ SK하이닉스, 차세대 메모리로 성장 잇는다",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5EaXFFd28zcjA3Y2dRVVdfekRyZGJhdWFKY0ozMFBNOFVGczU0MVNTWkRnN2ZFRjQ2QTVlNk5CTG8wcEI0eXR1VEotNVFiX1FqUWN1U0dVREtBc19vcEJPS2R2c1M?oc=5",
+   "source": "매일일보",
+   "date": "2026-12-13",
+   "datetime": "2026-12-13 14:37 KST",
    "signal": {
-    "cls": "flat",
-    "label": "중립",
-    "emoji": "⚪"
+    "cls": "up",
+    "label": "호재",
+    "emoji": "🟢"
    }
   },
   {
-   "title": "삼성 기술 빼돌려 SK하이닉스에 시연… 유출 사실 알고 있었나",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOZ0pNRzVLck13V0wtVDZ6amNKRWtMUnZZRG5hai1yZHFsVmhYTVNyQ21iVlpvajNMcDFKODRQY0pWSk1pSnRvMnAtSHFZMHpLaU1xbGVvMW9tRmp2cW04OC1sT1JmdWRoRlZxR0ZWMFFVeXJqNWRsVkIzWElEdk9KVHlNRdIBlwFBVV95cUxOdUJqLXF3ZUI5cTVlZE9UWEhNNzhJcEJBMDFicWpMRS1HS2tjcmVGZl9TVFNuRFljNGlWSTJPeDE5MUFTZjhPQi10YWNXZ2dWckpyUmFFcmI3cVRCSndEeTVsY2pkTGVBN0JhMFBiVTNvY3Myb0hhRWFFMHpQUzBlclowQzFtaUZ2eFRmRk5fNHZLOFZqbkM4?oc=5",
-   "source": "Chosunbiz",
-   "date": "2026-12-11",
-   "datetime": "2026-12-11 14:57 KST",
-   "signal": {
-    "cls": "flat",
-    "label": "중립",
-    "emoji": "⚪"
-   },
-   "summary": "삼성전자 기술을 빼돌려 SK하이닉스에 시연했다는 혐의 사건에서 SK하이닉스가 유출 사실을 알고 있었는지를 다룬 조선비즈 기사(12/11 14:57, 제목 기준, 수사·기소 내용과 SK하이닉스의 관여 여부는 원문 미확인)."
-  },
-  {
-   "title": "삼성전자·반도체 기술 빼돌려 SK하이닉스 납품 시도…대륙아주 전 대표 구속기소",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5EZDM0bjlnTElIRy1nd0RWWFBGQ2NaNk9EVnNHLVBxd29ZUDl6VElNMkYtckpucTA2UE42cTNwVzdsUzllY1JPMHdfd29sRk5NSWdVUFRZWVliS3RuYkRnQ2ZubjZKUjJ0VEFDR3FKbkplWWpR?oc=5",
-   "source": "대한경제",
-   "date": "2026-12-11",
-   "datetime": "2026-12-11 13:21 KST",
-   "signal": {
-    "cls": "flat",
-    "label": "중립",
-    "emoji": "⚪"
-   },
-   "summary": "삼성전자 반도체 기술을 빼돌려 SK하이닉스에 납품을 시도한 혐의로 대륙아주 전 대표가 구속기소됐다는 대한경제 기사(12/11 13:21, 제목 기준, 사건 세부와 SK하이닉스의 책임 여부는 원문 미확인, 판정 요인 아님)."
-  },
-  {
-   "title": "삼성전자·SK하이닉스·LG전자, 보안공동체 결속...소부장 협력사 지원및 관리 강화",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0wcWRnTVR0X1ZuSHgzYWY3a01hZHhqXzZucXNObXdUcENOcE1IcjZJSl8yTF9PWEpSY3RRbjg0dnFuRUxIaktSU2syZjRKV1MxdnBwb2dSNmdRUmdVR25OcEloVUtWcnRlMm5UWWFn?oc=5",
-   "source": "서울이코노미뉴스",
-   "date": "2026-12-11",
-   "datetime": "2026-12-11 10:59 KST",
+   "title": "SK하이닉스, ‘GSA 어워즈’ 2년 연속 수상...AI 메모리 경쟁력 인정",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE53VEc2bmY5eV9DbzFuN19oOFcteEFiOV8tZmExRVhMajZ4NmhrOE1xekVUM0lVa1h3WG9wbkN3eFNna1ZTZTlLbms3Rk13WUVfSllCam5DSjY?oc=5",
+   "source": "더트래커",
+   "date": "2026-12-13",
+   "datetime": "2026-12-13 13:39 KST",
    "signal": {
     "cls": "flat",
     "label": "중립",

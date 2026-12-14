@@ -6,7 +6,7 @@
  "change": -103000,
  "changePercent": -8.12,
  "marketTime": "2026-12-11 15:30 KST",
- "fetchedAt": "2026-12-12 09:25 KST",
+ "fetchedAt": "2026-12-14 09:07 KST",
  "days": [
   {
    "date": "2026-12-10",
@@ -27,13 +27,13 @@
  ],
  "indicators": {
   "macd": {
-   "macd": -15931,
-   "signal": -30388,
-   "hist": 14457,
+   "macd": -15944,
+   "signal": -30407,
+   "hist": 14463,
    "read": "상승 모멘텀 (MACD > 시그널)"
   },
   "atr": {
-   "value": 95950,
+   "value": 95952,
    "pct": 8.2,
    "read": "일 평균 변동폭 8.2% — 변동성 매우 큼"
   },
@@ -55,5 +55,8 @@
    "ratio": 0.8,
    "read": "20일 평균 대비 0.8배 — 평균 수준"
   }
- }
+ },
+ "warnings": [
+  "야후 일봉 종가 None 건너뜀: 2026-12-14"
+ ]
 }
