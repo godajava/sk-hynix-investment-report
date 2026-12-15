@@ -1,33 +1,103 @@
 {
- "fetchedAt": "2026-12-15 09:07 KST",
+ "fetchedAt": "2026-12-15 12:31 KST",
  "query": "SK하이닉스 when:7d",
  "source": "Google News RSS",
  "items": [
   {
-   "title": "\"SK하이닉스, 日미야기현에 반도체 후공정 공장 신설계획\"(종합)",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9pTXJKN0E0aTJremdQX1NUQk5rMl9BRDNkQWxQeThic2paSVBGRVQ3ZXlhQWpZdjU2aU1JQUowSU9DVFB5azNaenF1ZnkyZ3NCeXQ2NTU3RE1oUUk?oc=5",
-   "source": "연합뉴스",
+   "title": "“SK하이닉스, 日미야기현에 반도체 후공정 공장 신설계획”",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9mcVd5Tlpld21keDRaZDcxMHUxZWZQLXFIUHZWSWhEcF8yS082Q00ydDl0NWEyTFFSXzNPY3otZnd4Sjc3QXBsTnFaS0dhOU1uTENqTUc0cE5RTDlYdEtId0hsQW9oWGM4ZTNLbjhSZHp5dkN5cVHSAWZBVV95cUxQT2M4Y2U2YUtyNkZTdnAwajB2ME51djE4WE5ubVJaZFdsOXpmQjZScHcyRFV0cmQ0akp5eHd3Tk5oaHgyWm5teWVrSmU1S2NVMHBRWWFpWncwS2dHVTdMbktpYU05QUE?oc=5",
+   "source": "동아일보",
    "date": "2026-12-15",
-   "datetime": "2026-12-15 08:54 KST",
+   "datetime": "2026-12-15 11:49 KST",
    "signal": {
     "cls": "flat",
     "label": "중립",
     "emoji": "⚪"
-   },
-   "summary": "SK하이닉스가 일본 미야기현에 반도체 후공정 공장 신설을 추진한다는 연합뉴스 종합 기사(12/15 08:54, 제목 기준, 투자 규모·시점은 원문 미확인; 말레이시아 거점에 이은 해외 후공정 확대 맥락)."
+   }
   },
   {
-   "title": "SK하이닉스, 일본에 첫 반도체 공장 추진",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5zVHFWM01lWmUySWJXQWNNNExQWUF3eks1Y19ZM1YyQ0ZsamxoYXc4SDVJUlBTTEhFRkpXRFY3M3JrS0dPZzg0RTBfWDFkdEtmbUFWNWYxdklWaWhfZXBCTg?oc=5",
-   "source": "KBC광주방송",
+   "title": "SK하이닉스, 협력사 공개교육 무료 개방…누적 6만9000명 수강",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBhNGg4b1pqcnhtV1FNb19IblJYdnpXVkpybkdGcjFJOUdvbENCUWs2TmdNU1hxdkstbDBHMWx6Z0R4MFVUaHloQ3RMZUxOYXZjTEFmRjZCWU52ZDdPcHFfU2s3cVY?oc=5",
+   "source": "매일일보",
    "date": "2026-12-15",
-   "datetime": "2026-12-15 08:40 KST",
+   "datetime": "2026-12-15 11:38 KST",
    "signal": {
     "cls": "flat",
     "label": "중립",
     "emoji": "⚪"
-   },
-   "summary": "SK하이닉스가 일본에 첫 반도체 공장을 추진한다는 KBC광주방송 기사(12/15 08:40, 제목 기준, 미야기현 후공정 공장 보도와 같은 맥락, 원문 미확인)."
+   }
+  },
+  {
+   "title": "20조 자사주 매입 끝나는 SK하이닉스…절반은 다시 시장에?",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1fOHVPVlBOc2JULWZJVFQtSGZYcFhMbmxCX2VTa2ktMmZEbzNBdURWLXlkblFvVzRxVWZoQkZzenYtaGphNkhHQThQSDJ1ZUNzWDJzejlMZTVuQXdEZnZGMGNhcW9BWVQ40gFuQVVfeXFMTkRVVDhkQkV2YmVIbnBOLW9qZHZRN0V2ZXFJWWRTRE5hak5xMDFaS2pMX2tNUzUxZ2xpckhqajBSamlOdFNISUtwcGpuVmZYUEk2RnZkWnNqd1F3VWp0NDBFZmtxSU5ITW5Rd194YlE?oc=5",
+   "source": "머니투데이",
+   "date": "2026-12-15",
+   "datetime": "2026-12-15 11:25 KST",
+   "signal": {
+    "cls": "up",
+    "label": "호재",
+    "emoji": "🟢"
+   }
+  },
+  {
+   "title": "SK하이닉스 협력사 채용 지원, 76% 정규직 전환…AI 매칭 도입",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9sSkd4NTFLTnNRSm5ZaThYSklUeHlWYV9KbEdoNFBWSG0tdnBoU2lyanF4ZXBNVE5fOUlqWXZUOFdCZ0JoNVR3SVFVSVlUUmhrMjlYQnpzNC1lRkYy?oc=5",
+   "source": "뉴스핌",
+   "date": "2026-12-15",
+   "datetime": "2026-12-15 11:13 KST",
+   "signal": {
+    "cls": "flat",
+    "label": "중립",
+    "emoji": "⚪"
+   }
+  },
+  {
+   "title": "코스피, 장중 5,000 무너져…SK하이닉스 4%·삼성전자 1%대 하락",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4tc1RRQlhCZkN1MDZmSFdXallPd2hacnRETTVFeFBLZF9yOEdLb0t3WUdBNDNCVjU0SFh0Y0NXWWtMRE5Oay01VEJyQmYyX0djdmpyaG1HcWdtODg?oc=5",
+   "source": "강원일보",
+   "date": "2026-12-15",
+   "datetime": "2026-12-15 10:37 KST",
+   "signal": {
+    "cls": "down",
+    "label": "악재",
+    "emoji": "🔴"
+   }
+  },
+  {
+   "title": "올해 美 IPO 역대최대 342조원…SK하이닉스 등 3곳이 80%",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB6LXU2OGdYbjNVbWt3Wi1LZjk1X0V5SlZzMGU3REw4NGoxT0h4aU5GZmlfR1drYTMwaUdIemUzSlNjaFM0T2JkMTNjVEJMZml6bFE?oc=5",
+   "source": "매일경제 마켓",
+   "date": "2026-12-15",
+   "datetime": "2026-12-15 10:19 KST",
+   "signal": {
+    "cls": "flat",
+    "label": "중립",
+    "emoji": "⚪"
+   }
+  },
+  {
+   "title": "닛케이 “SK하이닉스, 日에 수조원 들여 첫 반도체 공장 추진”",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5na3F6bkZvbDQyRU9nTklvSVhYMTB1SFN3QTRZVFNCT3ZIVmZMektNd3ZBN1dzSTdwYTNPTlFjRFpVTXNicVNSYXZ6YnhINEd4U1Q0NXpR?oc=5",
+   "source": "중앙일보",
+   "date": "2026-12-15",
+   "datetime": "2026-12-15 10:14 KST",
+   "signal": {
+    "cls": "flat",
+    "label": "중립",
+    "emoji": "⚪"
+   }
+  },
+  {
+   "title": "초고수들, 삼성전자 사고 SK하이닉스 팔아…코스피 인버스 재매수",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9WcEt4ZVZBd1U1SGlVSDlIUW5wb01LQW8ydlNfZUVkblc3TUswdjBOOFQxWW5kSGlRUXI5M25FbEdQRUt2SnJaSkVYWXQ0V2d0U29qdDZURnJsdw?oc=5",
+   "source": "한국경제",
+   "date": "2026-12-15",
+   "datetime": "2026-12-15 09:05 KST",
+   "signal": {
+    "cls": "up",
+    "label": "호재",
+    "emoji": "🟢"
+   }
   },
   {
    "title": "삼성전자, ‘2026 올해의 기업’ 첫 1위…SK하이닉스와 반도체 투톱",
@@ -43,95 +113,16 @@
    "summary": "삼성전자가 ‘2026 올해의 기업’ 조사에서 처음 1위에 올랐고 SK하이닉스와 반도체 투톱을 이뤘다는 뉴시안 기사(12/15 08:37, 제목 기준, 기업 평판 조사로 판정 요인 아님·신호등 🟢은 키워드 분류)."
   },
   {
-   "title": "SK하이닉스 '자사주 매입' 종료, 삼성전자는 75조원 '주주환원' 임박...주가 향방은? [주가동향]",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE45RHV5S0FrR01kbWhwc0hKVEw1Z1hZQldmQ3dCc2RHM0E2MjJTUFZJNFBZdzlCZFBoWFRsYjNfdTZwV0tSQWZvYnFFUXZLWE8zQmlxRjRlLXF1VWhuS2FR?oc=5",
-   "source": "조세일보",
+   "title": "SK하이닉스·TSMC, ‘엔비디아 의존도’ 낮춘다…빅테크 자체 AI칩 주목",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5US0FLR3psbTNoYkluNnZYZ1V2WEs0azVsTnFZOVVpTERLQ3dXTVFuMVZjejdnSkZRaFV4cjZSSnVtWl9NV21kUk03cjA2UmxZeFlhOVhlYWpxUQ?oc=5",
+   "source": "한국경제",
    "date": "2026-12-15",
    "datetime": "2026-12-15 08:30 KST",
    "signal": {
-    "cls": "up",
-    "label": "호재",
-    "emoji": "🟢"
-   },
-   "summary": "SK하이닉스 자사주 매입이 종료되고 삼성전자는 75조원 주주환원이 임박해 주가 향방이 주목된다는 조세일보 기사(12/15 08:30, 제목 기준, 원문 미확인; 신호등 🟢은 키워드 분류이며 내용은 수급 변화)."
-  },
-  {
-   "title": "삼성전자·SK하이닉스, 프리마켓서 1%대 약세…美 반도체주 급락 여파",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBPY0NaT1N3Q0xtZGRkVmU2MGU2ZVR4QU5mWnR1cFRDc0NpQTdIckRzR3ZMY3M2RVlXR0h3R3RiRWdfZGJMMy1yNk5LczlsOFlwSk5yTm01YVg1T0lGS0NNWTlmTGNub05mejJtd3NHOGVZODhCdUHSAWZBVV95cUxQZzJGV3A4cENNN1VOMUhBZVlIeVc3M3NGaFZBVkgtZUJMRktUaDloQjZmTVNYZ04yYk1VMmU3VE1hSGdKdFNtSHNDWWt2azBhOXNNUldJRUxOQjlDNzNGdXFzTTdjM2c?oc=5",
-   "source": "동아일보",
-   "date": "2026-12-15",
-   "datetime": "2026-12-15 08:26 KST",
-   "signal": {
-    "cls": "down",
-    "label": "악재",
-    "emoji": "🔴"
-   },
-   "summary": "美 반도체주 급락 여파로 삼성전자·SK하이닉스가 프리마켓에서 1%대 약세를 보였다는 동아일보 기사(12/15 08:26, 제목 기준, 프리마켓 시점 수치)."
-  },
-  {
-   "title": "SK하이닉스, D램값 역전에도 HBM 생산 더 늘린다",
-   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE01eGRuUzNxUDk1WnhkOEd6U0EweVZLQW5YYm9hemZPVFFhTHlOVTJRcjVJaEVkdjJFdFRpQi1oYjV1QnZya0RNZFM3amhZdEE?oc=5",
-   "source": "딜사이트",
-   "date": "2026-12-15",
-   "datetime": "2026-12-15 08:00 KST",
-   "signal": {
     "cls": "flat",
     "label": "중립",
     "emoji": "⚪"
-   },
-   "summary": "D램 가격이 HBM을 넘어서는 역전 속에서도 SK하이닉스가 HBM 생산을 더 늘린다는 딜사이트 기사(12/15 08:00, 제목 기준, 범용 D램·HBM 수익성 비교 맥락, 원문 미확인)."
-  },
-  {
-   "title": "美 IPO 시장, 앤스로픽·스페이스X·SK하이닉스가 주도",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOOWRGQmZSWWxLR2FlYmg0bEEzQWFxZFpyb1REVDNtdEpGSWVGV3Z2eUs1UDV6REo0d1hqVXRqSXE1NGh2YTJadDMyaXhGSHY3WGtoMHRid3Q1SEpfMFY2TUFPS3k1RU9WaEtWa09ZclpRZEtvV2ZjTlpLQkhnemlkOFVR?oc=5",
-   "source": "글로벌이코노믹",
-   "date": "2026-12-15",
-   "datetime": "2026-12-15 02:00 KST",
-   "signal": {
-    "cls": "flat",
-    "label": "중립",
-    "emoji": "⚪"
-   },
-   "summary": "美 IPO 시장을 앤스로픽·스페이스X·SK하이닉스가 주도한다는 글로벌이코노믹 기사(12/15 02:00, 제목 기준, SK하이닉스 美 상장(ADR) 관련 보도로 보이나 세부 내용 원문 미확인)."
-  },
-  {
-   "title": "SK하이닉스 신용등급 AAA 오를까…신평 3사 중 2곳 '긍정적'",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5kN2N0cGk4bmJ4dFhvZlQ0NDRkcVVtOTJuV0FSZHR1YzMyVDVQUHhQbUFZalZFZmtnR3hEQU1OZW9TVUVxRjJFSVR4Zkt6elF4Yks4aFJuSVAxNTItQUpCOUg4anpHZ2JD0gFuQVVfeXFMT3NERjB6RDJRUTlDbG51ODNnLU9rckFCcDBXeHNRX3RjbXRBcS0wZmQwNW5aOXBCNWh2bnAxUG1aR056b1k1aS1tUUtsZ1Y1Z2VlR3ZnN29iUFVSaG5QWWxMYzVUbmdjcVBKSVAwUnc?oc=5",
-   "source": "머니투데이",
-   "date": "2026-12-15",
-   "datetime": "2026-12-15 01:54 KST",
-   "signal": {
-    "cls": "flat",
-    "label": "중립",
-    "emoji": "⚪"
-   },
-   "summary": "신용평가 3사 중 2곳이 SK하이닉스 신용등급 전망을 ‘긍정적’으로 보고 있어 AAA 상향 가능성이 거론된다는 머니투데이 기사(12/15 01:54, 제목 기준, 판정 요인 아님)."
-  },
-  {
-   "title": "美 반도체주 다시 반등…외국인, 삼성전자 팔고 SK하이닉스 담았다",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8wc0FfTTk4bWthMC1ITFJPTkhIUUQ2UXBiR0F0bVZNUFRRTTdnbTVDZXNRWC04RDlOTnBwYWZQcmdhaXE4OElLRzBxRGRhdlJXaHk1N21uaXRMaWpMTVI0allmZ3Y2bXg4?oc=5",
-   "source": "녹색경제신문",
-   "date": "2026-12-15",
-   "datetime": "2026-12-15 01:39 KST",
-   "signal": {
-    "cls": "up",
-    "label": "호재",
-    "emoji": "🟢"
-   },
-   "summary": "美 반도체주 반등 속에 외국인이 삼성전자를 팔고 SK하이닉스를 담았다는 녹색경제신문 기사(12/15 01:39, 제목 기준, 12/14 장 후반 수급을 다룬 것으로 보이나 원문 미확인; 종가 기준 코스피 외국인은 순매도)."
-  },
-  {
-   "title": "삼성전자·SK하이닉스 반도체 투자 유치 다음은 신속한 인허가",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE92UW5KU1hVcFVoNkkzU3ZSQkdyLUY1VzdFS1lBZlRDdk01TnJzZE1KOXpTUk4tbExqdE9QeWdia0JSaGNyUjF0V1pUYjRQZXlNZ2Z0MUJZTUwybWd1NUg4amd2NG93UnN4M1J3X3Zmdw?oc=5",
-   "source": "전남일보|진일보",
-   "date": "2026-12-15",
-   "datetime": "2026-12-15 00:45 KST",
-   "signal": {
-    "cls": "flat",
-    "label": "중립",
-    "emoji": "⚪"
-   },
-   "summary": "삼성전자·SK하이닉스의 반도체 투자 유치 다음 과제로 신속한 인허가가 꼽힌다는 전남일보 기사(12/15 00:45, 제목 기준, 지역 투자 이슈로 판정 요인 아님)."
+   }
   }
  ]
 }
