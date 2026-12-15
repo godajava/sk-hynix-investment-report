@@ -1,12 +1,12 @@
 {
  "symbol": "000660.KS",
- "price": 1136000.0,
+ "price": 1155000.0,
  "previousClose": 1191000.0,
  "previousCloseSource": "yahoo-daily+tradingview-ok",
- "change": -55000,
- "changePercent": -4.62,
- "marketTime": "2026-12-15 14:13 KST",
- "fetchedAt": "2026-12-15 14:35 KST",
+ "change": -36000,
+ "changePercent": -3.02,
+ "marketTime": "2026-12-15 15:30 KST",
+ "fetchedAt": "2026-12-15 15:53 KST",
  "days": [
   {
    "date": "2026-12-14",
@@ -21,21 +21,21 @@
    "open": 1181000.0,
    "high": 1187000.0,
    "low": 1115000.0,
-   "close": 1136000.0,
-   "volume": 2415509
+   "close": 1155000.0,
+   "volume": 3236524
   }
  ],
  "indicators": {
   "macd": {
-   "macd": -22541,
-   "signal": -26736,
-   "hist": 4194,
+   "macd": -21026,
+   "signal": -26433,
+   "hist": 5407,
    "read": "상승 모멘텀 (MACD > 시그널)"
   },
   "atr": {
    "value": 92010,
-   "pct": 8.1,
-   "read": "일 평균 변동폭 8.1% — 변동성 매우 큼"
+   "pct": 8.0,
+   "read": "일 평균 변동폭 8.0% — 변동성 매우 큼"
   },
   "adx": {
    "adx": 14.5,
@@ -44,16 +44,16 @@
    "read": "추세 약함(횡보) · -DI 우위(하락)"
   },
   "kdj": {
-   "k": 20.3,
-   "d": 35.5,
-   "j": -9.9,
+   "k": 22.3,
+   "d": 36.1,
+   "j": -5.3,
    "read": "중립 구간 · K < D (단기 하락 우위)"
   },
   "volume": {
-   "today": 2415509,
+   "today": 3236524,
    "ma20": 3701131,
-   "ratio": 0.65,
-   "read": "20일 평균 대비 0.7배 — 감소"
+   "ratio": 0.87,
+   "read": "20일 평균 대비 0.9배 — 평균 수준"
   }
  }
 }
