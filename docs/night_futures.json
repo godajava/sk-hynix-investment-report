@@ -1,21 +1,21 @@
 {
-  "fetchedAt": "2026-12-16 18:29 KST",
+  "fetchedAt": "2026-12-16 19:16 KST",
   "note": "night_futures=KRX:K2I1!(트레이딩뷰, 20분 지연). 야간 세션(18:00~익일 06:00) 종료 후에는 야간 종가에 해당. 근사 지표이며 투자 판단은 종가 기준.",
   "night_futures": {
     "symbol": "KRX:K2I1!",
     "name": "KOSPI 200 Futures",
-    "last": 767.85,
-    "changePct": 0.31,
-    "change": 2.4,
+    "last": 767.25,
+    "changePct": 0.24,
+    "change": 1.8,
     "open": 765.4,
-    "high": 768.6,
+    "high": 769.05,
     "low": 765.4,
-    "volume": 638,
+    "volume": 1286,
     "mode": "delayed_streaming_1200",
-    "perfWPct": -4.53,
-    "perf1MPct": -3.5,
-    "updateTime": 1797413358,
-    "updateTimeKST": "12-16 18:29:18"
+    "perfWPct": -4.61,
+    "perf1MPct": -3.58,
+    "updateTime": 1797416190,
+    "updateTimeKST": "12-16 19:16:30"
   },
   "night_futures_next": null,
   "kospi200_cash": {
@@ -133,18 +133,18 @@
   "usdkrw": {
     "symbol": "FX_IDC:USDKRW",
     "name": "U.S. DOLLAR / SOUTH KOREAN WON",
-    "last": 1358.48,
-    "changePct": 1.42,
-    "change": 19.07,
+    "last": 1357.02,
+    "changePct": 1.31,
+    "change": 17.61,
     "open": 1339.68,
     "high": 1359.41,
     "low": 1339.68,
     "volume": 0,
     "mode": "streaming",
-    "perfWPct": 3.05,
-    "perf1MPct": 1.75,
-    "updateTime": 1797413358,
-    "updateTimeKST": "12-16 18:29:18"
+    "perfWPct": 2.94,
+    "perf1MPct": 1.64,
+    "updateTime": 1797416191,
+    "updateTimeKST": "12-16 19:16:31"
   },
   "sk_hynix": {
     "symbol": "KRX:000660",
@@ -155,12 +155,12 @@
     "open": 1110000.0,
     "high": 1199000.0,
     "low": 1101000.0,
-    "volume": 3311545,
+    "volume": 3324167,
     "mode": "delayed_streaming_1200",
     "perfWPct": -5.01,
     "perf1MPct": -3.29,
-    "updateTime": 1797413357,
-    "updateTimeKST": "12-16 18:29:17"
+    "updateTime": 1797416163,
+    "updateTimeKST": "12-16 19:16:03"
   },
   "samsung": {
     "symbol": "KRX:005930",
@@ -171,12 +171,12 @@
     "open": 167500.0,
     "high": 175100.0,
     "low": 166700.0,
-    "volume": 15712940,
+    "volume": 15787897,
     "mode": "delayed_streaming_1200",
     "perfWPct": -4.81,
     "perf1MPct": -15.74,
-    "updateTime": 1797413351,
-    "updateTimeKST": "12-16 18:29:11"
+    "updateTime": 1797416192,
+    "updateTimeKST": "12-16 19:16:32"
   },
   "kospi": {
     "symbol": "KRX:KOSPI",
@@ -213,18 +213,18 @@
   "vix": {
     "symbol": "CBOE:VIX",
     "name": "CBOE Volatility Index",
-    "last": 24.23,
-    "changePct": -4.61,
-    "change": -1.17,
+    "last": 24.42,
+    "changePct": -3.86,
+    "change": -0.98,
     "open": 24.42,
     "high": 24.51,
-    "low": 24.23,
+    "low": 24.12,
     "volume": null,
     "mode": "delayed_streaming_900",
-    "perfWPct": 6.69,
-    "perf1MPct": 21.15,
-    "updateTime": 1797413341,
-    "updateTimeKST": "12-16 18:29:01"
+    "perfWPct": 7.53,
+    "perf1MPct": 22.1,
+    "updateTime": 1797414601,
+    "updateTimeKST": "12-16 18:50:01"
   },
   "aapl": {
     "symbol": "NASDAQ:AAPL",
@@ -405,7 +405,7 @@
   },
   "night_futures_valid": true,
   "night_futures_note": "개장 전/야간 시간대 수집 — 마지막 세션(야간 포함 여부는 첫 실측으로 검증 필요) 값",
-  "night_vs_day_close_pct": 0.31,
+  "night_vs_day_close_pct": 0.24,
   "errors": {
     "night_futures_next": "no data from ['KRX:K2I2!']"
   }
