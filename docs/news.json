@@ -1,8 +1,80 @@
 {
- "fetchedAt": "2026-12-16 15:54 KST",
+ "fetchedAt": "2026-12-17 02:55 KST",
  "query": "SK하이닉스 when:7d",
  "source": "Google News RSS",
  "items": [
+  {
+   "title": "SK하이닉스가 잘나가니 '돈방석'…다시 '황제주' 노리는 종목 [분석+]",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5ZUzltckFzckJ5RFY1UERieHVNeDIyNjE1elpNV3A3Q1BSTms2cVRyTGxsNzExWXVJbDR1eEVjRHBOMHp0WS1MQUYzQjFwdHpLcFJGVzNuYTRDUQ?oc=5",
+   "source": "한국경제",
+   "date": "2026-12-16",
+   "datetime": "2026-12-16 20:00 KST",
+   "signal": {
+    "cls": "flat",
+    "label": "중립",
+    "emoji": "⚪"
+   }
+  },
+  {
+   "title": "삼성전자 “4F² D램 상용화 열어둬”···SK하이닉스·마이크론과 다른 길",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5FamRxajFfcXlBRGZDYWs2ZjdfcTRCT0Y0Nm4tT21WOXZMNFR5MFI4NDk3RFEwcHg4cTVxaDdhdnUtall0Q3Y1Q0puMzIwby1kNHNYVHRnbGFrcDAtN1V2eHp2SVN3OUF1SWNtRk15MzdLZ9IBdkFVX3lxTE1JZmRNdGl3M0ttQkl1dGpWNE9penRmbWdqYUhxbFR5RzZBdm1LZGlxaDNuSmRKOTlMUy04TUFtMGVvUjkxOThUTWxlRGkwRXpfTENuMV95enRFaWpRQ2RGSzc0WW1YN2RRMmtYTXhUX3JRZEtsdEE?oc=5",
+   "source": "시사저널e",
+   "date": "2026-12-16",
+   "datetime": "2026-12-16 17:12 KST",
+   "signal": {
+    "cls": "flat",
+    "label": "중립",
+    "emoji": "⚪"
+   }
+  },
+  {
+   "title": "SK하이닉스 인근 이천 대흥리에 658가구…내년 분양",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE00SGU2ZVUxakJoMEgxZDh3dV9vWThPR21OTkNmTktUdE5Ta3BJcFY3bUg5VWhqMUtZRUN4Q0NmOWs4aUxNNHJfcGNsVEdUaDBqZkRVRlBoZG1yZw?oc=5",
+   "source": "한국경제",
+   "date": "2026-12-16",
+   "datetime": "2026-12-16 16:41 KST",
+   "signal": {
+    "cls": "flat",
+    "label": "중립",
+    "emoji": "⚪"
+   }
+  },
+  {
+   "title": "코스피 받치던 ‘큰손’ SK하이닉스 오늘 퇴장하나…연말 수급 공백 우려도",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPN3RuRkdTUEdqVnV5SHVsbEpVdEl1NGpQeW1NaXRPMzRQaFhuckFkX1U2U0JUTElRa0RFRU5LNG9vSUU3MnJmMFY5cWswMVZTRkY3a3AzdmUzTkk2eEtpR3NNVUYxNE4wYWJpd0VEWnl2SjF3eDQ1elFOQmotNkE4SWVqTEM?oc=5",
+   "source": "대한경제",
+   "date": "2026-12-16",
+   "datetime": "2026-12-16 15:49 KST",
+   "signal": {
+    "cls": "down",
+    "label": "악재",
+    "emoji": "🔴"
+   }
+  },
+  {
+   "title": "20조원 자사주 매입 끝이 보인다…SK하이닉스, 이제 수급의 시험대 - https://www.theconnectmoney.com/",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0zSm9qc1BfcnVnYzc3VmNrS2RZMGlXWEhCenQ1UUFjTVBkbm9SREtMREZzTEhScnpFNEdGeldIUlFSeGhGakVyby1KQ0R6eHRPRWMxYTRnSWN3d2NYWWVYMA?oc=5",
+   "source": "https://www.theconnectmoney.com/",
+   "date": "2026-12-16",
+   "datetime": "2026-12-16 15:16 KST",
+   "signal": {
+    "cls": "up",
+    "label": "호재",
+    "emoji": "🟢"
+   }
+  },
+  {
+   "title": "대기업 법인세 71조원 '껑충'…SK하이닉스, 2년 연속 1위",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9pSTRXZkNrNU1Wcmt0RkJScEZuT1ZoX3hHejlVUUF2SmpfdFZNWWVGdUJqbHZxQkkzVkxNUU11aW0tVXB1RkxNU0w3cw?oc=5",
+   "source": "아이뉴스24",
+   "date": "2026-12-16",
+   "datetime": "2026-12-16 15:11 KST",
+   "signal": {
+    "cls": "flat",
+    "label": "중립",
+    "emoji": "⚪"
+   }
+  },
   {
    "title": "SK하이닉스, TSMC 주도 EUV 포토마스크 대형화 컨소시엄 합류",
    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBHY0xuS3QxMEtqSHgxekdPQ0pYdTB5ak1PcVJhcUNjdzdCUjBpTm1HbndMY29BQTFJYTBMRVBjVWY1d0xuT2pxOFAwSTZUU3BlSDkza1VoN2lIdExpRWJmOTRfTGRsdw?oc=5",
@@ -17,17 +89,16 @@
    "summary": "SK하이닉스가 TSMC 주도의 EUV 포토마스크 대형화 컨소시엄에 합류했다는 보도(제목 기준, 원문 미확인). 차세대 노광 공정 협력 참여를 뜻하나 주가·실적 영향은 판단하지 않음."
   },
   {
-   "title": "500대 기업 법인세 71조…삼성·SK하이닉스가 58% 부담",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1sR0R1M3FadFktNkstZHVucmNiNWE2MDFIOW1seGlWcU1rdS03S0ZIUHFzUTd2akl4LS01aXVQZkl2cGRHNkN1WDBwakt6VkNKUkZQdGhpcnk5OUpkR3d6dw?oc=5",
-   "source": "뉴스토마토",
+   "title": "코스피, 상승 전환에 5천선 회복…SK하이닉스 2%대 상승",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE01SmxVeDRGS1VhT3dMVTFOdk8xRDRYWkI3cTMwQXVZY3ZKVDdzR3VlUk00cjZsSE1IaDRjWWFHN19jVUF0bVU5eml6SWFsdThINkctMjZURFFvLWZ6cUg4YVp0Mk1VcTB5VmpzR2FGQkQ?oc=5",
+   "source": "연합인포맥스",
    "date": "2026-12-16",
-   "datetime": "2026-12-16 12:44 KST",
+   "datetime": "2026-12-16 13:28 KST",
    "signal": {
-    "cls": "flat",
-    "label": "중립",
-    "emoji": "⚪"
-   },
-   "summary": "국내 500대 기업 법인세가 71조원이며 삼성전자·SK하이닉스가 58%를 부담했다는 보도(제목 기준, 원문 미확인). 반도체 호황에 따른 실적·세수 기여도를 보여주는 소식."
+    "cls": "up",
+    "label": "호재",
+    "emoji": "🟢"
+   }
   },
   {
    "title": "SK하이닉스, 일본 후공정 검토설…2027년 발표 앞두고 ‘정부 협의’ 관건",
@@ -43,19 +114,6 @@
    "summary": "일본 내 후공정 공장 검토설이 보도됐고 2027년 발표를 앞두고 정부 협의가 관건이라는 내용(제목 기준, 원문 미확인). 앞서 회사는 확정된 사항이 없다고 밝힌 바 있어 투자 확정 여부는 불확실."
   },
   {
-   "title": "SK하이닉스 자사주 매입 끝이 아니다…“10조 추가 매입 기대”",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQNDNXZXlXdVRVVlFOVXU2M1lDd1dINFVIZTB4QmxBUXJpaXN1YkdjbVZQVzBZdGpvTG94YWZueGZvQ2VDTzVYTFEwTG44TVlqV1lvNldCNkNROGtSb2pYejhfZ3ZsTC1LNWdUWWNvNG1OM1pzOHNSSTQ4c1NINi0wTg?oc=5",
-   "source": "이데일리",
-   "date": "2026-12-16",
-   "datetime": "2026-12-16 09:23 KST",
-   "signal": {
-    "cls": "up",
-    "label": "호재",
-    "emoji": "🟢"
-   },
-   "summary": "SK하이닉스 자사주 매입이 끝이 아니며 10조원 추가 매입 기대가 있다는 이데일리 보도(제목 기준, 원문 미확인). 확정된 계획이 아니라 기대로 보이며 자사주 종료 이후 수급 공백 우려를 덜 수 있다는 해석."
-  },
-  {
    "title": "SK하이닉스 \"메모리도 고객 맞춤형\"…HBM 넘어 D램 전반으로 확장",
    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFAyVS10ZVQ1ZDlOSHNpVW1YRHRPWE5BX1Y4Q0s1NnI3SVdTMkV1OWlOZTNMNGJFc3RoLWtRX0JSNTJSOUhvWGo3Zm5BMllRd0NqX1cxZUI3Zkg4NkNO?oc=5",
    "source": "뉴스핌",
@@ -67,71 +125,6 @@
     "emoji": "⚪"
    },
    "summary": "SK하이닉스가 HBM에 이어 D램 전반으로 고객 맞춤형 메모리 전략을 넓힌다는 내용(제목 기준, 원문 미확인). 용량·가격 경쟁에서 고객별 최적화로 무게를 옮기는 흐름."
-  },
-  {
-   "title": "반도체 호황에 법인세도 ’껑충’…삼성·SK하이닉스가 절반↑",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1pVW1jcFZaZm5rME5xWTVGRXRWa1Y4bWNZR2s4V1lkT0dYNGFNbTQ1VXFwM0pscGU0X0Z1WE5kMzlhdXNWRUVwZ3g2dFU4MUNrNU5MQWl3ZnVpb1pJNG9jVDBJN0pmUnc?oc=5",
-   "source": "연합뉴스TV",
-   "date": "2026-12-16",
-   "datetime": "2026-12-16 08:00 KST",
-   "signal": {
-    "cls": "flat",
-    "label": "중립",
-    "emoji": "⚪"
-   },
-   "summary": "반도체 호황으로 법인세수가 크게 늘었고 삼성전자·SK하이닉스가 증가분의 절반 이상을 차지했다는 보도(제목 기준, 원문 미확인). 주가와 직접 관련은 작고 실적 규모를 보여주는 소식."
-  },
-  {
-   "title": "(특별기고) 용인SK하이닉스의 방류는 왜 무방류시스템이어야 하는가?(1)",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5xaWFpeFhaZXZhSFNRMVB3amFUODFlUDgwV3FZZXFSMWc5T0F6LTM2R1h1bG8ybjctaXZUeGY3UC1uZ2JMajVwbGNPajlMbTl6dmVaUXN3R1FGZU1mR1VmTHRtV2tnZDMxMWx5Xw?oc=5",
-   "source": "시사안성",
-   "date": "2026-12-16",
-   "datetime": "2026-12-16 07:17 KST",
-   "signal": {
-    "cls": "flat",
-    "label": "중립",
-    "emoji": "⚪"
-   },
-   "summary": "용인 SK하이닉스 단지의 방류와 무방류시스템에 관한 시사안성 특별기고(제목 기준). 지역 환경 이슈 관련 의견 기고로 실적·주가와 직접 관련은 작음."
-  },
-  {
-   "title": "용인 SK하이닉스 바로 앞 '라온프라이빗 파크원' 오늘 1순위…84㎡ 5.55억원",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBaakU0bXFaRnIyUWRleGduT3dDOXlCM1ZGcHVjRjhia0ZUT245UHZVZURURjRCSW5ZaXo0TWpUT0Z3UVFiVDl5b1V1U0FCb2NyaUF1TXAzSDhRY25SVEhVMXIzVVRGbWdoODRqUVVJUlF4MGPSAXdBVV95cUxObXg5b0RGako2UTFGdnpLNXdmT2k0NjI0dWpyNW91SzdRd1NZdXkwVUtNNS1XZTh0dkNKSmV3a2tuSElzSDhWY1VQcXo0NHljUHNrTUUzWWVXNEp6MVVyMURmVHVJWi1oMFBhd0lTelhRbzVkMTdQQQ?oc=5",
-   "source": "스트레이트뉴스",
-   "date": "2026-12-16",
-   "datetime": "2026-12-16 00:54 KST",
-   "signal": {
-    "cls": "flat",
-    "label": "중립",
-    "emoji": "⚪"
-   },
-   "summary": "용인 SK하이닉스 단지 인근 아파트 분양 1순위 청약 소식(제목 기준). 회사 실적·주가와 직접 관련이 없는 부동산 기사."
-  },
-  {
-   "title": "용인 SK하이닉스 반도체 건설 현장 정전, 11시간 만에 복구",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNTm5tRXZSLThJU0dSQXNiWWxnZGFwR3NudXdTeUlBREFTd0UyZW40dUxIRmlZbzg5UGs5cVdLUjZwaFFCMU1YdHpUbm9UQ1FsN0xEdk1DSF9oNWRiaW9SUlp4MDE4NzNQanhSWFhmSTFIblNkYU1CT3ZsMXZHNXZNM1RHR082SjhEN0HSAZ4BQVVfeXFMT2xQYy12cUVQOHRIdC1ZYzB5VTJwTERwM1VjRzM2VG1ORjNIaFppN3l0U1pabVBtVkJ2aXJwNnd5TkduX3R3eDhtcUJ2dHI3WTg3VGFrbHdhdmhZY1lQM0Y0UE1pRmc0SUNUZUJWS1lCdWkzYWM5Q2VZdDNBN3l5X1VsWWhUTDhHTXdJV3NLaVhFWFhJMWNuSF9FWTVjY2c?oc=5",
-   "source": "Chosunbiz",
-   "date": "2026-12-15",
-   "datetime": "2026-12-15 23:51 KST",
-   "signal": {
-    "cls": "flat",
-    "label": "중립",
-    "emoji": "⚪"
-   },
-   "summary": "용인 SK하이닉스 반도체 건설 현장의 정전이 11시간 만에 복구됐다는 조선비즈 기사(12/15 23:51, 제목 기준, 공사 영향·피해 규모는 원문 미확인)."
-  },
-  {
-   "title": "SK하이닉스 일본에 반도체 공장 짓나…“확정된 사항 없어”",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9VTWJuS2tsaVdYaVZsZi1yQWcyY21Jd1pHWUU0azlMVHBabmNTX3RnU3RJMDVvS2hvY21FNC1oNFB2LXZUZV8tT0pKOXhWUDc1di13a1FVaWYxZ9IBX0FVX3lxTE1Pb0Rob3FjUEQwRHFtYy02SzVhbnBWUHE2MzdKaVRfcHFTbkluYUxkNDNxUnlyUTJ5bVZoMWVnRFNUbVBwYlNyU1VGNVR3bldJLXlWaU9XYkwxMDRIVUNN?oc=5",
-   "source": "경향신문",
-   "date": "2026-12-15",
-   "datetime": "2026-12-15 20:28 KST",
-   "signal": {
-    "cls": "flat",
-    "label": "중립",
-    "emoji": "⚪"
-   },
-   "summary": "SK하이닉스 일본 반도체 공장 건설 보도에 대해 ‘확정된 사항 없다’는 입장이 나왔다는 경향신문 기사(12/15 20:28, 제목 기준, 입장 주체와 세부 내용은 원문 미확인)."
   }
  ]
 }
