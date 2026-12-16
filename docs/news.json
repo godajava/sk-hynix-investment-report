@@ -1,8 +1,32 @@
 {
- "fetchedAt": "2026-12-16 09:07 KST",
+ "fetchedAt": "2026-12-16 11:54 KST",
  "query": "SK하이닉스 when:7d",
  "source": "Google News RSS",
  "items": [
+  {
+   "title": "SK하이닉스, 일본 후공정 검토설…2027년 발표 앞두고 ‘정부 협의’ 관건",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQdFVDSUY2a1k5dDdFR2Zpcjloc0ZDbDVMT1IxN3hlSHZrT2U3eC1hV3VOdnNEMUJlMGxVY0FZVTFHRFdEclVjSDVGc0wydlg4ZVhlMHdqc0ZQUEJTcVhzWmZ1RXI1MnlmcmFNRnlZVkExYjBYc2xTOWR5S2x0d24tVw?oc=5",
+   "source": "글로벌이코노믹",
+   "date": "2026-12-16",
+   "datetime": "2026-12-16 10:03 KST",
+   "signal": {
+    "cls": "flat",
+    "label": "중립",
+    "emoji": "⚪"
+   }
+  },
+  {
+   "title": "SK하이닉스 \"메모리도 고객 맞춤형\"…HBM 넘어 D램 전반으로 확장",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFAyVS10ZVQ1ZDlOSHNpVW1YRHRPWE5BX1Y4Q0s1NnI3SVdTMkV1OWlOZTNMNGJFc3RoLWtRX0JSNTJSOUhvWGo3Zm5BMllRd0NqX1cxZUI3Zkg4NkNO?oc=5",
+   "source": "뉴스핌",
+   "date": "2026-12-16",
+   "datetime": "2026-12-16 09:07 KST",
+   "signal": {
+    "cls": "flat",
+    "label": "중립",
+    "emoji": "⚪"
+   }
+  },
   {
    "title": "BNK證 “SK스퀘어, SK하이닉스 배당 확대 수혜…내년 주주환원 대폭 늘 것”",
    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOUDFZQ3F2ZUpwVXgtMy1Nb2hvNTNaem1hLTFMV3lzNE5wNXE1M201V2dTU3FsWkpDUlI2amotaHQ0QUxMWVVIc3RYWG0ycjBWTHN0S3JTckQ3d2ZMb3Z3Sld2RV9Hb0hHWUN4YU53NFJmbmRiYXp4c2U3ME4tSXQxUFZJMV9pcFcy0gGcAUFVX3lxTFBRX29PLV9OX3R5N3dYQmNFWTNaU3Z3NXBHN0RYUVRKTEV2Wm51U2ZheTB1ZEdvZXZxZm1TS1NZckZrOGNvNjZTdEtZd3MybkZXcXFjR2xlU1BCcDZ4MWU5eHhqUjk1SUlaVFQ4Yks0ZmpFQnFUUlNKTlhqbWRkV0xVT3E2S3lheWliTEIxRzdXb2FCdkpwR3JiMnZ0Uw?oc=5",
@@ -17,30 +41,28 @@
    "summary": "BNK증권이 SK스퀘어가 SK하이닉스 배당 확대의 수혜를 입어 내년 주주환원을 대폭 늘릴 것이라고 전망했다는 조선비즈 기사(12/16 08:49, 제목 기준, SK하이닉스 직접 판정 요인 아님; 신호등 🟢은 키워드 분류)."
   },
   {
-   "title": "D램값 2028년 하락 전환 전망…삼성·SK하이닉스 낙관론과 배치",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNa0FOLVdIblNCTE85TjhnNi1GUFU5bFMwUTk4ekdPdDU0TFBSY1JtNF9ZYnNMcEZwNWFzTnRheElTemN3M3V0c1dPQ1JRUTV3dnY0ZEZkNW5EckNtRUswQ3pYU2doWVNZUXU5YVNJYTVvaWlXNmVIcU9xX09ZSVY3b1dn?oc=5",
-   "source": "글로벌이코노믹",
+   "title": "반도체 호황에 법인세도 ’껑충’…삼성·SK하이닉스가 절반↑",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1pVW1jcFZaZm5rME5xWTVGRXRWa1Y4bWNZR2s4V1lkT0dYNGFNbTQ1VXFwM0pscGU0X0Z1WE5kMzlhdXNWRUVwZ3g2dFU4MUNrNU5MQWl3ZnVpb1pJNG9jVDBJN0pmUnc?oc=5",
+   "source": "연합뉴스TV",
    "date": "2026-12-16",
-   "datetime": "2026-12-16 02:00 KST",
+   "datetime": "2026-12-16 08:00 KST",
    "signal": {
     "cls": "flat",
     "label": "중립",
     "emoji": "⚪"
-   },
-   "summary": "D램 가격이 2028년 하락으로 돌아선다는 전망이 삼성전자·SK하이닉스의 낙관론과 배치된다는 글로벌이코노믹 기사(12/16 02:00, 제목 기준, TrendForce 11/27 전망(2028년 하락 가능)과 같은 맥락으로 보이나 원문 미확인)."
+   }
   },
   {
-   "title": "“SK하이닉스, 日 미야기현에 반도체 후공정 공장 건설 추진”",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9oc0E0eUppNDY4aEo3T2c3ajdpWEZvUkk4RU9SVHdFNXhteVFyMHE2UW5OUC1UdjFsV29aOVdJZF9UbVNVQ1V4cDctNllrR2hlc1A1UF8yMzJfakJJMWpEb2xsdVhzMDZyaTFmclNSbGNwOGlNamfSAWZBVV95cUxPcnVNV1lGWklPeEM5cGpVdHc1YWx2b3NFQ3BnZWtueUJieWRCai1KbHZIOUN3X1p2MzhvbGVWX2o4d0JnLU5zbU93M0ZXV2Fmcm52dkE4dG92WF9kX1hYUldscFZ6SWc?oc=5",
-   "source": "동아일보",
+   "title": "용인 SK하이닉스 바로 앞 '라온프라이빗 파크원' 오늘 1순위…84㎡ 5.55억원",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBaakU0bXFaRnIyUWRleGduT3dDOXlCM1ZGcHVjRjhia0ZUT245UHZVZURURjRCSW5ZaXo0TWpUT0Z3UVFiVDl5b1V1U0FCb2NyaUF1TXAzSDhRY25SVEhVMXIzVVRGbWdoODRqUVVJUlF4MGPSAXdBVV95cUxObXg5b0RGako2UTFGdnpLNXdmT2k0NjI0dWpyNW91SzdRd1NZdXkwVUtNNS1XZTh0dkNKSmV3a2tuSElzSDhWY1VQcXo0NHljUHNrTUUzWWVXNEp6MVVyMURmVHVJWi1oMFBhd0lTelhRbzVkMTdQQQ?oc=5",
+   "source": "스트레이트뉴스",
    "date": "2026-12-16",
-   "datetime": "2026-12-16 00:30 KST",
+   "datetime": "2026-12-16 00:54 KST",
    "signal": {
     "cls": "flat",
     "label": "중립",
     "emoji": "⚪"
-   },
-   "summary": "SK하이닉스가 일본 미야기현에 후공정 공장 건설을 추진한다는 동아일보 기사(12/16 00:30, 제목 기준, 경향신문의 ‘확정된 사항 없어’ 보도와 함께 보면 확정 전 단계로 보이며 원문 미확인)."
+   }
   },
   {
    "title": "용인 SK하이닉스 반도체 건설 현장 정전, 11시간 만에 복구",
@@ -106,32 +128,6 @@
     "emoji": "⚪"
    },
    "summary": "삼성전자가 한때 시가총액 1천조원 아래로 떨어지고 SK하이닉스도 수급 공백 우려가 커졌다는 글로벌이코노믹 기사(12/15 18:07, 제목 기준, 12/15 장중 낙폭 시점)."
-  },
-  {
-   "title": "SK하이닉스 \"AI시대 메모리 경쟁, 용량·가격서 고객맞춤으로\"",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE14VnFJRzZhZkpjWTFoT3k5TlZWZ2ZzMFVFT2taalJxZ1NkV1ZCTDFMZWZET1pVdG5GTGVTVzdrRWxya0t0RHduTXowbEhQT1NvaGNSblJ1UGtwNUHSAWBBVV95cUxONFNXUXd5Q2lsZ19YOFE0S1djbEw5Y205ZTFTenhqMTdwTDNQdFJHQk9vYnV3emM0YmJ4Tm1kZFFicmgyYXFqZU1qWjdzUGdEM0dtcmxlcnN6MGtNbS14ZWM?oc=5",
-   "source": "연합뉴스",
-   "date": "2026-12-15",
-   "datetime": "2026-12-15 17:40 KST",
-   "signal": {
-    "cls": "flat",
-    "label": "중립",
-    "emoji": "⚪"
-   },
-   "summary": "SK하이닉스가 AI 시대 메모리 경쟁이 용량·가격에서 고객 맞춤으로 옮겨간다고 밝혔다는 연합뉴스 기사(12/15 17:40, 제목 기준, 회사 발표 내용 원문 미확인)."
-  },
-  {
-   "title": "AI 학습·추론에 맞춰 회로 설계…SK하이닉스, ‘통합 AI 메모리 플랫폼’ 비전 제시",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE15YVZ2ckFYeHJKRnE4T3htUDFlYXVJVV9XUzZYX3BmZXltc25Ka3VneGNOdjVBaVVETW1FRWZiUDVFYnZVNEVfQm1XZllZOFJlVFRKVGFzZ05Lazd2SW8zY1plQUZEdmlGTEdhUWM1ODVlcjQ?oc=5",
-   "source": "대한경제",
-   "date": "2026-12-15",
-   "datetime": "2026-12-15 17:18 KST",
-   "signal": {
-    "cls": "flat",
-    "label": "중립",
-    "emoji": "⚪"
-   },
-   "summary": "AI 학습·추론에 맞춰 회로를 설계하는 ‘통합 AI 메모리 플랫폼’ 비전을 SK하이닉스가 제시했다는 대한경제 기사(12/15 17:18, 제목 기준, 원문 미확인)."
   }
  ]
 }
