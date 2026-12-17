@@ -1,8 +1,92 @@
 {
- "fetchedAt": "2026-12-17 09:02 KST",
+ "fetchedAt": "2026-12-17 15:53 KST",
  "query": "SK하이닉스 when:7d",
  "source": "Google News RSS",
  "items": [
+  {
+   "title": "AI 서비스마다 최적 메모리 다르다 … SK하이닉스, 차세대 HBM 설계 플랫폼 공개",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9fUWhQUWk2cTUxaFIyY3RGZHdBZVRtRGZTd2lCNFZrXzdxOHA3MVNOZzBCRklBZTI2N0lDdlNWOWt3SzdtNkNDVXB6ZFduZ0ZlZk9JLTFCdjFlTWtCZ3dhcldpOGJiN1Z1RzNiNDhqN3MwR1VNb1A3UWZFONIBgAFBVV95cUxNUERIWGRsRGVXVzlBenB6LUhiMHFCWWZ4WGZjRTVFNTNVUTR0X1BUc2g1T01YRlJhREdYc2tfaF8wRFN3X2xCMk1yU0V6VHM2WkZxNHUyNDcwR2VlRkdPUHpzT3QyNUxfWnlXQTg0MlF3S054VHBsNjRVaEpud09nVA?oc=5",
+   "source": "뉴데일리 경제",
+   "date": "2026-12-17",
+   "datetime": "2026-12-17 15:29 KST",
+   "signal": {
+    "cls": "flat",
+    "label": "중립",
+    "emoji": "⚪"
+   }
+  },
+  {
+   "title": "하이닉스 덕에 사상 최대인데…SK㈜, 간판값 계약 1년으로 줄인 속내는",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNVUdGcGdFcjlLZ0ZpaVZOOU5VeEV3bUw5V25RdVZTYW1XQmJZZTY3X0RPNnR2SVpOdTRRaUNxRWV3M3hYRnBHN0c5enRiSGl1TEI4SHBxREV0MURfRE9MYnNGRU1lSzhNSGt2N181ZFZKZldfTkxfZDQ0QVo4N2pTcHJ5UQ?oc=5",
+   "source": "인베스트조선",
+   "date": "2026-12-17",
+   "datetime": "2026-12-17 14:42 KST",
+   "signal": {
+    "cls": "up",
+    "label": "호재",
+    "emoji": "🟢"
+   }
+  },
+  {
+   "title": "SK하이닉스, \"탄소는 비용 아닌 자산\"…기업 경영 패러다임 전환",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBSMFR1cmJoNU1tZU9qeW4wV2xVR0FXdmUwbDN0c0lQalE4dTIyTEx6LThObHgtNlVBWGNyOVdmMUZJY1lTekFRbzZMME1VLV81ZVRjZDZTNHNGdktYVWlKM2pLS04xc1VkU2tNSw?oc=5",
+   "source": "ESG경제",
+   "date": "2026-12-17",
+   "datetime": "2026-12-17 14:27 KST",
+   "signal": {
+    "cls": "flat",
+    "label": "중립",
+    "emoji": "⚪"
+   }
+  },
+  {
+   "title": "반도체 호황 정점론 속 삼성전자•SK하이닉스•TSMC, 해외 투자 확대 왜",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBGbmVSaV9PT2tYNnpaYXFScGVhTnNDSTJqSzZqT1paZjNjQVQtSmlVTUt0NGdRMHVtRU03ZVRZM2tCTDNDdF9PNURsX2FDM0pHeHFtRU9aYnhjZw?oc=5",
+   "source": "브릿지경제",
+   "date": "2026-12-17",
+   "datetime": "2026-12-17 14:13 KST",
+   "signal": {
+    "cls": "up",
+    "label": "호재",
+    "emoji": "🟢"
+   }
+  },
+  {
+   "title": "삼성전자·SK하이닉스 2조5000억 팔고 반도체 ETF 담은 외국인…왜?",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5QRVVJWFlWUE5SZkM0WmNoRDRsOEZuWjhmY2xCVmNodHI1bGVvVlBhOGpTUml3b2otT2NtMnFHRXQwUDl6M2RNMzdqYmRLVzB2VlR0cGtVaVRKdk1wSklPdUZheVM?oc=5",
+   "source": "용인신문",
+   "date": "2026-12-17",
+   "datetime": "2026-12-17 10:25 KST",
+   "signal": {
+    "cls": "flat",
+    "label": "중립",
+    "emoji": "⚪"
+   }
+  },
+  {
+   "title": "삼성전자 3%·SK하이닉스 4%대 강세…美 반도체 훈풍에 동반 반등",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1OaG1jMWRuTmktSF90bWEwYjA4VExzYzZUZEo3UTQ5QnpxcFRiVFlhbl9ZWURTcEtiT0JCQ1psT3ktYzZoLWFvSEwxSzdZcU44?oc=5",
+   "source": "블루밍비트",
+   "date": "2026-12-17",
+   "datetime": "2026-12-17 09:26 KST",
+   "signal": {
+    "cls": "up",
+    "label": "호재",
+    "emoji": "🟢"
+   }
+  },
+  {
+   "title": "코스피, 2%대 상승해 5100선…SK하이닉스 4%↑",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5vekhsZkdzbEphbmVRU3NJaFkwQmo5M0RodENhd2JIcGZFSURzYzIwUzBsalJaWXFMVGI2V0VHYkM1Z2JxWlpWSFdHaFVfSGlDRHo5Q3dNZGNyQQ?oc=5",
+   "source": "한국경제",
+   "date": "2026-12-17",
+   "datetime": "2026-12-17 09:11 KST",
+   "signal": {
+    "cls": "up",
+    "label": "호재",
+    "emoji": "🟢"
+   }
+  },
   {
    "title": "마이크론 PER 4.5배·SK하이닉스 3.4배…저평가 주장에 매수 적기론 부상",
    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOZjNvT2lNa1pfa2tzazJuU1o5NnFwZEZXSW5vTThGU2Y1ZFl6U2Q0WGs3cW1PM2laWE1VOTY1WkpDU0hhanptOXVxcU5WbDJzOUNkQjlPTEYxenpRQlFJR3dtMkplX2NpbmE2SkJlMnd5YkpSbTQ3SW1Jb0xwTXR5My13?oc=5",
@@ -17,6 +101,18 @@
    "summary": "마이크론 PER 4.5배·SK하이닉스 3.4배로 저평가라며 매수 적기론이 부상했다는 글로벌이코노믹 기사(12/17 07:19, 제목 기준·원문 미확인, PER 수치는 기사 주장이며 직접 검증 안 함; 신호등 🟢은 키워드 분류)."
   },
   {
+   "title": "美 나스닥 1%대 상승 출발…SK하이닉스 20조 자사주 매입 종료에 수급 촉각",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBYVUg5TE9KZDRrR2hHR3ZDNUYwWkN5Y2Fubmpwcm5GWUNNUDFuQjQxVTRVWnI5NUNHWlVpRjVub2pEM2hkNDVTN1I5REpKeUJvTXhTS2FtZGJlSndxQlVrdUlpdWVPc2Rs?oc=5",
+   "source": "녹색경제신문",
+   "date": "2026-12-16",
+   "datetime": "2026-12-16 23:57 KST",
+   "signal": {
+    "cls": "up",
+    "label": "호재",
+    "emoji": "🟢"
+   }
+  },
+  {
    "title": "SK하이닉스가 잘나가니 '돈방석'…다시 '황제주' 노리는 종목 [분석+]",
    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5ZUzltckFzckJ5RFY1UERieHVNeDIyNjE1elpNV3A3Q1BSTms2cVRyTGxsNzExWXVJbDR1eEVjRHBOMHp0WS1MQUYzQjFwdHpLcFJGVzNuYTRDUQ?oc=5",
    "source": "한국경제",
@@ -28,110 +124,6 @@
     "emoji": "⚪"
    },
    "summary": "SK하이닉스가 최근 시총·주가 상승으로 이른바 ‘황제주’(주가 100만원 이상) 후보로 거론되는 종목 분석이라는 한국경제 기사(12/16 20:00, 제목 기준·원문 미확인, 본문 내용 확인 불가)."
-  },
-  {
-   "title": "[미리보는 CES2027]① SK하이닉스, HBM4E로 시장 주도권 노림수…핵심 관건은?",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE13MWMwTklEYWloYUtZVTFnUno5NC01UHc1VXJDTGV6UjlLWEo1WEZlRzVydjd3NFlyQ0Y0ZzYwR3k1dFlTQjRrVUN2dFJORzRZV0hPbmtRQlJmenFDT0ZxR2pRaVdpOWgydGRhXzBlblM0dw?oc=5",
-   "source": "한양경제",
-   "date": "2026-12-16",
-   "datetime": "2026-12-16 18:14 KST",
-   "signal": {
-    "cls": "flat",
-    "label": "중립",
-    "emoji": "⚪"
-   },
-   "summary": "CES2027을 앞두고 SK하이닉스가 HBM4E로 시장 주도권을 노린다는 한양경제 기획 기사(12/16, 제목 기준·원문 미확인, 핵심 관건 내용은 확인 불가)."
-  },
-  {
-   "title": "삼성전자 “4F² D램 상용화 열어둬”···SK하이닉스·마이크론과 다른 길",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5FamRxajFfcXlBRGZDYWs2ZjdfcTRCT0Y0Nm4tT21WOXZMNFR5MFI4NDk3RFEwcHg4cTVxaDdhdnUtall0Q3Y1Q0puMzIwby1kNHNYVHRnbGFrcDAtN1V2eHp2SVN3OUF1SWNtRk15MzdLZ9IBdkFVX3lxTE1JZmRNdGl3M0ttQkl1dGpWNE9penRmbWdqYUhxbFR5RzZBdm1LZGlxaDNuSmRKOTlMUy04TUFtMGVvUjkxOThUTWxlRGkwRXpfTENuMV95enRFaWpRQ2RGSzc0WW1YN2RRMmtYTXhUX3JRZEtsdEE?oc=5",
-   "source": "시사저널e",
-   "date": "2026-12-16",
-   "datetime": "2026-12-16 17:12 KST",
-   "signal": {
-    "cls": "flat",
-    "label": "중립",
-    "emoji": "⚪"
-   },
-   "summary": "삼성전자가 4F² D램 상용화를 열어두고 있으며 SK하이닉스·마이크론과 다른 길을 간다는 시사저널e 기사(12/16, 제목 기준·원문 미확인)."
-  },
-  {
-   "title": "SK하이닉스 인근 이천 대흥리에 658가구…내년 분양",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE00SGU2ZVUxakJoMEgxZDh3dV9vWThPR21OTkNmTktUdE5Ta3BJcFY3bUg5VWhqMUtZRUN4Q0NmOWs4aUxNNHJfcGNsVEdUaDBqZkRVRlBoZG1yZw?oc=5",
-   "source": "한국경제",
-   "date": "2026-12-16",
-   "datetime": "2026-12-16 16:41 KST",
-   "signal": {
-    "cls": "flat",
-    "label": "중립",
-    "emoji": "⚪"
-   },
-   "summary": "SK하이닉스 인근 이천 대흥리에 658가구가 내년 분양된다는 한국경제 기사(12/16, 제목 기준·부동산 소식으로 직접 판정 요인 아님)."
-  },
-  {
-   "title": "코스피 받치던 ‘큰손’ SK하이닉스 오늘 퇴장하나…연말 수급 공백 우려도",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOeWpWOThCWEZzT0RVcjRqY2M5SnVZaXRwZEdxQnRnS1BzMXFUekxmNkdfcVJTSWhTZmp0UGdNMkxUeEM0NkNHOTBVZE92U1J2ZG1mcWF4aU9qcTEyZmxIQWs3alhlbHBBTXhpQUo2SFBjYmExZE1ZSDFNeEdGZ0tIYVFUZXN3QQ?oc=5",
-   "source": "대한경제",
-   "date": "2026-12-16",
-   "datetime": "2026-12-16 15:49 KST",
-   "signal": {
-    "cls": "down",
-    "label": "악재",
-    "emoji": "🔴"
-   },
-   "summary": "자사주 매입을 이어온 SK하이닉스가 매입 종료로 코스피 수급에서 빠질 수 있어 연말 수급 공백이 우려된다는 대한경제 기사(12/16 15:49, 제목 기준·원문 미확인; 이후 12/16 종가는 +1.82%)."
-  },
-  {
-   "title": "20조원 자사주 매입 끝이 보인다…SK하이닉스, 이제 수급의 시험대 - https://www.theconnectmoney.com/",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0zSm9qc1BfcnVnYzc3VmNrS2RZMGlXWEhCenQ1UUFjTVBkbm9SREtMREZzTEhScnpFNEdGeldIUlFSeGhGakVyby1KQ0R6eHRPRWMxYTRnSWN3d2NYWWVYMA?oc=5",
-   "source": "https://www.theconnectmoney.com/",
-   "date": "2026-12-16",
-   "datetime": "2026-12-16 15:16 KST",
-   "signal": {
-    "cls": "up",
-    "label": "호재",
-    "emoji": "🟢"
-   },
-   "summary": "SK하이닉스 20조원 자사주 매입이 끝이 보이며 이제 수급의 시험대에 오른다는 기사(12/16, 제목 기준·원문 미확인)."
-  },
-  {
-   "title": "대기업 법인세 71조원 '껑충'…SK하이닉스, 2년 연속 1위",
-   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9pSTRXZkNrNU1Wcmt0RkJScEZuT1ZoX3hHejlVUUF2SmpfdFZNWWVGdUJqbHZxQkkzVkxNUU11aW0tVXB1RkxNU0w3cw?oc=5",
-   "source": "아이뉴스24",
-   "date": "2026-12-16",
-   "datetime": "2026-12-16 15:11 KST",
-   "signal": {
-    "cls": "flat",
-    "label": "중립",
-    "emoji": "⚪"
-   },
-   "summary": "대기업 법인세가 71조원으로 늘었고 SK하이닉스가 2년 연속 1위라는 아이뉴스24 기사(12/16, 제목 기준·원문 미확인, 직접 판정 요인 아님)."
-  },
-  {
-   "title": "SK하이닉스, TSMC 주도 EUV 포토마스크 대형화 컨소시엄 합류",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBHY0xuS3QxMEtqSHgxekdPQ0pYdTB5ak1PcVJhcUNjdzdCUjBpTm1HbndMY29BQTFJYTBMRVBjVWY1d0xuT2pxOFAwSTZUU3BlSDkza1VoN2lIdExpRWJmOTRfTGRsdw?oc=5",
-   "source": "디일렉",
-   "date": "2026-12-16",
-   "datetime": "2026-12-16 13:57 KST",
-   "signal": {
-    "cls": "flat",
-    "label": "중립",
-    "emoji": "⚪"
-   },
-   "summary": "SK하이닉스가 TSMC 주도의 EUV 포토마스크 대형화 컨소시엄에 합류했다는 보도(제목 기준, 원문 미확인). 차세대 노광 공정 협력 참여를 뜻하나 주가·실적 영향은 판단하지 않음."
-  },
-  {
-   "title": "코스피, 상승 전환에 5천선 회복…SK하이닉스 2%대 상승",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE01SmxVeDRGS1VhT3dMVTFOdk8xRDRYWkI3cTMwQXVZY3ZKVDdzR3VlUk00cjZsSE1IaDRjWWFHN19jVUF0bVU5eml6SWFsdThINkctMjZURFFvLWZ6cUg4YVp0Mk1VcTB5VmpzR2FGQkQ?oc=5",
-   "source": "연합인포맥스",
-   "date": "2026-12-16",
-   "datetime": "2026-12-16 13:28 KST",
-   "signal": {
-    "cls": "up",
-    "label": "호재",
-    "emoji": "🟢"
-   },
-   "summary": "코스피가 상승 전환해 5,000선을 회복하고 SK하이닉스가 2%대 상승했다는 연합인포맥스 장중 기사(12/16 13:28, 제목 기준·원문 미확인; 종가는 +1.82%)."
   }
  ]
 }
