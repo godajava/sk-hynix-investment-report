@@ -1,14 +1,38 @@
 {
- "fetchedAt": "2026-12-17 02:55 KST",
+ "fetchedAt": "2026-12-17 09:02 KST",
  "query": "SK하이닉스 when:7d",
  "source": "Google News RSS",
  "items": [
+  {
+   "title": "마이크론 PER 4.5배·SK하이닉스 3.4배…저평가 주장에 매수 적기론 부상",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOZjNvT2lNa1pfa2tzazJuU1o5NnFwZEZXSW5vTThGU2Y1ZFl6U2Q0WGs3cW1PM2laWE1VOTY1WkpDU0hhanptOXVxcU5WbDJzOUNkQjlPTEYxenpRQlFJR3dtMkplX2NpbmE2SkJlMnd5YkpSbTQ3SW1Jb0xwTXR5My13?oc=5",
+   "source": "글로벌이코노믹",
+   "date": "2026-12-17",
+   "datetime": "2026-12-17 07:19 KST",
+   "signal": {
+    "cls": "up",
+    "label": "호재",
+    "emoji": "🟢"
+   }
+  },
   {
    "title": "SK하이닉스가 잘나가니 '돈방석'…다시 '황제주' 노리는 종목 [분석+]",
    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5ZUzltckFzckJ5RFY1UERieHVNeDIyNjE1elpNV3A3Q1BSTms2cVRyTGxsNzExWXVJbDR1eEVjRHBOMHp0WS1MQUYzQjFwdHpLcFJGVzNuYTRDUQ?oc=5",
    "source": "한국경제",
    "date": "2026-12-16",
    "datetime": "2026-12-16 20:00 KST",
+   "signal": {
+    "cls": "flat",
+    "label": "중립",
+    "emoji": "⚪"
+   }
+  },
+  {
+   "title": "[미리보는 CES2027]① SK하이닉스, HBM4E로 시장 주도권 노림수…핵심 관건은?",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE13MWMwTklEYWloYUtZVTFnUno5NC01UHc1VXJDTGV6UjlLWEo1WEZlRzVydjd3NFlyQ0Y0ZzYwR3k1dFlTQjRrVUN2dFJORzRZV0hPbmtRQlJmenFDT0ZxR2pRaVdpOWgydGRhXzBlblM0dw?oc=5",
+   "source": "한양경제",
+   "date": "2026-12-16",
+   "datetime": "2026-12-16 18:14 KST",
    "signal": {
     "cls": "flat",
     "label": "중립",
@@ -41,7 +65,7 @@
   },
   {
    "title": "코스피 받치던 ‘큰손’ SK하이닉스 오늘 퇴장하나…연말 수급 공백 우려도",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPN3RuRkdTUEdqVnV5SHVsbEpVdEl1NGpQeW1NaXRPMzRQaFhuckFkX1U2U0JUTElRa0RFRU5LNG9vSUU3MnJmMFY5cWswMVZTRkY3a3AzdmUzTkk2eEtpR3NNVUYxNE4wYWJpd0VEWnl2SjF3eDQ1elFOQmotNkE4SWVqTEM?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOeWpWOThCWEZzT0RVcjRqY2M5SnVZaXRwZEdxQnRnS1BzMXFUekxmNkdfcVJTSWhTZmp0UGdNMkxUeEM0NkNHOTBVZE92U1J2ZG1mcWF4aU9qcTEyZmxIQWs3alhlbHBBTXhpQUo2SFBjYmExZE1ZSDFNeEdGZ0tIYVFUZXN3QQ?oc=5",
    "source": "대한경제",
    "date": "2026-12-16",
    "datetime": "2026-12-16 15:49 KST",
@@ -99,32 +123,6 @@
     "label": "호재",
     "emoji": "🟢"
    }
-  },
-  {
-   "title": "SK하이닉스, 일본 후공정 검토설…2027년 발표 앞두고 ‘정부 협의’ 관건",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQdFVDSUY2a1k5dDdFR2Zpcjloc0ZDbDVMT1IxN3hlSHZrT2U3eC1hV3VOdnNEMUJlMGxVY0FZVTFHRFdEclVjSDVGc0wydlg4ZVhlMHdqc0ZQUEJTcVhzWmZ1RXI1MnlmcmFNRnlZVkExYjBYc2xTOWR5S2x0d24tVw?oc=5",
-   "source": "글로벌이코노믹",
-   "date": "2026-12-16",
-   "datetime": "2026-12-16 10:03 KST",
-   "signal": {
-    "cls": "flat",
-    "label": "중립",
-    "emoji": "⚪"
-   },
-   "summary": "일본 내 후공정 공장 검토설이 보도됐고 2027년 발표를 앞두고 정부 협의가 관건이라는 내용(제목 기준, 원문 미확인). 앞서 회사는 확정된 사항이 없다고 밝힌 바 있어 투자 확정 여부는 불확실."
-  },
-  {
-   "title": "SK하이닉스 \"메모리도 고객 맞춤형\"…HBM 넘어 D램 전반으로 확장",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFAyVS10ZVQ1ZDlOSHNpVW1YRHRPWE5BX1Y4Q0s1NnI3SVdTMkV1OWlOZTNMNGJFc3RoLWtRX0JSNTJSOUhvWGo3Zm5BMllRd0NqX1cxZUI3Zkg4NkNO?oc=5",
-   "source": "뉴스핌",
-   "date": "2026-12-16",
-   "datetime": "2026-12-16 09:07 KST",
-   "signal": {
-    "cls": "flat",
-    "label": "중립",
-    "emoji": "⚪"
-   },
-   "summary": "SK하이닉스가 HBM에 이어 D램 전반으로 고객 맞춤형 메모리 전략을 넓힌다는 내용(제목 기준, 원문 미확인). 용량·가격 경쟁에서 고객별 최적화로 무게를 옮기는 흐름."
   }
  ]
 }
