@@ -1,137 +1,127 @@
 {
- "fetchedAt": "2026-12-18 15:53 KST",
+ "fetchedAt": "2026-12-18 22:47 KST",
  "query": "SK하이닉스 when:7d",
  "source": "Google News RSS",
  "items": [
   {
-   "title": "용인 반도체 방류수 갈등 풀었다…추미애 중재로 안성·SK하이닉스 상생협약",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBiM1lqOW4xTWFmU1JDNUoyaG9ZVDNiUmQxTEdvdVJDcXV6Q0pCT0lmaVZ0M0VlRTV0RUY2QmhqN2J2OTRBS0V3UlBOejNCUWhXTkkzdGVSNkIwcUtQMDlpc0t3NDFFQnJMLS1BcmdyLTk?oc=5",
-   "source": "인천일보",
+   "title": "SK하이닉스, 용인 반도체 방류수 고삼저수지 우회관로 설치",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1HVG9TWFg4RWg0cjhhWkpES0JRd2xHTmJmclg2VmtTcDczRjYtcmRJREhhOXlVMWJYVHE2bExON0FpSnl5bXJpVklzMkRpZTFZQWU3WEdGbENBU2hNc3VCVVM0aWd3MHhQa2ZOLW52MA?oc=5",
+   "source": "전남일보|진일보",
    "date": "2026-12-18",
-   "datetime": "2026-12-18 14:55 KST",
+   "datetime": "2026-12-18 18:26 KST",
    "signal": {
     "cls": "flat",
     "label": "중립",
     "emoji": "⚪"
-   },
-   "summary": "용인 반도체 클러스터 방류수 문제를 두고 안성시와 SK하이닉스가 추미애 의원 중재로 상생협약을 맺었다는 보도(제목 기준, 원문 미확인). 용인 클린룸 가동을 앞둔 입지 갈등 완화 소식으로 단기 실적·수급 영향은 판단하지 않음."
+   }
   },
   {
-   "title": "SK하이닉스, 기획예산처와 기후테크 기업 육성 맞손",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9QY2xsX1RMVEtIMDJlUy1sYms5RG8ycU5MOE0xTnlLVzM2ZkxtWTZ3OWd1MHl0cXpoSzh5VjdQWllheWJ5aVNHZ1RROVVrSHBaRjFGMU5PVllZV21n?oc=5",
-   "source": "뉴스핌",
+   "title": "SK하이닉스, 기획예산처와 탄소제거 산업 육성 MOU",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1zS2dvZWpONDVydWdwYzBOaklLZnVxM0lxOENXNWVrMXJScFRIYVhrZUFDZ2NNMWdIWTVTMmNaYmZQaU5YazBZQVRtaGc1VjNUQ3FnMTV6ck1mQXMwdWRURkRWZEtEQQ?oc=5",
+   "source": "디일렉",
    "date": "2026-12-18",
-   "datetime": "2026-12-18 14:09 KST",
+   "datetime": "2026-12-18 18:25 KST",
    "signal": {
     "cls": "flat",
     "label": "중립",
     "emoji": "⚪"
-   },
-   "summary": "SK하이닉스가 기획예산처와 기후테크 기업 육성 협약을 맺었다는 보도(제목 기준, 원문 미확인). 탄소제거 기술 초기 시장 조성 관련 소식으로 주가와의 직접 관련은 작음."
+   }
   },
   {
-   "title": "삼성전자, SK하이닉스에 뺏겼던 D램 1위 탈환",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNVlZxNW5MQk1MTVpXVnM1d1o0ZjdSV0N3dDE2Rm1sM21BUXYxOGxhNmRvYXlVa2t1NmNRMTFTR1JCUkxNY0Z3aUNTSkVGZFJuNzNGNWNPTWl0U2ZuMHhTVk9KaWJYcEIzSXVGRlhzbUwwOWdlWkhRZ1hWbWhocFVKTUwxNA?oc=5",
-   "source": "조선일보",
+   "title": "삼성전자, 글로벌 D램 1위 탈환 전망…SK하이닉스와 10%p 격차",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9FVUxXSG8tdGxPeW5NQ0xXZUhTcXRRclhndG1ubU9xeTVsTXAyYjY3RXdFM0VHTzFwRVdKa0xZQk1rU0FrSlpMT0hZVnBGbllNSzFyQWhpSDNKSml4WWRTeE16NGNqMmc?oc=5",
+   "source": "강원도민일보",
    "date": "2026-12-18",
-   "datetime": "2026-12-18 14:03 KST",
+   "datetime": "2026-12-18 18:09 KST",
    "signal": {
     "cls": "up",
     "label": "호재",
     "emoji": "🟢"
-   },
-   "summary": "삼성전자가 SK하이닉스에 내줬던 D램 1위를 탈환했다는 보도(제목 기준, 원문 미확인). 어느 기관·분기 기준인지 확인하지 못해 점유율 수치는 인용하지 않으며 경쟁 구도 관련 소식으로만 기록."
+   }
   },
   {
-   "title": "용인 첫 클린룸 앞두고…SK하이닉스, 방류수 ‘안성 고삼저수지 우회’ 추진",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE50RGlPMnY5dkhFbFc1MldwNmJaVy1vOVZFWkxqd200amMtNmZjWVJFV1FDXzcwNjdBUU1aeE1wNXpfeFU0c1hzaXZzZEhOeGhJXzc1REZFQTRnTExwcUd5V2kwZWJsekg1a2tvZXp0b181Z3gxS2fSAWZBVV95cUxOclI4MlMwZi05MjRISXdPcXFTVzg5ck5QRVhwbnJkRkc3V2RlWGN4MnRKZGFmSlczVi1RcU1WcmhPZ2xEMFVROGs5MmNCbVc5R2ktVTh0b3RIYnVPb0RWRE5hWFQtUVE?oc=5",
-   "source": "동아일보",
+   "title": "SK하이닉스, 용인 클러스터 방류수 주민 공동점검 추진",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5PdnhEblJUZmtGS2FUM3RyRmJXVUpBV2h5NGFVYlZIVlRGaVJ3Wks5bEwwNkhnZGxVMF9YSDh6dV9kWVJzOE5HMUxtYXEzUXJ2OFVhN3AtaFB5RHc2MEdpYjNJNWI?oc=5",
+   "source": "매일일보",
    "date": "2026-12-18",
-   "datetime": "2026-12-18 14:02 KST",
+   "datetime": "2026-12-18 17:27 KST",
    "signal": {
     "cls": "flat",
     "label": "중립",
     "emoji": "⚪"
-   },
-   "summary": "용인 첫 클린룸 가동을 앞두고 SK하이닉스가 방류수를 안성 고삼저수지를 우회해 내보내는 방안을 추진한다는 보도(제목 기준, 원문 미확인). 입지·환경 이슈 관련 소식."
+   }
   },
   {
-   "title": "SK하이닉스 ‘탄소제거 기술’ 선구매 나선다…최태원 EPC 첫 민관 실행",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE4wakU1RldMdm9JNDlCd2R5RFpjLUVhRVh0d3J1RzNSOXBCVlpwUk1pZ21jbWNFM0hkTXlfWk1kV09Qb0ZodVY0aFRyaFBjbzdlV2N6eXZJMnR0MHhBVnY3V2VTcw?oc=5",
-   "source": "에너지경제신문",
+   "title": "SK하이닉스, 탄소제거 성과 선구매 검토…기후테크 판로 지원",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBQNmRhYXhVNW54dnVxNXlvcEYzNzFGZ0NIWDlNSG1IbjlpX0Vmc0VsajF4bnF5Z19famhXV1l0aTgtS3VBdEl2NGtJV3lYNDlvWVZnbnpKSk1Sb183RjlVM3hubkw?oc=5",
+   "source": "매일일보",
    "date": "2026-12-18",
-   "datetime": "2026-12-18 13:42 KST",
+   "datetime": "2026-12-18 17:27 KST",
    "signal": {
     "cls": "flat",
     "label": "중립",
     "emoji": "⚪"
-   },
-   "summary": "SK하이닉스가 탄소제거 기술을 선구매하는 민관 실행 사업을 시작한다는 보도(제목 기준, 원문 미확인). ESG·탄소 관리 소식으로 단기 주가와는 직접 관련이 작음."
+   }
   },
   {
-   "title": "탄소 줄이기 전에 기술부터 산다…SK하이닉스·정부, 기후테크 초기 시장 연다",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1fZVhWNTE2ekpZOFFsYU0tZ3dxWE1XWFN2TGNPXzdLUkhMbldiaVhSNVpoZHR1T1lHcnRDV1NVZHhMMjVmSDE3UnRReVlSSzhIcXZXMVkwd3dqN2x3Z1cydk13VmlpR0YyRkdPVUIzc3IwTTA?oc=5",
-   "source": "대한경제",
-   "date": "2026-12-18",
-   "datetime": "2026-12-18 12:56 KST",
-   "signal": {
-    "cls": "flat",
-    "label": "중립",
-    "emoji": "⚪"
-   },
-   "summary": "SK하이닉스와 정부가 탄소제거 기술을 먼저 구매해 기후테크 초기 시장을 연다는 보도(제목 기준, 원문 미확인). 같은 협약을 다룬 기사로 주가 영향은 판단하지 않음."
-  },
-  {
-   "title": "기획처, SK하이닉스와 '탄소제거 산업 육성' 업무협약 체결",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1pZUN6d1VzTjZTdDgxV3IyOGRDUFRsWFZGQkd1NF9sTU9ybTZBMzNkdnV1aE5ZUFpTUlU5ampiQTEwLXB3NmpmWTdBUlVVSGdUYWlfU2JONHJpaW_SAWBBVV95cUxPS1FSR0ZNajBPZjBzczRCcUwyQlFJa3dxMlFPTC16WlJMQU9HRFRfUTZreXQtdlZLSmFnNzhZVjhVa2VlQ0p2TFVKMTRpSmZfT1JrM09PdzBfWXdORFNXUzk?oc=5",
-   "source": "연합뉴스",
-   "date": "2026-12-18",
-   "datetime": "2026-12-18 12:00 KST",
-   "signal": {
-    "cls": "flat",
-    "label": "중립",
-    "emoji": "⚪"
-   },
-   "summary": "기획처와 SK하이닉스가 탄소제거 산업 육성 업무협약을 체결했다는 연합뉴스 보도(제목 기준, 원문 미확인). ESG 협약 소식으로 실적·수급과 직접 관련은 작음."
-  },
-  {
-   "title": "“지금이 마지막 탈출 기회?”… 삼성전자·SK하이닉스 주가 30년간 못 돌아올 수도",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE82ckRXeVdzR2xDRTIta09KMEFiS1lKV2g0ekRCZGZ3UWxicnFOZ1hLaVl6a0ItcksxTV83bGV4a0ZMWHJxaDEyWENGSTVZQQ?oc=5",
+   "title": "경기도·SK하이닉스, 용인 방류수 '55개 항목' 배출기준 더 강화",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBsczBwUDc0QUE2SG12aVdoQlJEc2U4WldFNkFDNFlhRWdfbHltR3NaQURiR0hZQ0dUSjRPaVhaUXJTYXdEeFAtNjNvd2lBUQ?oc=5",
    "source": "전자신문",
    "date": "2026-12-18",
-   "datetime": "2026-12-18 10:50 KST",
+   "datetime": "2026-12-18 17:20 KST",
    "signal": {
     "cls": "flat",
     "label": "중립",
     "emoji": "⚪"
-   },
-   "summary": "삼성전자·SK하이닉스 주가가 30년간 못 돌아올 수도 있다며 지금이 마지막 탈출 기회냐고 묻는 전자신문 보도(제목 기준, 원문 미확인). 반도체 정점론 경계 시각으로 방향성 판단은 하지 않음."
+   }
   },
   {
-   "title": "제너셈, SK하이닉스와 80억원 공급계약",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE04VnB6eGlOYXpJQURpNjVjbVpyODhLN2VSUTlEOHpWZUVySmJ2TnNLSXRIM19tMkxFek45WFctak85WHo4UmpSLWQ4WjR0Sy1tZzNhTjhVS2djZ3V5?oc=5",
-   "source": "뉴스핌",
+   "title": "제너셈, SK하이닉스에 80억원 규모 후공정 장비 공급…내년 추가 수주 전망",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4tY21SQmpjSk5XcHhuRjNaaGZQVWw3Q0FZZExRZEYwR0ZCdVdxYjBIZXRVN05keV9mQXp5V3hrRUxDcDNIZEhXM1lTZ3haOHBoUmxnNmp4aGdIcnU5a2FhV0dQNTlZZw?oc=5",
+   "source": "디일렉",
    "date": "2026-12-18",
-   "datetime": "2026-12-18 09:33 KST",
-   "signal": {
-    "cls": "flat",
-    "label": "중립",
-    "emoji": "⚪"
-   },
-   "summary": "제너셈이 SK하이닉스와 80억원 규모 공급계약을 맺었다는 보도(제목 기준, 원문 미확인). SK하이닉스 협력사 수주 소식으로 SK하이닉스 실적에 미치는 영향은 판단하지 않음."
-  },
-  {
-   "title": "SK하이닉스, 20조 자사주 매입 끝…일 9천억 수급 공백 우려",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9fSW9TLTNfTnJBWUIxbnRpa3BiR3p4bnZoZHYwaDdaYm5KOVJqMlFwbXVUbFEyU1N2S3F5b3Y0NE1aWS03cVhrWHQ4U0hDMkQzR1E00gFYQVVfeXFMTUlJclB4bFJoQWY2dlFGLVJTZUJCcnRvMEk0dUh2a2YwaG8yN29DS0o4ck4zQ0FkaXk2NkFWNXZEQ2Vlc3l5RWtSZE5DWmxzR25CY3czU3hndg?oc=5",
-   "source": "SBS Biz",
-   "date": "2026-12-18",
-   "datetime": "2026-12-18 06:00 KST",
+   "datetime": "2026-12-18 16:51 KST",
    "signal": {
     "cls": "up",
     "label": "호재",
     "emoji": "🟢"
-   },
-   "summary": "SK하이닉스가 20조원 자사주 매입을 마치면서 하루 약 9천억원 수급 공백이 우려된다는 SBS Biz 보도(제목 기준, 원문 미확인). F5(외국인 수급) 판단은 5거래일 합계 기준을 유지."
+   }
+  },
+  {
+   "title": "마이크론 호실적에도 주춤…삼성전자 하락·SK하이닉스 강보합",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5mUVZUYVNSdHJoak5CNnpneEU4NDlMcXZYVkdMN0RJd3BnRzVjdm5JS3NaN3NkaUVFYTh5QzAtS2pRMTU4OWZMeUpjTVB3S2JaQ09wWW4zeXB0TEYtYUVxeFBYeEZsemE0bUptREJIbw?oc=5",
+   "source": "전남일보|진일보",
+   "date": "2026-12-18",
+   "datetime": "2026-12-18 16:03 KST",
+   "signal": {
+    "cls": "down",
+    "label": "악재",
+    "emoji": "🔴"
+   }
+  },
+  {
+   "title": "SK하이닉스, 정부와 용인 반도체 클러스터 상생협력 강화",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE15MlYzT3pWY2RWNDNZd2tUQWlNSVlfeXZienQ2Q093SWxkMzlqRzFpRnV0Sm9ESXhsUHptOGU3anQwVmpGbUFZMjl3dmZjclNOajJlZ2R0clpDcDZLREwtTHdIb04wdw?oc=5",
+   "source": "디일렉",
+   "date": "2026-12-18",
+   "datetime": "2026-12-18 16:00 KST",
+   "signal": {
+    "cls": "flat",
+    "label": "중립",
+    "emoji": "⚪"
+   }
+  },
+  {
+   "title": "SK하이닉스 방류수 관련 추가 협약 체결…고삼저수지 지킬 안전장치 마련",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1YU2FjaXR5c29mQVQ3SEU0ZnBBUWhhUVpJRkZJbVloUTllaXVfNno3ZnNvWkpzRDBGRzUwWWsyYkFkd1VFbFMteVluYjZBOGxpR0I1UnZ3TFlGUk9Fa0NHd1R3?oc=5",
+   "source": "경기신문",
+   "date": "2026-12-18",
+   "datetime": "2026-12-18 15:37 KST",
+   "signal": {
+    "cls": "flat",
+    "label": "중립",
+    "emoji": "⚪"
+   }
   }
  ]
 }
