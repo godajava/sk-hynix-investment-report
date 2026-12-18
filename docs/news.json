@@ -1,137 +1,127 @@
 {
- "fetchedAt": "2026-12-17 23:17 KST",
+ "fetchedAt": "2026-12-18 15:53 KST",
  "query": "SK하이닉스 when:7d",
  "source": "Google News RSS",
  "items": [
   {
-   "title": "곽노정 SK하이닉스 사장 “AI 투자 불확실성 커져…호실적에 안주 말아야”",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1uWW9CbGh4bkFLNm5jUUZMOUpCckRuS1ktVFYwNDJiY1hiX3hxV3N3eVQ0RnhLSVBnN0ItLVNvdUdKZmFrUS0tM3NOaE9VaFM2NElLNVoyWTlHMGlmRXk0aVJ6Rm8?oc=5",
-   "source": "매일일보",
-   "date": "2026-12-17",
-   "datetime": "2026-12-17 22:02 KST",
+   "title": "용인 반도체 방류수 갈등 풀었다…추미애 중재로 안성·SK하이닉스 상생협약",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBiM1lqOW4xTWFmU1JDNUoyaG9ZVDNiUmQxTEdvdVJDcXV6Q0pCT0lmaVZ0M0VlRTV0RUY2QmhqN2J2OTRBS0V3UlBOejNCUWhXTkkzdGVSNkIwcUtQMDlpc0t3NDFFQnJMLS1BcmdyLTk?oc=5",
+   "source": "인천일보",
+   "date": "2026-12-18",
+   "datetime": "2026-12-18 14:55 KST",
    "signal": {
     "cls": "flat",
     "label": "중립",
     "emoji": "⚪"
-   },
-   "summary": "곽노정 SK하이닉스 사장이 AI 투자 불확실성이 커지고 있다며 호실적에 안주하지 말아야 한다고 밝혔다는 보도(제목 기준, 원문 미확인). 사상 최대 실적 국면에서도 경계를 강조한 경영 메시지로 실적 전망 수치와는 직접 관련이 없음."
+   }
   },
   {
-   "title": "SK하이닉스, 20조원 규모 2차 자사주 매입 완료…추가 매입 주목",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBDTDgzamFDWUJNVEVqVUdRZXM2enZyTngteTBhYmNRU0ZZLXJNM2Z1OGpxQ3hNbUVoMU1LTEZCTGNURldJc2puSlZWLUhHV2hUdS14eEExXzVkM0VlWEZJSlRKMWQ?oc=5",
-   "source": "매일일보",
-   "date": "2026-12-17",
-   "datetime": "2026-12-17 21:43 KST",
+   "title": "SK하이닉스, 기획예산처와 기후테크 기업 육성 맞손",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9QY2xsX1RMVEtIMDJlUy1sYms5RG8ycU5MOE0xTnlLVzM2ZkxtWTZ3OWd1MHl0cXpoSzh5VjdQWllheWJ5aVNHZ1RROVVrSHBaRjFGMU5PVllZV21n?oc=5",
+   "source": "뉴스핌",
+   "date": "2026-12-18",
+   "datetime": "2026-12-18 14:09 KST",
+   "signal": {
+    "cls": "flat",
+    "label": "중립",
+    "emoji": "⚪"
+   }
+  },
+  {
+   "title": "삼성전자, SK하이닉스에 뺏겼던 D램 1위 탈환",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNVlZxNW5MQk1MTVpXVnM1d1o0ZjdSV0N3dDE2Rm1sM21BUXYxOGxhNmRvYXlVa2t1NmNRMTFTR1JCUkxNY0Z3aUNTSkVGZFJuNzNGNWNPTWl0U2ZuMHhTVk9KaWJYcEIzSXVGRlhzbUwwOWdlWkhRZ1hWbWhocFVKTUwxNA?oc=5",
+   "source": "조선일보",
+   "date": "2026-12-18",
+   "datetime": "2026-12-18 14:03 KST",
    "signal": {
     "cls": "up",
     "label": "호재",
     "emoji": "🟢"
-   },
-   "summary": "SK하이닉스가 20조원 규모 2차 자사주 매입을 마쳤고 추가 매입 여부가 주목된다는 보도(제목 기준, 원문 미확인). 추가 매입은 확정되지 않았으며 수급 공백 우려와 연결되는 재료로 F5는 5거래일 합계 기준을 유지."
+   }
   },
   {
-   "title": "곽노정 SK하이닉스 사장 \"성과에 자부심 갖되 겸손하자\"",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBnellHOHFSNVBhRkhtcnJzRDFyMWt3aHdnQzFQUENCM19MVmhJMWo3dy12cTdIOXlqNTdud1V2ZHktZTdhNmFNS1BsdlQwNFV0SjZIVnRXZVRWbXIwRWVIQzMwYnMzMllFZXY1WdIBckFVX3lxTE1YdWdPMEttMDlnOF9WbWFoYzY2XzdVRWc1ZENiOHRSWnllRWlDZkc3X0c0S2RLU3pwNW43OGxHSkEwWEtKbzFOMFF1ZDBHTUQxVkp3SGJLRjFlc3dOc3h1N29GSjhhQWdzMG4ySmZkTF9OQQ?oc=5",
-   "source": "머니투데이",
-   "date": "2026-12-17",
-   "datetime": "2026-12-17 19:15 KST",
-   "signal": {
-    "cls": "flat",
-    "label": "중립",
-    "emoji": "⚪"
-   },
-   "summary": "곽노정 사장이 성과에 자부심을 갖되 겸손하자고 당부했다는 보도(제목 기준, 원문 미확인). 연말 임직원 메시지 성격으로 실적·주가 영향은 판단하지 않음."
-  },
-  {
-   "title": "김경훈(연구위원), SK하이닉스 지분 1억1,770만원 ↑",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9aVmdLSUh1aGR2ZFc2OExvQlhmN0NDdlNtTHpZc3dhb09FNkNoVGRCS3lobzRJVkJSel9xVndZWnNtb2Rqck43MjllaFhSTktlT2NKc0ZyTFVFWi1uNDR2YTV2Y3o1M05nX0toTdIBb0FVX3lxTFA1a0RQVXN0Y1J2WTFISVNMV1NJWjFEX0NpSUtVbWk4ZDczYzlZOWdvazdZVDVab3FUVWkydFZ4bG5vREhCTEdHTDI2TzRKM1pVVzVJbUtxbXo2QlExZlhSOGctQmg1NXdnUVExMUhXdw?oc=5",
-   "source": "데일리인베스트",
-   "date": "2026-12-17",
-   "datetime": "2026-12-17 18:35 KST",
-   "signal": {
-    "cls": "flat",
-    "label": "중립",
-    "emoji": "⚪"
-   },
-   "summary": "김경훈 연구위원이 SK하이닉스 지분을 1억1,770만원어치 늘렸다는 임원 지분 공시성 보도(제목 기준, 원문 미확인). 금액이 작아 주가·수급 영향은 제한적으로 봄."
-  },
-  {
-   "title": "곽노정 SK하이닉스 사장, 호실적에도 ‘겸손’ 주문… “새로운 각오로 내년 준비”",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOSHRURkVNNGsxc1VPZklIamg1OUVaZV9fc01ibThpTTE2eFZISnl6NnRtUmtxX1lvTENwaVp2WlVOQi1ZU3FMZzdNYXNaZUlqMHFaUzlXb0dFRmozcGx3ZHJ3ZTZDdFNwWXA4MVBCNklsRXR1NnRCSmo1RlM2bzM3NERR0gGWAUFVX3lxTE84bzNvX0E0X3FIVmd3UW9DRlMyMkJycWhfNkFoZl94TkQ0MUxJcWg4YnFEYUJCZkU0YWgtZzhVUW83aWQzMVE5by1TT1FMOTZlWjFaOXY5RUUxUTU5WVBxSUFPc1lVb2JRZF9sV2xtTlRSdFN5WE03Z25HR3EzV2JrMldkbmxqazQxNjRrZ2U5bnlGOHFFQQ?oc=5",
-   "source": "Chosunbiz",
-   "date": "2026-12-17",
-   "datetime": "2026-12-17 18:23 KST",
-   "signal": {
-    "cls": "flat",
-    "label": "중립",
-    "emoji": "⚪"
-   },
-   "summary": "곽노정 사장이 호실적에도 겸손을 주문하며 새로운 각오로 내년을 준비하자고 했다는 보도(제목 기준, 원문 미확인). 경영진 메시지로 실적 수치와는 직접 관련이 없음."
-  },
-  {
-   "title": "SK하이닉스 안현 사장, 스톡옵션 행사…71억원 상당 주식 취득",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5meDQ0WXV4LXhNMGUteEZmTGpfZy1xbEEwUUp4OXVGZkQ2cEUzbFdNamRORlZ0cS1qeFVkNV9ydjRpSG1yRHFPS1B2cGtqTWEzU2hXS0ZUOEpETnpTZ3Y3clczUTRKUV9YZVltZkRUb2Q?oc=5",
-   "source": "연합인포맥스",
-   "date": "2026-12-17",
-   "datetime": "2026-12-17 18:11 KST",
-   "signal": {
-    "cls": "flat",
-    "label": "중립",
-    "emoji": "⚪"
-   },
-   "summary": "안현 사장이 스톡옵션을 행사해 71억원 상당의 주식을 취득했다는 보도(제목 기준, 원문 미확인). 행사 후 매도 여부는 확인되지 않았으며 주가 영향은 판단하지 않음."
-  },
-  {
-   "title": "코스피 5150선 회복…삼성전자·SK하이닉스 동반 상승에 2.26% 올라",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB6UERTV0Voc2h5OXVfYWpKQ1IySjk4aTd2MjVPY0ZwOVNiQUFPMGRadkF2cmptMTQwQ09oTFFwZlJHQ1U4OEl5MFRxdVhFdWJWRGFKTnNPbEhycGVaXzZpcm1STTFOdUpmMG1FRTdDaw?oc=5",
-   "source": "전남일보|진일보",
-   "date": "2026-12-17",
-   "datetime": "2026-12-17 17:58 KST",
-   "signal": {
-    "cls": "up",
-    "label": "호재",
-    "emoji": "🟢"
-   },
-   "summary": "12/17 코스피가 2.26% 올라 5150선을 회복했고 삼성전자·SK하이닉스가 동반 상승했다는 마감 시황(제목 기준, 원문 미확인). 확정 종가와 일치하는 내용."
-  },
-  {
-   "title": "AI 서비스마다 최적 HBM 메모리 다르다…SK하이닉스, 성능 검증 플랫폼 공개",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9uNzNwWDFoV0ZxVGFmZGwzSFJmTkhmVFhqMHI2YklDYlpTQVdwcFJjejVvb0lXQTJ5N1RJUWQ2SVd5ZWN5cVp5ZzJTTFpxTTVOeHBKYXFEWHRaa09MdmFTQVRsUGlaMkR6ZXpDbU9TQVpkSXBPYlHSAWZBVV95cUxOd1dZbk5FSUgyZ2VFX013STdjOWlPV0tVazJqOHZKMVdLOUYyQnh4NHdVZFpEanoyaDN1SGI1Q1dnaUNnXzV1ajhuQjBLcmRIVWYzLXdJYjBNSGYwUThjazhPZk1kbmc?oc=5",
+   "title": "용인 첫 클린룸 앞두고…SK하이닉스, 방류수 ‘안성 고삼저수지 우회’ 추진",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE50RGlPMnY5dkhFbFc1MldwNmJaVy1vOVZFWkxqd200amMtNmZjWVJFV1FDXzcwNjdBUU1aeE1wNXpfeFU0c1hzaXZzZEhOeGhJXzc1REZFQTRnTExwcUd5V2kwZWJsekg1a2tvZXp0b181Z3gxS2fSAWZBVV95cUxOclI4MlMwZi05MjRISXdPcXFTVzg5ck5QRVhwbnJkRkc3V2RlWGN4MnRKZGFmSlczVi1RcU1WcmhPZ2xEMFVROGs5MmNCbVc5R2ktVTh0b3RIYnVPb0RWRE5hWFQtUVE?oc=5",
    "source": "동아일보",
-   "date": "2026-12-17",
-   "datetime": "2026-12-17 17:48 KST",
+   "date": "2026-12-18",
+   "datetime": "2026-12-18 14:02 KST",
    "signal": {
     "cls": "flat",
     "label": "중립",
     "emoji": "⚪"
-   },
-   "summary": "SK하이닉스가 AI 서비스마다 최적 HBM 메모리가 다르다며 성능 검증 플랫폼을 공개했다는 보도(제목 기준, 원문 미확인). 고객 맞춤형 HBM 전략 소식으로 단기 주가·실적 영향은 판단하지 않음."
+   }
   },
   {
-   "title": "가장 빠른 메모리가 최고?…SK하이닉스가 찾은 AI 서비스별 ‘정답’",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5LbXg3Zmd5b3VFSkt4NTZ3b0QtZDN3MEZ0ckJXWEVHdVBUcmtGMEpLUy14NlluclFHS2ZZbkF5WGN5MG9XUE00ZmxvSF9yalR4cTZSNjQ4TF9ha0M2RF9uRmFVOA?oc=5",
+   "title": "SK하이닉스 ‘탄소제거 기술’ 선구매 나선다…최태원 EPC 첫 민관 실행",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE4wakU1RldMdm9JNDlCd2R5RFpjLUVhRVh0d3J1RzNSOXBCVlpwUk1pZ21jbWNFM0hkTXlfWk1kV09Qb0ZodVY0aFRyaFBjbzdlV2N6eXZJMnR0MHhBVnY3V2VTcw?oc=5",
    "source": "에너지경제신문",
-   "date": "2026-12-17",
-   "datetime": "2026-12-17 17:05 KST",
+   "date": "2026-12-18",
+   "datetime": "2026-12-18 13:42 KST",
    "signal": {
     "cls": "flat",
     "label": "중립",
     "emoji": "⚪"
-   },
-   "summary": "SK하이닉스가 AI 서비스별로 최적 메모리를 찾는 접근을 제시했다는 보도(제목 기준, 원문 미확인). 12/17 공개한 설계·검증 플랫폼과 같은 맥락의 기술 소식."
+   }
   },
   {
-   "title": "노동부, 삼성전자·SK하이닉스 등 반도체업계 안전투자 확대 요청",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE85b3ZKekxxVzlxX2hhSm0yZUVnclJMQWh6Y3RmVllHYTZaSzBPSUtmb3h4RjlfUlhlbWdqdXhtaS1mSVR1TWJ0ZW51YklQSnpJRXJXQ0V3aHhsc2dqSEg3TkxDNzFab1g5QXZrYXhzSFBWNXRGYUFYQdIBeEFVX3lxTE95OXp6ZmJiSTlEeW5aMW9FM293TG5YNFVtd3JDWnFaZHdaTEJfY2JOODFSZVVGcFRHWlpHMGk0dnMyUVR2QXRGbHdMa2VGQkNuY1htUi1PZUplUF9GV3NYNnlTanUxNGFWcFRQQ0tKYjlpSFIwd2dScQ?oc=5",
-   "source": "MBC 뉴스",
-   "date": "2026-12-17",
-   "datetime": "2026-12-17 16:31 KST",
+   "title": "탄소 줄이기 전에 기술부터 산다…SK하이닉스·정부, 기후테크 초기 시장 연다",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1fZVhWNTE2ekpZOFFsYU0tZ3dxWE1XWFN2TGNPXzdLUkhMbldiaVhSNVpoZHR1T1lHcnRDV1NVZHhMMjVmSDE3UnRReVlSSzhIcXZXMVkwd3dqN2x3Z1cydk13VmlpR0YyRkdPVUIzc3IwTTA?oc=5",
+   "source": "대한경제",
+   "date": "2026-12-18",
+   "datetime": "2026-12-18 12:56 KST",
+   "signal": {
+    "cls": "flat",
+    "label": "중립",
+    "emoji": "⚪"
+   }
+  },
+  {
+   "title": "기획처, SK하이닉스와 '탄소제거 산업 육성' 업무협약 체결",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1pZUN6d1VzTjZTdDgxV3IyOGRDUFRsWFZGQkd1NF9sTU9ybTZBMzNkdnV1aE5ZUFpTUlU5ampiQTEwLXB3NmpmWTdBUlVVSGdUYWlfU2JONHJpaW_SAWBBVV95cUxPS1FSR0ZNajBPZjBzczRCcUwyQlFJa3dxMlFPTC16WlJMQU9HRFRfUTZreXQtdlZLSmFnNzhZVjhVa2VlQ0p2TFVKMTRpSmZfT1JrM09PdzBfWXdORFNXUzk?oc=5",
+   "source": "연합뉴스",
+   "date": "2026-12-18",
+   "datetime": "2026-12-18 12:00 KST",
+   "signal": {
+    "cls": "flat",
+    "label": "중립",
+    "emoji": "⚪"
+   }
+  },
+  {
+   "title": "“지금이 마지막 탈출 기회?”… 삼성전자·SK하이닉스 주가 30년간 못 돌아올 수도",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE82ckRXeVdzR2xDRTIta09KMEFiS1lKV2g0ekRCZGZ3UWxicnFOZ1hLaVl6a0ItcksxTV83bGV4a0ZMWHJxaDEyWENGSTVZQQ?oc=5",
+   "source": "전자신문",
+   "date": "2026-12-18",
+   "datetime": "2026-12-18 10:50 KST",
+   "signal": {
+    "cls": "flat",
+    "label": "중립",
+    "emoji": "⚪"
+   }
+  },
+  {
+   "title": "제너셈, SK하이닉스와 80억원 공급계약",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE04VnB6eGlOYXpJQURpNjVjbVpyODhLN2VSUTlEOHpWZUVySmJ2TnNLSXRIM19tMkxFek45WFctak85WHo4UmpSLWQ4WjR0Sy1tZzNhTjhVS2djZ3V5?oc=5",
+   "source": "뉴스핌",
+   "date": "2026-12-18",
+   "datetime": "2026-12-18 09:33 KST",
+   "signal": {
+    "cls": "flat",
+    "label": "중립",
+    "emoji": "⚪"
+   }
+  },
+  {
+   "title": "SK하이닉스, 20조 자사주 매입 끝…일 9천억 수급 공백 우려",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9fSW9TLTNfTnJBWUIxbnRpa3BiR3p4bnZoZHYwaDdaYm5KOVJqMlFwbXVUbFEyU1N2S3F5b3Y0NE1aWS03cVhrWHQ4U0hDMkQzR1E00gFYQVVfeXFMTUlJclB4bFJoQWY2dlFGLVJTZUJCcnRvMEk0dUh2a2YwaG8yN29DS0o4ck4zQ0FkaXk2NkFWNXZEQ2Vlc3l5RWtSZE5DWmxzR25CY3czU3hndg?oc=5",
+   "source": "SBS Biz",
+   "date": "2026-12-18",
+   "datetime": "2026-12-18 06:00 KST",
    "signal": {
     "cls": "up",
     "label": "호재",
     "emoji": "🟢"
-   },
-   "summary": "노동부가 삼성전자·SK하이닉스 등 반도체업계에 안전투자 확대를 요청했다는 보도(제목 기준, 원문 미확인). 규제·비용 부담 가능성은 있으나 구체 조치는 확인되지 않아 F4 재평가 대상으로만 기록."
+   }
   }
  ]
 }
