@@ -1,12 +1,12 @@
 {
  "symbol": "000660.KS",
- "price": 1226000.0,
+ "price": 1224000.0,
  "previousClose": 1224000.0,
  "previousCloseSource": "yahoo-daily+tradingview-ok",
- "change": 2000,
- "changePercent": 0.16,
- "marketTime": "2026-12-18 13:42 KST",
- "fetchedAt": "2026-12-18 14:02 KST",
+ "change": 0,
+ "changePercent": 0.0,
+ "marketTime": "2026-12-18 13:52 KST",
+ "fetchedAt": "2026-12-18 14:12 KST",
  "days": [
   {
    "date": "2026-12-17",
@@ -21,15 +21,15 @@
    "open": 1229000.0,
    "high": 1267000.0,
    "low": 1194000.0,
-   "close": 1226000.0,
-   "volume": 1863677
+   "close": 1224000.0,
+   "volume": 1882689
   }
  ],
  "indicators": {
   "macd": {
-   "macd": -15818,
-   "signal": -22546,
-   "hist": 6728,
+   "macd": -15977,
+   "signal": -22578,
+   "hist": 6601,
    "read": "상승 모멘텀 (MACD > 시그널)"
   },
   "atr": {
@@ -44,13 +44,13 @@
    "read": "추세 약함(횡보) · +DI 우위(상승)"
   },
   "kdj": {
-   "k": 42.7,
-   "d": 35.9,
-   "j": 56.2,
+   "k": 42.4,
+   "d": 35.8,
+   "j": 55.5,
    "read": "중립 구간 · K > D (단기 상승 우위)"
   },
   "volume": {
-   "today": 1863677,
+   "today": 1882689,
    "ma20": 3672953,
    "ratio": 0.51,
    "read": "20일 평균 대비 0.5배 — 감소"
