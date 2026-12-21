@@ -1,8 +1,116 @@
 {
- "fetchedAt": "2026-12-21 15:54 KST",
+ "fetchedAt": "2026-12-22 01:49 KST",
  "query": "SK하이닉스 when:7d",
  "source": "Google News RSS",
  "items": [
+  {
+   "title": "삼성·SK하이닉스, 올해 반도체 설비투자 120조원대…내년에도 확대 지속 - https://www.sisaworld.kr/",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5LOXczY2JrVmtIclpMdXBuWTRmRTI4RkNqRnlOOHRfSjJlMF8xREp2RHJ3aTNlYTB4SG9uUV9ab2M1cENKdjI1eXZaRjM5Q01senVCVktYR2xuamNvZUlqTkI0TWlLUjNjblE?oc=5",
+   "source": "https://www.sisaworld.kr/",
+   "date": "2026-12-21",
+   "datetime": "2026-12-21 21:54 KST",
+   "signal": {
+    "cls": "flat",
+    "label": "중립",
+    "emoji": "⚪"
+   }
+  },
+  {
+   "title": "해외 상장 SK하이닉스 ‘무기한 선물’, 11월 98조원 거래…본주 맞먹어",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBDZ09IU3J2ckJPdExVU1E3QVNkTmx6d0VIMWVtSnlXaFYyNE5OZkdLN2NkdEkwTDRJSTRvaHVxUkVwYW9JNG9hSlJzVGpmd296RTVaRDRBdjJiTjlyRjJzM2w0Ukp3S00?oc=5",
+   "source": "한겨레",
+   "date": "2026-12-21",
+   "datetime": "2026-12-21 18:54 KST",
+   "signal": {
+    "cls": "flat",
+    "label": "중립",
+    "emoji": "⚪"
+   }
+  },
+  {
+   "title": "삼성전자, 4.2% 급등 '18만 5,600원'…SK하이닉스도 1.8% 오른 124만 7,000 원",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBoeTl0UmdrcnNfRnYyMmJYQ2lKN0FrbUJETElwX2RUcHJpUjhldzhybERfZWhTYVdhTDhiRGk3dFhpQlEybVNhcUFpaVJXb2RDeUtGWS1selpEMlZKeG90Sg?oc=5",
+   "source": "KBC광주방송",
+   "date": "2026-12-21",
+   "datetime": "2026-12-21 17:30 KST",
+   "signal": {
+    "cls": "up",
+    "label": "호재",
+    "emoji": "🟢"
+   }
+  },
+  {
+   "title": "설비투자·주주환원에도 현금 체력 견조...SK하이닉스, 재무안정성 유지",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE84cmJhVkxWYldGcFRLcXlSNm1yUkh6R192eEtoSlExSDk5X01Ja1JtcTRoRDczdTNxWC1LZDYydm5HMG4ydHVXS1RFeW5GZFl1U0hnem9FaGpPLVppYjRobVhqTUtERUVpUkE?oc=5",
+   "source": "월요신문",
+   "date": "2026-12-21",
+   "datetime": "2026-12-21 17:19 KST",
+   "signal": {
+    "cls": "up",
+    "label": "호재",
+    "emoji": "🟢"
+   }
+  },
+  {
+   "title": "삼성전자, 내년 HBM 점유율 40% 전망…SK하이닉스 앞서나",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5pV0Fndjh1ODlXdzdXMXU4Y3FfV0VSakkwTmNPam5aWVNabkJBNDJsbjVVV0lZQ0tkWGVDR2RHQUU3a0poTF9ROHNmeHhQSHlyM3FCQktKN2txcTYzMG1IYzZJazQ?oc=5",
+   "source": "매일일보",
+   "date": "2026-12-21",
+   "datetime": "2026-12-21 17:04 KST",
+   "signal": {
+    "cls": "flat",
+    "label": "중립",
+    "emoji": "⚪"
+   }
+  },
+  {
+   "title": "삼성전자·SK하이닉스, 4분기도 사상 최대 전망…전방 수요 둔화 변수로",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE96dUlYcUF3b2lPSW5XZGJBTmJWbGZISTNTcHRkWVZ5RVVYcWh1U1ptSXNIYmdKVGRnU0MzeUJZeWtrWDlCc1k2V2lTa1BRbzV4V05yQXhuQjg5YXgxUzdpWENjUGI?oc=5",
+   "source": "디지털데일리",
+   "date": "2026-12-21",
+   "datetime": "2026-12-21 17:03 KST",
+   "signal": {
+    "cls": "up",
+    "label": "호재",
+    "emoji": "🟢"
+   }
+  },
+  {
+   "title": "“삼성전자가 SK하이닉스 앞설 것”…HBM 판도 바뀌나",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1TSGJRRHB0TmNYMENnaDVCVlZPR3o1T1FqeGQ1WnZfbEo4TWFNeHF5cUZ3MmRrSjlLWWRabS0wN1lfQWgzTjBxU3JKMEVjTmt6RXZKd1pB?oc=5",
+   "source": "매일경제",
+   "date": "2026-12-21",
+   "datetime": "2026-12-21 16:58 KST",
+   "signal": {
+    "cls": "flat",
+    "label": "중립",
+    "emoji": "⚪"
+   }
+  },
+  {
+   "title": "‘18만전자’ 회복하며 4.21% 상승…SK하이닉스도 1.80% 올라",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBuWE5jWDdpTlg0MTd1MzlyVWE0bXJSVmhiVEdhejFqa2E3UWZkMWZSUUw4YkRkOGg3WDlfT19mWjFVQS1qNU8xdlluTFl5LWhkOUtmeHFZdjlQcFEzdlB0V0FyaEV6RVk?oc=5",
+   "source": "강원도민일보",
+   "date": "2026-12-21",
+   "datetime": "2026-12-21 16:09 KST",
+   "signal": {
+    "cls": "up",
+    "label": "호재",
+    "emoji": "🟢"
+   }
+  },
+  {
+   "title": "CES 기대에 14% 뛴 현대차 ‘익절’…SK하이닉스는 다시 장바구니로 [주식 초고수는 지금]",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAwTkdlRXhUdDJwWjZlQXdlZkZuZzZ4ZFlkZjNtaFVGSFFMTWozNDFKWjNSUmg4a29ka1FsUjBKaEdTZ0RfVEtLVGg2ODl1NFFuR3c?oc=5",
+   "source": "매일경제",
+   "date": "2026-12-21",
+   "datetime": "2026-12-21 15:24 KST",
+   "signal": {
+    "cls": "up",
+    "label": "호재",
+    "emoji": "🟢"
+   }
+  },
   {
    "title": "“보안 때문인데…” ‘호텔 면접’ 화제 된 SK하이닉스, 연말까지 대규모 면접",
    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA4ZzRROHRMWVI3ZlpvUlFXeGMzc2RMYVNGMFl4ZU1zeEwyQXJGY21qcXYzUWZpYmgyWGswLXJUeXEyNnc4SnA5YTN6dzd2WlNyTFYzNWwwYThJQmcwVmlKRW9EcnJHNS1jbXJXMndHR1Uwc2ht?oc=5",
@@ -15,123 +123,6 @@
     "emoji": "⚪"
    },
    "summary": "SK하이닉스가 보안을 이유로 호텔을 빌려 연말까지 대규모 면접을 진행한다는 대한경제 보도(제목 기준, 원문 미확인). 채용 방식 관련 소식으로 주가·실적 영향은 판단하지 않음."
-  },
-  {
-   "title": "[속보]삼성전자, 내년 HBM 출하량 1위 탈환 전망…SK하이닉스 9%P 제치며 판도 뒤집기 By 알파경제 alphabiz",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBPSnRfQlAzd1UwYWxnbVFNbl9ka1ZISE9pdGpzWVhLc0FCWnBuQTFTZVROUmNubFJidURLdTZlX0ZaY3pDUTNHSm1zd0xkWUNtQlI2VjE1c2lONVBONzI1MWlmOVRmc21MNXA0RXhJZHA?oc=5",
-   "source": "Investing.com 한국어",
-   "date": "2026-12-21",
-   "datetime": "2026-12-21 12:49 KST",
-   "signal": {
-    "cls": "up",
-    "label": "호재",
-    "emoji": "🟢"
-   },
-   "summary": "삼성전자가 내년 HBM 출하량 1위를 탈환하고 SK하이닉스를 9%p 제칠 것이라는 알파경제 속보(Investing.com 전재, 제목 기준, 원문 미확인). 어느 기관 전망인지 확인하지 못해 점유율 수치는 인용하지 않으며 경쟁 구도 관련 소식으로만 기록."
-  },
-  {
-   "title": "HBM 79% 쥔 삼성·SK하이닉스, 美 칩 통제법의 '조건부 승자'",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPb1ZybzJrQzBTekZTRnBnd1hGQS1UYnRBTnBrQTlQTW56MXhMd21wLTlTSXZ6SENqckZ0dW0wby04bV90NzVTbmY0ZnkwaUtlR1k0aWV4MmtnUER6bUJkZFlUTnQ1MDRwUWg2MmpfLWoxdE5xY282THl2MTRuMEFmeVRB?oc=5",
-   "source": "글로벌이코노믹",
-   "date": "2026-12-21",
-   "datetime": "2026-12-21 11:11 KST",
-   "signal": {
-    "cls": "flat",
-    "label": "중립",
-    "emoji": "⚪"
-   },
-   "summary": "삼성전자·SK하이닉스가 HBM 시장의 79%를 쥐고 있어 美 칩 통제법의 '조건부 승자'라는 글로벌이코노믹 보도(제목 기준, 원문 미확인). 규제 구체화 여부는 확인하지 못해 F4 값은 바꾸지 않음."
-  },
-  {
-   "title": "[특징주] 삼성전자·SK하이닉스, 美 반도체 수출 규제.. '혼조세'",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQeElMVjdHby1MQ0ZqbFRnUUxtTmpHb3ZZbll0SnhmeFdpS1F3aEliV2VhZERBdktMTmRoS0lMaE44RlRDN25XbWE5MEF3SDNROGJqTExXQjJTYjJDV2NqOWZ3STdsN2pHRFAtYnlZVEt6d1FTemloV3VFRDc2ZXdNOFFmLTc?oc=5",
-   "source": "글로벌이코노믹",
-   "date": "2026-12-21",
-   "datetime": "2026-12-21 09:45 KST",
-   "signal": {
-    "cls": "down",
-    "label": "악재",
-    "emoji": "🔴"
-   },
-   "summary": "美 반도체 수출 규제 보도로 삼성전자·SK하이닉스가 혼조세를 보였다는 글로벌이코노믹 특징주 기사(제목 기준, 원문 미확인). 규제 내용은 확인하지 못해 정책 리스크 판단 근거로는 쓰지 않음."
-  },
-  {
-   "title": "삼성·SK하이닉스, 올해 설비투자 120조 투입",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA3VS05d1FRaTgwdTQ4YVVQdlJFWGQycE9wNXZfSXNNYVFIajJMUEpTOWxLWTdBd0NOc1hFNlR3QWZMT3Z2cjNEb0cwOTRZUXRhemNHVHNSaUhGZmtjM0NITXJUNjFrR1NnU1NBQw?oc=5",
-   "source": "기계설비신문",
-   "date": "2026-12-21",
-   "datetime": "2026-12-21 09:45 KST",
-   "signal": {
-    "cls": "flat",
-    "label": "중립",
-    "emoji": "⚪"
-   },
-   "summary": "삼성전자·SK하이닉스가 올해 설비투자에 약 120조원을 투입한다는 기계설비신문 보도(제목 기준, 원문 미확인). 투자 규모 소식으로 단기 주가 영향은 판단하지 않음."
-  },
-  {
-   "title": "“삼성전자·SK하이닉스, 실적 악화 우려 선반영…주가 반등 가능”",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNSWJObk1Gbnh3enN5QkxBQ0RsVGlEYklfOW1mSURyYjl5M3JmR21mWElpTFlPSzZiVVh2SnRKTnlkaExVdHAwcGlVNWVNMnpsbnFzN21hRU1LZGo1X05rY3YtNUNyRnJnSGFFUmNmR2JkUTluV0k2TW43WHNDT254ell0TzZleTNLYXBxVzNSeGlBOXBjd1UzTERJNkLSAZwBQVVfeXFMTUliTm5NRm54d3pzeUJMQUNEbFRpRGJJXzltZklEcmI5eTNyZkdtZlhJaUxZT0s2YlVYdkp0Sk55ZGhMVXRwMHBpVTVlTTJ6bG5xczdtYUVNS2RqNV9Oa2N2LTVDckZyZ0hhRVJjZkdiZFE5bldJNk1uN1hzQ09ueHpZdE82ZXkzS2FwcVczUnhpQTlwY3dVM0xESTZC?oc=5",
-   "source": "Chosunbiz",
-   "date": "2026-12-21",
-   "datetime": "2026-12-21 07:57 KST",
-   "signal": {
-    "cls": "flat",
-    "label": "중립",
-    "emoji": "⚪"
-   },
-   "summary": "삼성전자·SK하이닉스에 실적 악화 우려가 이미 반영돼 주가 반등이 가능하다는 조선비즈 보도(제목 기준, 원문 미확인). 증권가 해석으로 방향성 판단은 하지 않음."
-  },
-  {
-   "title": "호텔 침대까지 싹 빼더니…SK하이닉스 면접장 대체 어떻길래",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9oTTU3VTdzLXRBSFVfYlkzeHZBbURVZ2xkb0JTOHBmdW5DSDhTZS1YNmU2Z0JSeWhfbkpaeXVKWDF1RlhNbnNLYXh4T29Tbl9jVU91amtRcmFFdw?oc=5",
-   "source": "한국경제",
-   "date": "2026-12-21",
-   "datetime": "2026-12-21 07:44 KST",
-   "signal": {
-    "cls": "flat",
-    "label": "중립",
-    "emoji": "⚪"
-   },
-   "summary": "SK하이닉스가 호텔 객실을 비워 면접장으로 쓰는 방식을 소개한 한국경제 보도(제목 기준, 원문 미확인). 인재 채용 관련 소식으로 주가와 직접 관련은 작음."
-  },
-  {
-   "title": "마이크론은 버린 모바일 낸드, SK하이닉스가 놓지 않는 이유",
-   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5jZDIwTV9NM0d2QkNFWEV4Rlh6aXo1c3FvT0NTaFlGV3JjcnozTk1YMDlTQmJRQW12NUgxX00yV2EwZTlXQ1BVV2htNHBKaDA?oc=5",
-   "source": "딜사이트",
-   "date": "2026-12-21",
-   "datetime": "2026-12-21 07:00 KST",
-   "signal": {
-    "cls": "flat",
-    "label": "중립",
-    "emoji": "⚪"
-   },
-   "summary": "마이크론이 접은 모바일 낸드를 SK하이닉스가 놓지 않는 이유를 다룬 딜사이트 보도(제목 기준, 원문 미확인). 사업 전략 관련 소식으로 단기 주가 영향은 판단하지 않음."
-  },
-  {
-   "title": "\"본전 기다리다 기회 놓친다\"…삼성전자·SK하이닉스 고점 매수자 대응법",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9JWWVhUEY4NDdmYm1XNjJ0MFFHaC1LaUlBVEE5ODZMdTFUNERhVXJ6enM5RWY5aThidURCYlRmeGowUnhUcFZBZ1lIa2lnNWZDM0ZCYW9BR0txYm5EZ2ZhctIBeEFVX3lxTE1mbzlSd3RISmJJZGVack1GV19fM09NQjRsMlJJalJycGtydXB6T0RRekNReVlVb3VCbTEzZFVOY08xTjJ2Mnp4NGtTSkk2VGd6WUFhYkN0T3prU0VXakx4TlBPLWsxTHkwS0RuYVVnSU1JSTBLM3pTOA?oc=5",
-   "source": "뉴시스",
-   "date": "2026-12-21",
-   "datetime": "2026-12-21 00:00 KST",
-   "signal": {
-    "cls": "up",
-    "label": "호재",
-    "emoji": "🟢"
-   },
-   "summary": "삼성전자·SK하이닉스 고점 매수자의 대응법을 다룬 뉴시스 보도(제목 기준, 원문 미확인). 투자 조언성 기사로 방향성 판단은 하지 않음."
-  },
-  {
-   "title": "미국 법원 기각 거부... SK하이닉스 D램 소송 2건, 아직 ‘사실확인’ 단계",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQM0ptSy1LeVRmOUdILUtRYVk5bGlTZ3BTLURWRVBJRTNtLWM0UlVUOWJFQ0szWl9taWt3YW00NDhEQkcxMmdsdHJWdzYyTVFfcDRRNGhNMlBXeUNUcFpndFJUdlJyWmZ1VDY0ZjNOam81YllrbElIVHNpWHdjeHd3eFlR?oc=5",
-   "source": "글로벌이코노믹",
-   "date": "2026-12-19",
-   "datetime": "2026-12-19 11:48 KST",
-   "signal": {
-    "cls": "down",
-    "label": "악재",
-    "emoji": "🔴"
-   },
-   "summary": "미국 법원이 기각을 거부해 SK하이닉스의 D램 소송 2건이 아직 사실확인 단계라는 글로벌이코노믹 보도(제목 기준, 원문 미확인). 소송 결과·금액은 확인하지 못해 영향은 판단하지 않음."
   }
  ]
 }
