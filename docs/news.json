@@ -1,137 +1,127 @@
 {
- "fetchedAt": "2026-12-22 01:49 KST",
+ "fetchedAt": "2026-12-22 15:53 KST",
  "query": "SK하이닉스 when:7d",
  "source": "Google News RSS",
  "items": [
   {
-   "title": "삼성·SK하이닉스, 올해 반도체 설비투자 120조원대…내년에도 확대 지속 - https://www.sisaworld.kr/",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5LOXczY2JrVmtIclpMdXBuWTRmRTI4RkNqRnlOOHRfSjJlMF8xREp2RHJ3aTNlYTB4SG9uUV9ab2M1cENKdjI1eXZaRjM5Q01senVCVktYR2xuamNvZUlqTkI0TWlLUjNjblE?oc=5",
-   "source": "https://www.sisaworld.kr/",
-   "date": "2026-12-21",
-   "datetime": "2026-12-21 21:54 KST",
+   "title": "[곽노정 2기 시험대②] SK하이닉스…범용 D램 원가 숙제",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1QTWtTRUxBZUh0UE5iLWplZFFiX3VTNGJFMEJWVF9MUEhMalJnc19BdGMxY2lxV1JaVFdYVkxkaXdNZlpUc0FaYUU4eVdrbldvalphLURROWpocTJDZmNJNzBYM0sxTnZk?oc=5",
+   "source": "자본시장뉴스",
+   "date": "2026-12-22",
+   "datetime": "2026-12-22 15:00 KST",
    "signal": {
     "cls": "flat",
     "label": "중립",
     "emoji": "⚪"
-   },
-   "summary": "삼성전자·SK하이닉스의 올해 반도체 설비투자가 120조원대이고 내년에도 확대가 이어질 전망이라는 보도(제목 기준, 원문 미확인). 투자 규모 관련 소식으로 단기 주가 영향은 판단하지 않음."
+   }
   },
   {
-   "title": "해외 상장 SK하이닉스 ‘무기한 선물’, 11월 98조원 거래…본주 맞먹어",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBDZ09IU3J2ckJPdExVU1E3QVNkTmx6d0VIMWVtSnlXaFYyNE5OZkdLN2NkdEkwTDRJSTRvaHVxUkVwYW9JNG9hSlJzVGpmd296RTVaRDRBdjJiTjlyRjJzM2w0Ukp3S00?oc=5",
-   "source": "한겨레",
-   "date": "2026-12-21",
-   "datetime": "2026-12-21 18:54 KST",
+   "title": "SK하이닉스, 내년 1분기 P&T6에 'HBM4 테스터' 48대 반입 윤곽",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4wUGxOSkZCY1dCaHZBUXlCY0NYczBFV25HY3Zsa0NnNF9pYTZnS0tPNjVRZDM5R3R6UzZlaGdaMFl5bXZXTHpQQWVVTTB1aHZhSEdxN09fY2R2SVZERkdYLXg4YS1MVmV3?oc=5",
+   "source": "FETV",
+   "date": "2026-12-22",
+   "datetime": "2026-12-22 13:50 KST",
    "signal": {
     "cls": "flat",
     "label": "중립",
     "emoji": "⚪"
-   },
-   "summary": "해외에 상장된 SK하이닉스 ‘무기한 선물’의 11월 거래대금이 98조원으로 본주와 맞먹는다는 한겨레 보도(제목 기준, 원문 미확인). 해외 파생 거래 규모를 다룬 기사로 수급 방향은 판단하지 않음."
+   }
   },
   {
-   "title": "삼성전자, 4.2% 급등 '18만 5,600원'…SK하이닉스도 1.8% 오른 124만 7,000 원",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBoeTl0UmdrcnNfRnYyMmJYQ2lKN0FrbUJETElwX2RUcHJpUjhldzhybERfZWhTYVdhTDhiRGk3dFhpQlEybVNhcUFpaVJXb2RDeUtGWS1selpEMlZKeG90Sg?oc=5",
-   "source": "KBC광주방송",
-   "date": "2026-12-21",
-   "datetime": "2026-12-21 17:30 KST",
+   "title": "SK하이닉스 ADR 美 상장 5개월…국내 주식과 가격 격차 확대",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE43Y09TWk1ycVJEbFoycTJBbGRkcTYwRDVJekRjRUVhMloteWZ3ZkFlRzNfYVRvWHhLWWd1YlMxdW5nNVdIR2hPdmQzT3E5aGViSE5NaDgyQXpuTWZ6?oc=5",
+   "source": "뉴스핌",
+   "date": "2026-12-22",
+   "datetime": "2026-12-22 13:40 KST",
    "signal": {
-    "cls": "up",
-    "label": "호재",
-    "emoji": "🟢"
-   },
-   "summary": "12/21 마감 시황으로 삼성전자가 4.2% 올라 18만5,600원, SK하이닉스는 1.8% 오른 124만7,000원에 마감했다는 KBC광주방송 보도(제목 기준). 확정 종가와 일치하는 시황 기사."
+    "cls": "flat",
+    "label": "중립",
+    "emoji": "⚪"
+   }
   },
   {
-   "title": "설비투자·주주환원에도 현금 체력 견조...SK하이닉스, 재무안정성 유지",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE84cmJhVkxWYldGcFRLcXlSNm1yUkh6R192eEtoSlExSDk5X01Ja1JtcTRoRDczdTNxWC1LZDYydm5HMG4ydHVXS1RFeW5GZFl1U0hnem9FaGpPLVppYjRobVhqTUtERUVpUkE?oc=5",
-   "source": "월요신문",
-   "date": "2026-12-21",
-   "datetime": "2026-12-21 17:19 KST",
+   "title": "[단독] SK하이닉스, 美 실밸에 ‘AI 테스트베드’ 구축...데이터센터에서 차세대 메모리 검증",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPeGF5c19sOXE2SEgxTi1oMktJNWhRQ2k4S1V5SWlNaF9CcWh5Y1Fxd1Vta2lfNWVNLTFZcHFGU3lqRzNFR1lfMjJCNzRVLU0tR21kUVF0SjlvRjA0VVIzWWd4Mi1xamJUVEUwMXVqVHNSdWQ5elRFV3RTX29ILTdVbVUyRQ?oc=5",
+   "source": "조선일보",
+   "date": "2026-12-22",
+   "datetime": "2026-12-22 13:38 KST",
    "signal": {
-    "cls": "up",
-    "label": "호재",
-    "emoji": "🟢"
-   },
-   "summary": "설비투자·주주환원에도 SK하이닉스의 현금 체력이 견조해 재무안정성이 유지된다는 월요신문 보도(제목 기준, 원문 미확인). 재무 건전성 관련 기사로 단기 주가 영향은 판단하지 않음."
+    "cls": "flat",
+    "label": "중립",
+    "emoji": "⚪"
+   }
   },
   {
-   "title": "삼성전자, 내년 HBM 점유율 40% 전망…SK하이닉스 앞서나",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5pV0Fndjh1ODlXdzdXMXU4Y3FfV0VSakkwTmNPam5aWVNabkJBNDJsbjVVV0lZQ0tkWGVDR2RHQUU3a0poTF9ROHNmeHhQSHlyM3FCQktKN2txcTYzMG1IYzZJazQ?oc=5",
+   "title": "엔비디아發 수출통제 후폭풍…삼성전자·SK하이닉스도 ‘촉각’",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBHamxrRF9jUGd1M3pPRy1rTzBlMXE2TENFd2x4T1NzZ3BiZVJsTkpNMkZONmdrbDlUVm1JWUFBTFBpTEhkUE9xNXh6SzBTS0MwY1hvQ1U5c3JVTmpvTkdmaElEM08?oc=5",
    "source": "매일일보",
-   "date": "2026-12-21",
-   "datetime": "2026-12-21 17:04 KST",
+   "date": "2026-12-22",
+   "datetime": "2026-12-22 11:36 KST",
    "signal": {
     "cls": "flat",
     "label": "중립",
     "emoji": "⚪"
-   },
-   "summary": "삼성전자의 내년 HBM 점유율이 40%로 SK하이닉스를 앞설 것이라는 매일일보 보도(제목 기준, 원문 미확인). 어느 기관 전망인지 확인하지 못해 수치는 헤드라인 그대로만 기록하며 경쟁 구도 소식으로 분류."
+   }
   },
   {
-   "title": "삼성전자·SK하이닉스, 4분기도 사상 최대 전망…전방 수요 둔화 변수로",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE96dUlYcUF3b2lPSW5XZGJBTmJWbGZISTNTcHRkWVZ5RVVYcWh1U1ptSXNIYmdKVGRnU0MzeUJZeWtrWDlCc1k2V2lTa1BRbzV4V05yQXhuQjg5YXgxUzdpWENjUGI?oc=5",
-   "source": "디지털데일리",
-   "date": "2026-12-21",
-   "datetime": "2026-12-21 17:03 KST",
+   "title": "SK하이닉스, 솔리다임 인수 조건 해제 눈앞…낸드사업 더 유리해진다",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBDYnNSQnBuaGxtU0w0S1VyOFV1ODRwN1R3XzFuQkltSzJXa0xYbDFSNGpNWFZKSlpuMmNzb3U5ejdFb0NHUElWdDFfVHo4UTdTUDJjcGNkcjhlY20tcGRER3NMVlhHNjMx0gFsQVVfeXFMTVhId3JubmZONE5lLTJSbGVpSXJJUWJjZkxvM1Fnc1pkT1BOaVQ5Y3hQbzdiVnI2VXdJUEllU21kN29JTHE5ekpVc0FOazZQdUlISTBiZTBTUlExU3JyZGQ1TEk4dHJCMVFRSkcx?oc=5",
+   "source": "블로터",
+   "date": "2026-12-22",
+   "datetime": "2026-12-22 11:09 KST",
    "signal": {
     "cls": "up",
     "label": "호재",
     "emoji": "🟢"
-   },
-   "summary": "삼성전자·SK하이닉스가 4분기에도 사상 최대 실적이 전망되지만 전방 수요 둔화가 변수라는 디지털데일리 보도(제목 기준, 원문 미확인). F1(이익추정) 재평가 대상으로만 기록하고 값은 바꾸지 않음."
+   }
   },
   {
-   "title": "“삼성전자가 SK하이닉스 앞설 것”…HBM 판도 바뀌나",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1TSGJRRHB0TmNYMENnaDVCVlZPR3o1T1FqeGQ1WnZfbEo4TWFNeHF5cUZ3MmRrSjlLWWRabS0wN1lfQWgzTjBxU3JKMEVjTmt6RXZKd1pB?oc=5",
-   "source": "매일경제",
-   "date": "2026-12-21",
-   "datetime": "2026-12-21 16:58 KST",
+   "title": "젠슨 황 사태 후폭풍, 삼성·SK하이닉스까지…中공장 장비 반입 ‘빨간불’",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8yWVVrdHRCQncwdG5SeUFtN3ZiNFpFY0tkZ2dTejk1dWx1WjBPeXlkbjVfT1Q3RXpGTW5oc09GaERKeWEtS0tNbThOdjJDQTA1OWxQN29B?oc=5",
+   "source": "중앙일보",
+   "date": "2026-12-22",
+   "datetime": "2026-12-22 11:01 KST",
    "signal": {
     "cls": "flat",
     "label": "중립",
     "emoji": "⚪"
-   },
-   "summary": "삼성전자가 SK하이닉스를 앞설 것이라며 HBM 판도 변화를 묻는 매일경제 보도(제목 기준, 원문 미확인). 12/21 삼성전자 HBM 점유율 전망 기사들과 같은 주제로 경쟁 구도 소식."
+   }
   },
   {
-   "title": "‘18만전자’ 회복하며 4.21% 상승…SK하이닉스도 1.80% 올라",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBuWE5jWDdpTlg0MTd1MzlyVWE0bXJSVmhiVEdhejFqa2E3UWZkMWZSUUw4YkRkOGg3WDlfT19mWjFVQS1qNU8xdlluTFl5LWhkOUtmeHFZdjlQcFEzdlB0V0FyaEV6RVk?oc=5",
-   "source": "강원도민일보",
-   "date": "2026-12-21",
-   "datetime": "2026-12-21 16:09 KST",
+   "title": "SK하이닉스 '방류수'에 농민 불안 … 우회관로 완공까지 5년",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBYWENyYzZWaE5rbUpQUkUyZ0kycjVjZHhxQl9KOWJTZUwtcDc5V25iUFJmMkRNb2hrMm1CaXdsTEVJaEZJNFdMWTVnajNxdmd2R05LT3F0Nlk1Nml2Y2FUNG1iOG9sU1drNmpfSTZlNNIBc0FVX3lxTE1CQk1TT1Z4UXJRTldjVmJHUmZvVUZYOG43QjI5ZnlNTTJEbmZ1NWhTMmtkVEdEcTc1d2IzTVhMUEE1aDNMaVcwQWhkWXMxOUdDT1AzaDczMUs3NGthSnhIaGtxVmFBMy1GWVVEUDlJcXlxd1E?oc=5",
+   "source": "세이프타임즈",
+   "date": "2026-12-22",
+   "datetime": "2026-12-22 10:51 KST",
    "signal": {
-    "cls": "up",
-    "label": "호재",
-    "emoji": "🟢"
-   },
-   "summary": "12/21 삼성전자가 ‘18만전자’를 회복하며 4.21% 오르고 SK하이닉스도 1.80% 올랐다는 강원도민일보 마감 보도(제목 기준). 확정 종가와 일치하는 시황 기사."
+    "cls": "down",
+    "label": "악재",
+    "emoji": "🔴"
+   }
   },
   {
-   "title": "CES 기대에 14% 뛴 현대차 ‘익절’…SK하이닉스는 다시 장바구니로 [주식 초고수는 지금]",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAwTkdlRXhUdDJwWjZlQXdlZkZuZzZ4ZFlkZjNtaFVGSFFMTWozNDFKWjNSUmg4a29ka1FsUjBKaEdTZ0RfVEtLVGg2ODl1NFFuR3c?oc=5",
-   "source": "매일경제",
-   "date": "2026-12-21",
-   "datetime": "2026-12-21 15:24 KST",
-   "signal": {
-    "cls": "up",
-    "label": "호재",
-    "emoji": "🟢"
-   },
-   "summary": "CES 기대에 14% 뛴 현대차는 익절하고 SK하이닉스는 다시 장바구니에 담는다는 매일경제 ‘주식 초고수’ 기사(제목 기준, 원문 미확인). 일부 고수의 매매 동향으로 방향성 판단은 하지 않음."
-  },
-  {
-   "title": "“보안 때문인데…” ‘호텔 면접’ 화제 된 SK하이닉스, 연말까지 대규모 면접",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA4ZzRROHRMWVI3ZlpvUlFXeGMzc2RMYVNGMFl4ZU1zeEwyQXJGY21qcXYzUWZpYmgyWGswLXJUeXEyNnc4SnA5YTN6dzd2WlNyTFYzNWwwYThJQmcwVmlKRW9EcnJHNS1jbXJXMndHR1Uwc2ht?oc=5",
-   "source": "대한경제",
-   "date": "2026-12-21",
-   "datetime": "2026-12-21 14:00 KST",
+   "title": "SK하이닉스, 美 4개 부문 사업계획 하나로…커스텀 HBM 시대 대응",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1VS3dkZUVCTWVkV21QTWt2THZzamMzM2c5ZWZKVlBISTVhckMyaXdsRWtGVXdDcTNFMVFiWnlxb3pnb1pPWTU1VmI4ejkxOHN6Y3N1bEZwb0hPajBK?oc=5",
+   "source": "뉴스핌",
+   "date": "2026-12-22",
+   "datetime": "2026-12-22 10:47 KST",
    "signal": {
     "cls": "flat",
     "label": "중립",
     "emoji": "⚪"
-   },
-   "summary": "SK하이닉스가 보안을 이유로 호텔을 빌려 연말까지 대규모 면접을 진행한다는 대한경제 보도(제목 기준, 원문 미확인). 채용 방식 관련 소식으로 주가·실적 영향은 판단하지 않음."
+   }
+  },
+  {
+   "title": "[특징주] 美 대중 반도체 규제 우려 확산…삼성전자·SK하이닉스 동반 약세",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1Dc3dsTTlFWV9EeFJsaGZpNDdTTEF2ZzJUWS1IbjlOYmNGNzR4bVN4Z3pGZDEzY09xU1VxTGZPUkxkREsweGFlYW9ycDRsMnQtLUl2eld6MGY2TzQ?oc=5",
+   "source": "에너지경제신문",
+   "date": "2026-12-22",
+   "datetime": "2026-12-22 09:28 KST",
+   "signal": {
+    "cls": "down",
+    "label": "악재",
+    "emoji": "🔴"
+   }
   }
  ]
 }
