@@ -22,8 +22,7 @@
    "high": 1260000.0,
    "low": 1202000.0,
    "close": 1247000.0,
-   "volume": 1784477,
-   "synthetic": true
+   "volume": 2674815
   }
  ],
  "indicators": {
@@ -51,10 +50,10 @@
    "read": "중립 구간 · K > D (단기 상승 우위)"
   },
   "volume": {
-   "today": 1784477,
+   "today": 2674815,
    "ma20": 3696723,
-   "ratio": 0.48,
-   "read": "20일 평균 대비 0.5배 — 감소"
+   "ratio": 0.72,
+   "read": "20일 평균 대비 0.7배 — 평균 수준"
   }
  },
  "repairedDays": [
