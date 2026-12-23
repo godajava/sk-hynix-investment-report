@@ -1,137 +1,127 @@
 {
- "fetchedAt": "2026-12-23 09:03 KST",
+ "fetchedAt": "2026-12-23 15:54 KST",
  "query": "SK하이닉스 when:7d",
  "source": "Google News RSS",
  "items": [
   {
-   "title": "삼성전자 SK하이닉스도 하루만에 15% 숏커버 가능합니다",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5sbVFIXzJ3bUxuMUNKV0lXZlFIbVpDcl9FNEJCQ2xJUHo1UHhad3dpZEZHcnB5bGRpeTU5aUxrNnpmVm9kRFpKTVhZV3JlaS1oVXRLZnFtMlVBakUxY0FreUdYYXVVQjZpdHFDZ283b0zSAXRBVV95cUxNcjVWdXF2bFVZWlNaV3hzY2ZKOEhEYmh3Q3ZHR2tfczh4THhTNDNlVzZ0RGtmRXhTZWUwZFVCMlJKZFFzblZSMk5UdDM5LUdhMXozWmVtaFBldVhSZW5tMEhOUm5rQkRiYWxBZmd3Zm1KUGdvNA?oc=5",
+   "title": "용인 SK하이닉스 건설현장서 40대 노동자 머리 끼임 사고 '중상'",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE82eEhvUmtWTk5Zb2trZW5McjdGaldjdWJCMEZRdF81X3ZFNTVLQ1YtcGYzUDNHdFE3cWs3RXNxWmtTRE1GY3lYNnRQOVlsR256TmlvN0lzYUpHWHNfb2lGOQ?oc=5",
+   "source": "KBC광주방송",
+   "date": "2026-12-23",
+   "datetime": "2026-12-23 15:40 KST",
+   "signal": {
+    "cls": "flat",
+    "label": "중립",
+    "emoji": "⚪"
+   }
+  },
+  {
+   "title": "[곽노정 2기 시험대③] SK하이닉스…차기 대표 후보 3인",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBlcEdWbkNaa1lUNWVIVFlPaHdTQ05yYk9Fc2RtQncyZHdVWkl5RFY4R1lxemF0OEJZeElWVUhJRGJIX1VUYUlTNE4wUUJRYm81T1VvN0NTVUV0eW1qRUl6NGZ0dnNrUExI?oc=5",
+   "source": "자본시장뉴스",
+   "date": "2026-12-23",
+   "datetime": "2026-12-23 15:00 KST",
+   "signal": {
+    "cls": "flat",
+    "label": "중립",
+    "emoji": "⚪"
+   }
+  },
+  {
+   "title": "SK하이닉스, 두산 품 가는 SK실트론서 웨이퍼 구매 36% 확대",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE8yaHlUUDFVTTlqZnlXNG1ZYWdweF9aOVVGYVlHMGRmRHFnaTRYamd5ejRHQzFaZUJScG9DWkEzUDhYQTlla2pfaVhuM19UYXlCTDdqOTVJS2JNaWlx?oc=5",
+   "source": "뉴스핌",
+   "date": "2026-12-23",
+   "datetime": "2026-12-23 14:32 KST",
+   "signal": {
+    "cls": "flat",
+    "label": "중립",
+    "emoji": "⚪"
+   }
+  },
+  {
+   "title": "\"삼성전자·SK하이닉스, 메모리 기초기술 공동 연구해야\"",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9HQXQxVHNxMzBSNndScFlZeWhDUXVvamt1OThCckFNRzhKQzFIQ1psbkY0dzJxbldMWlJpMGpQaHJ6NXBxZzBOTm4tVTJUdU9URXJ2QzVoaFZBNkpUTmExTE55UHhPdlNpZHZuNERtMEw?oc=5",
    "source": "연합인포맥스",
    "date": "2026-12-23",
-   "datetime": "2026-12-23 08:50 KST",
+   "datetime": "2026-12-23 13:34 KST",
    "signal": {
     "cls": "flat",
     "label": "중립",
     "emoji": "⚪"
-   },
-   "summary": "연합인포맥스(12/23)가 삼성전자·SK하이닉스에서 하루 사이 15% 안팎의 숏커버링(공매도 되사기) 반등이 가능하다는 취지로 전했습니다(제목 기준, 원문 미확인). 12/22 외국인 순매도와 급락 뒤 되돌림 가능성을 다룬 기사로 보이나 근거 수치는 확인하지 못했습니다."
+   }
   },
   {
-   "title": "SK하이닉스, 美 실리콘밸리에 AI 반도체 실증시설 구축",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBQQ213ZWRKZVJPeUJqZ0pwOHZ5QnFfODY3NHNpVUp5TEozOVBpQWl6bFBIWHJwekZRdldoWVYzZnVMZkhFQ2x5VFpPaVVEbUUyRnVkRw?oc=5",
-   "source": "이투데이",
+   "title": "삼성전자·SK하이닉스, HBM 경쟁 새 국면···평택·용인 신규 팹 '속도전'",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5tbm1MaURsbGRpaUZGWXF3VUtzQ2xjSkcyenFERFN5bmF6UkJMZlFsSkQyS19rWEd5WUZPU2Z6QUcxQ2RZNGVJZmZMTUdXd3B1X2dVSTZCNUhjcU1RdFBTOXY2NlYzS19tY0tuRHlLT2pRQdIBdkFVX3lxTE8tTWg5aWctc1J3RzZuRGRDOUhOX0VGM29pcUgySFNxLTdkY2l3UUhqc0ZmUEJTMVNVd0R6ZUt4d2JScUNiOERwTFdEUHpiZ1ZoUzVYMG9WdDByYmlFMUhDQ2F6cnBWeFFQSWxyYzBBbnU2ZlNTUFE?oc=5",
+   "source": "시사저널e",
    "date": "2026-12-23",
-   "datetime": "2026-12-23 08:21 KST",
+   "datetime": "2026-12-23 11:15 KST",
    "signal": {
     "cls": "flat",
     "label": "중립",
     "emoji": "⚪"
-   },
-   "summary": "이투데이(12/23)가 SK하이닉스의 美 실리콘밸리 AI 반도체 실증시설 구축을 전했습니다(제목 기준, 12/22 조선일보 단독 ‘AI 테스트베드’와 같은 건으로 보임). 차세대 메모리를 데이터센터 환경에서 검증하는 거점이라 HBM 고객 대응 강화 재료입니다."
+   }
   },
   {
-   "title": "삼성·SK하이닉스도 긴장…반도체 가스조절기가 뭐길래",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9LaWVMSlZuc0FDN0s4UzVpSVFWT3I1RFg5dHgxRjMwV3hWYlZ1VTdacTVUeF9OX0Y3NlBDdTlsZ0FYeW5DcFBsR3lsSWQxLUcyak5LelRERzdkQQ?oc=5",
+   "title": "[장중수급포착] SK하이닉스, 외국인/기관 동시 순매수… 주가 +1.18%",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1SZ2RpZ2pTTS1aT3hXSk1NVk03aWlJUUZlQURMQU1XTFZ6bHFMYjloZC1FdzlubS1kSGs0RjhNQjVzWWVscWlxYXlSN3NzXzNodEVpMjN0Q21nRl9J?oc=5",
+   "source": "뉴스핌",
+   "date": "2026-12-23",
+   "datetime": "2026-12-23 10:17 KST",
+   "signal": {
+    "cls": "up",
+    "label": "호재",
+    "emoji": "🟢"
+   }
+  },
+  {
+   "title": "SK하이닉스, 美 실리콘밸리에 AI 메모리 검증시설 구축",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1zbnA0SHJTeHV1TkhuUDR2MHViOFdRWXZPaDVJeFVxTUx6bElQZzVIUENLTGh3OTlmQ0VTZ196eFFkQWI0OUM5dUFGWEhSYmlPVFk3Nnk0M3RlaWtXWENfWTFtaXg?oc=5",
+   "source": "매일일보",
+   "date": "2026-12-23",
+   "datetime": "2026-12-23 09:59 KST",
+   "signal": {
+    "cls": "flat",
+    "label": "중립",
+    "emoji": "⚪"
+   }
+  },
+  {
+   "title": "[특징주] 삼성전자·SK하이닉스, 美 반도체주 급락에도 동반 '강세'",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPNE5kX255ci1lT0hnbmhqOXlUSU55VF90VXAwLXpfZGwwb3ZHcTNyankzXzdVbmRIYVQzQVBFOWpyRFUzWGQxbkhhNjd1dVZYRjBWNTVncndyQlMxeG9nUXdtVVhfczMzTk1VeDRjZ3lfdTk1d2oyZzFrekNSNE50TU1PaFc?oc=5",
+   "source": "글로벌이코노믹",
+   "date": "2026-12-23",
+   "datetime": "2026-12-23 09:35 KST",
+   "signal": {
+    "cls": "flat",
+    "label": "중립",
+    "emoji": "⚪"
+   }
+  },
+  {
+   "title": "'4950만달러 투자' SK하이닉스, AI 데이터센터 테스트베드 짓는다",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE11WE1nWmwtT3RvaEprMXpzLWdSa2lZWFd6TF8zYUp5Zjg3TzBIMF9qdk5RR2F3MlpyZUk3WTkxc2JRR1QwaU13RlZwdkZUVkVPT3dZZHIzY3VMc0RPc0dkTFZn?oc=5",
+   "source": "이코노미스트",
+   "date": "2026-12-23",
+   "datetime": "2026-12-23 09:31 KST",
+   "signal": {
+    "cls": "flat",
+    "label": "중립",
+    "emoji": "⚪"
+   }
+  },
+  {
+   "title": "초고수들, LG전자·SK하이닉스 ‘콕’…코스피 곱버스 발빠르게 차익실현",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9LZF9VUkxWN0lBaG10S3dRT0N1aHlrb1dIZlZhR3Z1SHFscmxfNm9WTDVaYktCT0ZvWGNmY2FyZUEtRUNNUlhFNUpIUy1PSUVxWU4yTzZxTjFIQQ?oc=5",
    "source": "한국경제",
    "date": "2026-12-23",
-   "datetime": "2026-12-23 08:15 KST",
+   "datetime": "2026-12-23 08:53 KST",
    "signal": {
     "cls": "flat",
     "label": "중립",
     "emoji": "⚪"
-   },
-   "summary": "한국경제(12/23)가 반도체 ‘가스조절기’ 관련 이슈에 삼성전자·SK하이닉스도 긴장한다고 전했습니다(제목 기준, 세부 내용 확인 불가). 공급망·규제 변수로 보이나 실적 영향은 확인하지 못했습니다."
-  },
-  {
-   "title": "SK하이닉스, HBM 공급망 손질…美 의존도 80% 프로브카드, 국산화 나서",
-   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9BRWtGT1FPS1FmWlpTN0tseFdCclhvYnFLck5lcE15a3otdTNYM3JyNEtNbU1majQ3QkhuVUJhM1dKUEljd1pXTFo1TkxSU0k?oc=5",
-   "source": "딜사이트",
-   "date": "2026-12-23",
-   "datetime": "2026-12-23 07:00 KST",
-   "signal": {
-    "cls": "flat",
-    "label": "중립",
-    "emoji": "⚪"
-   },
-   "summary": "딜사이트(12/23)가 SK하이닉스가 美 의존도 80%인 프로브카드(HBM 웨이퍼 테스트 부품) 국산화에 나서 HBM 공급망을 손질한다고 전했습니다(제목 기준). 공급망 리스크 완화 재료이나 효과·시점은 확인하지 못했습니다."
-  },
-  {
-   "title": "SK하이닉스, HBM 점유율 1년 새 12%p 하락…내년 삼성전자에 출하량 1위 내주나",
-   "url": "https://news.google.com/rss/articles/CBMitgJBVV95cUxOS1YtX2xMa0lCbDVYMlhac0JrTmNvSGpvX0xMeWozSjNnT29TMjEtQXVFTmtwRk11amJPQnlrV1JNMEUxNkd4Wmw4aVAtVlowLWZobFpoamt3VDVsendUYkFWSWNtRE9ScnpFcUJrSGVYNUlDMzJKa2E2ZHZJRmw4NjAzWEdXSWQ2eFNIdkNHaUl1WHRqYy1ZR0s3T253UnpaUkh5T3MtNHBkTXNEb1lpTjliZGo2WVJzRjBwVFBjN2xaOENXQlZNckZwSVBYWU1CbEhmc1dkUFJXckVyd2t1OU9uNGNBOVZxYk1CSHpaUmUzdjZiYWxZdVZLRVRBRDNQNFBoOG5oMUI2LXFrb0dpdUlWWW9tSUtGWl9hUHR6eGtMV1JKUHRqcXdjbnBUTUloUzl2bC13?oc=5",
-   "source": "뉴스필드",
-   "date": "2026-12-22",
-   "datetime": "2026-12-22 23:36 KST",
-   "signal": {
-    "cls": "down",
-    "label": "악재",
-    "emoji": "🔴"
-   },
-   "summary": "뉴스필드(12/22 밤)가 SK하이닉스의 HBM 점유율이 1년 새 12%p 하락했고 내년 삼성전자에 출하량 1위를 내줄 수 있다고 전했습니다(제목 기준, 원문 미확인). 12/22 오피니언뉴스의 삼성전자 2027년 HBM 출하량 1위 전망과 같은 맥락입니다."
-  },
-  {
-   "title": "SK하이닉스, ‘AI칩+메모리’ 실전 검증 거점 美에 만든다",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQVGlRQk9CWTJ2Q0JzMmtZTUV4SmUxNDN1ckhVcVdjVEhxZjB3Y09mWk5xZUgwOHNkcndNN2U1OVlETF92RW9Fd2VaZkVhSHIyVEVBUFlYMTFRbWppQko0OTVDQnl2ekRUTDhWMkVKY3FMTkdHVDNUNlF3dlRIdEdHOWJkVkQ?oc=5",
-   "source": "글로벌이코노믹",
-   "date": "2026-12-22",
-   "datetime": "2026-12-22 20:49 KST",
-   "signal": {
-    "cls": "flat",
-    "label": "중립",
-    "emoji": "⚪"
-   },
-   "summary": "글로벌이코노믹(12/22)이 SK하이닉스가 ‘AI칩+메모리’ 실전 검증 거점을 美에 만든다고 전했습니다(제목 기준). 조선일보 12/22 ‘AI 테스트베드’ 단독과 같은 맥락입니다."
-  },
-  {
-   "title": "안성 고삼 주민들, “5년간 오폐수 방류 용인한 셈”...SK하이닉스 방류수 협약 파기 촉구",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE14ekxGV2tfTFlZSFhENEZOblVsVFpqV1A0cTlZZmFNLWIxZlV0Mm1mZ2xEekRob1QyaUFNQ0RreEtpWFZ3TmVfYUNnZXJYUTFkbU9GYWVpbHdGV25ZeVZ5cGVB?oc=5",
-   "source": "경기신문",
-   "date": "2026-12-22",
-   "datetime": "2026-12-22 16:33 KST",
-   "signal": {
-    "cls": "flat",
-    "label": "중립",
-    "emoji": "⚪"
-   },
-   "summary": "경기신문(12/22)이 안성 고삼 주민들이 SK하이닉스 방류수 협약 파기를 촉구한다고 전했습니다(제목 기준). 용인 반도체 클러스터 방류수 관련 지역 민원으로 실적 영향은 제한적일 것으로 보이나 사업 일정 변수입니다."
-  },
-  {
-   "title": "美, 대중 반도체 수출규제 강화…삼성전자·SK하이닉스에도 불똥",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5hRUdESDNzUGM1Q281aGMzRUpfUVQ3c295SVVlRTRpYkIxbVVrUUd2ZklmX0RBcFJKSmVqVzlvYkRIRUtKWnJ4aXpGRzZxTmU0cjlxLXBPMzZxczRVVWxQYUhR?oc=5",
-   "source": "매일신문",
-   "date": "2026-12-22",
-   "datetime": "2026-12-22 16:22 KST",
-   "signal": {
-    "cls": "down",
-    "label": "악재",
-    "emoji": "🔴"
-   },
-   "summary": "매일신문(12/22)이 美 대중 반도체 수출규제 강화(하원 12/21 현지 통과)의 불똥이 삼성전자·SK하이닉스에도 튄다고 전했습니다(제목 기준, 원문 미확인). 중국 공장 장비 반입 불확실성이 핵심으로 F4(정책 리스크) 마감 때 재평가 대상입니다."
-  },
-  {
-   "title": "삼성전자, SK하이닉스 제치고 2027년 글로벌 'HBM 출하량 1위' 등극 전망",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5fNW1PckVMdFV1YThtanFvR2NveVM5ck9wOGMxQk56VmQ3T0tkX1VIT3dxamhqN0UzbEo4dVc4RTBKeXRSSk8tUGEyaVlmMzJ6UWctb0tkLTdOSVlvakZPZU5GV195RFl6cm1MU09HRjlVQQ?oc=5",
-   "source": "오피니언뉴스",
-   "date": "2026-12-22",
-   "datetime": "2026-12-22 15:18 KST",
-   "signal": {
-    "cls": "flat",
-    "label": "중립",
-    "emoji": "⚪"
-   },
-   "summary": "오피니언뉴스(12/22)가 삼성전자가 2027년 글로벌 HBM 출하량 1위에 오를 전망이라고 전했습니다(제목 기준, 원문 미확인). SK하이닉스 점유율 하락 우려 재료로 F1·F2 마감 때 재평가 대상으로만 기록합니다."
-  },
-  {
-   "title": "[곽노정 2기 시험대②] SK하이닉스…범용 D램 원가 숙제",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1QTWtTRUxBZUh0UE5iLWplZFFiX3VTNGJFMEJWVF9MUEhMalJnc19BdGMxY2lxV1JaVFdYVkxkaXdNZlpUc0FaYUU4eVdrbldvalphLURROWpocTJDZmNJNzBYM0sxTnZk?oc=5",
-   "source": "자본시장뉴스",
-   "date": "2026-12-22",
-   "datetime": "2026-12-22 15:00 KST",
-   "signal": {
-    "cls": "flat",
-    "label": "중립",
-    "emoji": "⚪"
-   },
-   "summary": "곽노정 2기 체제 SK하이닉스의 과제로 범용 D램 원가 경쟁력을 짚은 자본시장뉴스 시리즈 기사(제목 기준, 원문 미확인). 수치는 확인하지 못했으며 영향 판단은 하지 않음."
+   }
   }
  ]
 }
