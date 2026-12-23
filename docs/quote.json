@@ -6,7 +6,7 @@
  "change": -5000,
  "changePercent": -0.42,
  "marketTime": "2026-12-23 15:30 KST",
- "fetchedAt": "2026-12-23 15:54 KST",
+ "fetchedAt": "2026-12-23 23:50 KST",
  "days": [
   {
    "date": "2026-12-22",
@@ -22,7 +22,7 @@
    "high": 1215000.0,
    "low": 1172000.0,
    "close": 1177000.0,
-   "volume": 1836278
+   "volume": 1901524
   }
  ],
  "indicators": {
@@ -50,9 +50,9 @@
    "read": "중립 구간 · K > D (단기 상승 우위)"
   },
   "volume": {
-   "today": 1836278,
+   "today": 1901524,
    "ma20": 3540370,
-   "ratio": 0.52,
+   "ratio": 0.54,
    "read": "20일 평균 대비 0.5배 — 감소"
   }
  }

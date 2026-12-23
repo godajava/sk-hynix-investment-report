@@ -1,8 +1,80 @@
 {
- "fetchedAt": "2026-12-23 15:54 KST",
+ "fetchedAt": "2026-12-23 23:50 KST",
  "query": "SK하이닉스 when:7d",
  "source": "Google News RSS",
  "items": [
+  {
+   "title": "SK하이닉스, 서울 강남 옛 르메르디앙호텔 부지 인수…사옥 건립 추진",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOTG1nd2FBYWZyVmY5ZnlhR0xnbkdJZHEzdnlNYWNVT0kxZkN2dTlSR0pzdUliSjNfRlpIU0djMjJmUUZ0Mlh3Wlg1Yl9hUWFVZHlycjZLZDJXck5rVkc1N1hhbnRCUU9hRmY0TERDeE1qM1RpazdTR0FiczcwVFdJYWpTQQ?oc=5",
+   "source": "조선일보",
+   "date": "2026-12-23",
+   "datetime": "2026-12-23 20:18 KST",
+   "signal": {
+    "cls": "up",
+    "label": "호재",
+    "emoji": "🟢"
+   }
+  },
+  {
+   "title": "SK그룹, 서민금융 지원에 800억 원 출연…SK하이닉스 720억 원 부담",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9iMXlWUjdsTk9OUmE0S1l4NGJwMXN5VG9EbkptcjVvSF9RMjluLW5sZ3JVb0M3ajhPcHRJMlRQUC1nMTRCNkxBS3ZZYlFzNDhhMUpUZWYxbUZwQkhzNlpNb21kWl91NVFXeGxqaUtvOXp5Q0V2SHfSAWZBVV95cUxNUEdtSGJDeFJGUDRvT2V0dmthMUY2VUtyTVhtWkJ2Vlo4TjhHQU5TWVJhUllVWXdYQV81WjZvTHU3U09EY2RvSnRkbFRCM29kZGtzZlJNRHFscXpkZ0ItZlVmaUdtdnc?oc=5",
+   "source": "동아일보",
+   "date": "2026-12-23",
+   "datetime": "2026-12-23 17:42 KST",
+   "signal": {
+    "cls": "flat",
+    "label": "중립",
+    "emoji": "⚪"
+   }
+  },
+  {
+   "title": "SK하이닉스, SK하이이엔지에 이천 수처리센터 임대 연장…연간 임대료 1000억 육박",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9wWlIzTjRqdUY0bVBxQ05keTRMYld0NFN2cEd1ZjJjZV94WW5BV2lJVy1vbzBKT1NPRmt4NFlSRkF6RHRscDVNVXlKUzVYMkd0YTB4NG96ZHBuaENLVHYzUmxXTQ?oc=5",
+   "source": "더구루",
+   "date": "2026-12-23",
+   "datetime": "2026-12-23 17:01 KST",
+   "signal": {
+    "cls": "flat",
+    "label": "중립",
+    "emoji": "⚪"
+   }
+  },
+  {
+   "title": "‘18만전자’ 회복…SK하이닉스는 장중 상승분 반납하고 소폭 하락",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9zcW9fOEg5M3JLNGRjRlZhc0hoaWc0ZmloRkh4NkxzdTg3c3poSmpHZVRpQ3NBUGNtQmktMFJ1bXNQUXg5Um9QSDEzQm0zVFd5VUtyWWhxaHhjUG9wYWVGRDRTaVYxR28?oc=5",
+   "source": "강원도민일보",
+   "date": "2026-12-23",
+   "datetime": "2026-12-23 16:07 KST",
+   "signal": {
+    "cls": "up",
+    "label": "호재",
+    "emoji": "🟢"
+   }
+  },
+  {
+   "title": "[경제 PICK] 삼성전자, 결국 SK하이닉스 앞지르나…내년 HBM 세계 1위 뒤집힐 판",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0tYTF2LWs4NjljaW16WFVmcWVtbHVBWEZ1R0wxM1R4UGRmMks1dGwteExEQU5ycGV4YmFiY3pmNDhlMFZXRVNBeE1lUmlDSUUtdTEwSTdFUjQ0cDU2NDFZOGdMUmNUNXJpSW9vNndR?oc=5",
+   "source": "데일리25",
+   "date": "2026-12-23",
+   "datetime": "2026-12-23 16:07 KST",
+   "signal": {
+    "cls": "flat",
+    "label": "중립",
+    "emoji": "⚪"
+   }
+  },
+  {
+   "title": "SK하이닉스, 내년 SK실트론 웨이퍼 4500억원어치 매입",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA3dFgyUVJpR0dxeW5iMlgzR180T2RoOUFqQUk5Z1FvcFIya2xJdHAzRVBjbzVLbkFTRG82N2IzSW55a3E1a0lMMzM2eTJ3UV9KMVQ3NDhfeUJNb0lvMkpONg?oc=5",
+   "source": "아시아경제",
+   "date": "2026-12-23",
+   "datetime": "2026-12-23 16:07 KST",
+   "signal": {
+    "cls": "flat",
+    "label": "중립",
+    "emoji": "⚪"
+   }
+  },
   {
    "title": "용인 SK하이닉스 건설현장서 40대 노동자 머리 끼임 사고 '중상'",
    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE82eEhvUmtWTk5Zb2trZW5McjdGaldjdWJCMEZRdF81X3ZFNTVLQ1YtcGYzUDNHdFE3cWs3RXNxWmtTRE1GY3lYNnRQOVlsR256TmlvN0lzYUpHWHNfb2lGOQ?oc=5",
@@ -17,6 +89,30 @@
    "summary": "용인 SK하이닉스 건설현장에서 40대 노동자가 머리 끼임으로 중상을 입었다는 사고 보도입니다(제목 기준, 원문 미확인). 안전·공기 차질 여부는 확인되지 않았으며 주가·판정과 직접 관련은 낮습니다."
   },
   {
+   "title": "SK하이닉스, 강남 신사옥 매입…삼성전자와 이웃사촌",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1sYkZENnNXVXZzal8wUjBNY0tKUXRuMmhra3ZUME4zbmp5ZXA0N1NIcEVRMmF0T3AwcTNBQlRvUmNjSU15WjhSaTF3cUhKaTRPTmdudkxVWjRtbmJveUE?oc=5",
+   "source": "뉴스톱",
+   "date": "2026-12-23",
+   "datetime": "2026-12-23 15:40 KST",
+   "signal": {
+    "cls": "flat",
+    "label": "중립",
+    "emoji": "⚪"
+   }
+  },
+  {
+   "title": "삼성전자는 28일ㆍSK하이닉스는 내년…‘선배당 후기준일’ 변경에 달라진 배당 공식",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1ZQ05Pb3lGVld4dmZ2aFBFS2pOUGtHa0lYSTY0XzRPMXRoRTFEX1M2N0VySzF6Z1VHazFtVDY4T3M1eVEtaFdCbmNsYVlVYmM2UzB0RzFaMElLTGRmaTlrUTJEQno?oc=5",
+   "source": "매일일보",
+   "date": "2026-12-23",
+   "datetime": "2026-12-23 15:36 KST",
+   "signal": {
+    "cls": "flat",
+    "label": "중립",
+    "emoji": "⚪"
+   }
+  },
+  {
    "title": "[곽노정 2기 시험대③] SK하이닉스…차기 대표 후보 3인",
    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBlcEdWbkNaa1lUNWVIVFlPaHdTQ05yYk9Fc2RtQncyZHdVWkl5RFY4R1lxemF0OEJZeElWVUhJRGJIX1VUYUlTNE4wUUJRYm81T1VvN0NTVUV0eW1qRUl6NGZ0dnNrUExI?oc=5",
    "source": "자본시장뉴스",
@@ -28,110 +124,6 @@
     "emoji": "⚪"
    },
    "summary": "곽노정 대표 2기 시험대 시리즈 3편으로 차기 대표 후보 3인을 다룬 자본시장뉴스 기사입니다(제목 기준, 원문 미확인). 경영진 교체 관련 수치·확정 사실은 확인하지 못했습니다."
-  },
-  {
-   "title": "SK하이닉스, 두산 품 가는 SK실트론서 웨이퍼 구매 36% 확대",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE8yaHlUUDFVTTlqZnlXNG1ZYWdweF9aOVVGYVlHMGRmRHFnaTRYamd5ejRHQzFaZUJScG9DWkEzUDhYQTlla2pfaVhuM19UYXlCTDdqOTVJS2JNaWlx?oc=5",
-   "source": "뉴스핌",
-   "date": "2026-12-23",
-   "datetime": "2026-12-23 14:32 KST",
-   "signal": {
-    "cls": "flat",
-    "label": "중립",
-    "emoji": "⚪"
-   },
-   "summary": "SK하이닉스가 두산 품으로 가는 SK실트론에서 웨이퍼 구매를 36% 확대한다는 뉴스핌 보도입니다(제목 기준, 원문 미확인). 공급망 관련 소식이며 구체 금액·기간은 확인하지 못했습니다."
-  },
-  {
-   "title": "\"삼성전자·SK하이닉스, 메모리 기초기술 공동 연구해야\"",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9HQXQxVHNxMzBSNndScFlZeWhDUXVvamt1OThCckFNRzhKQzFIQ1psbkY0dzJxbldMWlJpMGpQaHJ6NXBxZzBOTm4tVTJUdU9URXJ2QzVoaFZBNkpUTmExTE55UHhPdlNpZHZuNERtMEw?oc=5",
-   "source": "연합인포맥스",
-   "date": "2026-12-23",
-   "datetime": "2026-12-23 13:34 KST",
-   "signal": {
-    "cls": "flat",
-    "label": "중립",
-    "emoji": "⚪"
-   },
-   "summary": "연합인포맥스는 삼성전자·SK하이닉스가 메모리 기초기술을 공동 연구해야 한다는 주장을 전했습니다(제목 기준, 원문 미확인). 중국 추격 대응 맥락으로 보이나 세부 내용은 확인하지 못했습니다."
-  },
-  {
-   "title": "삼성전자·SK하이닉스, HBM 경쟁 새 국면···평택·용인 신규 팹 '속도전'",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5tbm1MaURsbGRpaUZGWXF3VUtzQ2xjSkcyenFERFN5bmF6UkJMZlFsSkQyS19rWEd5WUZPU2Z6QUcxQ2RZNGVJZmZMTUdXd3B1X2dVSTZCNUhjcU1RdFBTOXY2NlYzS19tY0tuRHlLT2pRQdIBdkFVX3lxTE8tTWg5aWctc1J3RzZuRGRDOUhOX0VGM29pcUgySFNxLTdkY2l3UUhqc0ZmUEJTMVNVd0R6ZUt4d2JScUNiOERwTFdEUHpiZ1ZoUzVYMG9WdDByYmlFMUhDQ2F6cnBWeFFQSWxyYzBBbnU2ZlNTUFE?oc=5",
-   "source": "시사저널e",
-   "date": "2026-12-23",
-   "datetime": "2026-12-23 11:15 KST",
-   "signal": {
-    "cls": "flat",
-    "label": "중립",
-    "emoji": "⚪"
-   },
-   "summary": "시사저널e는 삼성전자·SK하이닉스의 HBM 경쟁이 새 국면에 들어서며 평택·용인 신규 팹 건설이 속도를 낸다고 전했습니다(제목 기준, 원문 미확인)."
-  },
-  {
-   "title": "[장중수급포착] SK하이닉스, 외국인/기관 동시 순매수… 주가 +1.18%",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1SZ2RpZ2pTTS1aT3hXSk1NVk03aWlJUUZlQURMQU1XTFZ6bHFMYjloZC1FdzlubS1kSGs0RjhNQjVzWWVscWlxYXlSN3NzXzNodEVpMjN0Q21nRl9J?oc=5",
-   "source": "뉴스핌",
-   "date": "2026-12-23",
-   "datetime": "2026-12-23 10:17 KST",
-   "signal": {
-    "cls": "up",
-    "label": "호재",
-    "emoji": "🟢"
-   },
-   "summary": "뉴스핌 장중수급포착은 SK하이닉스에 외국인·기관이 동시 순매수하며 주가가 +1.18%(10:17 기준)였다고 전했습니다(제목 기준). 마감은 -0.42%로 오전 상승분을 반납했습니다."
-  },
-  {
-   "title": "SK하이닉스, 美 실리콘밸리에 AI 메모리 검증시설 구축",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1zbnA0SHJTeHV1TkhuUDR2MHViOFdRWXZPaDVJeFVxTUx6bElQZzVIUENLTGh3OTlmQ0VTZ196eFFkQWI0OUM5dUFGWEhSYmlPVFk3Nnk0M3RlaWtXWENfWTFtaXg?oc=5",
-   "source": "매일일보",
-   "date": "2026-12-23",
-   "datetime": "2026-12-23 09:59 KST",
-   "signal": {
-    "cls": "flat",
-    "label": "중립",
-    "emoji": "⚪"
-   },
-   "summary": "매일일보는 SK하이닉스가 美 실리콘밸리에 AI 메모리 검증시설을 구축한다고 전했습니다(제목 기준, 원문 미확인). 이코노미스트의 4,950만달러 투자 보도와 같은 건으로 보입니다."
-  },
-  {
-   "title": "[특징주] 삼성전자·SK하이닉스, 美 반도체주 급락에도 동반 '강세'",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPNE5kX255ci1lT0hnbmhqOXlUSU55VF90VXAwLXpfZGwwb3ZHcTNyankzXzdVbmRIYVQzQVBFOWpyRFUzWGQxbkhhNjd1dVZYRjBWNTVncndyQlMxeG9nUXdtVVhfczMzTk1VeDRjZ3lfdTk1d2oyZzFrekNSNE50TU1PaFc?oc=5",
-   "source": "글로벌이코노믹",
-   "date": "2026-12-23",
-   "datetime": "2026-12-23 09:35 KST",
-   "signal": {
-    "cls": "flat",
-    "label": "중립",
-    "emoji": "⚪"
-   },
-   "summary": "글로벌이코노믹 특징주는 美 반도체주가 급락했음에도 삼성전자·SK하이닉스가 동반 강세로 출발했다고 전했습니다(제목 기준, 09:35). SK하이닉스는 장중 고가 121.5만(+2.8%) 뒤 오후 반납해 -0.42%로 마감했습니다."
-  },
-  {
-   "title": "'4950만달러 투자' SK하이닉스, AI 데이터센터 테스트베드 짓는다",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE11WE1nWmwtT3RvaEprMXpzLWdSa2lZWFd6TF8zYUp5Zjg3TzBIMF9qdk5RR2F3MlpyZUk3WTkxc2JRR1QwaU13RlZwdkZUVkVPT3dZZHIzY3VMc0RPc0dkTFZn?oc=5",
-   "source": "이코노미스트",
-   "date": "2026-12-23",
-   "datetime": "2026-12-23 09:31 KST",
-   "signal": {
-    "cls": "flat",
-    "label": "중립",
-    "emoji": "⚪"
-   },
-   "summary": "이코노미스트는 SK하이닉스가 4,950만달러를 투자해 AI 데이터센터 테스트베드를 짓는다고 전했습니다(제목 기준, 원문 미확인). 美 현지 검증시설 구축 보도와 연결됩니다."
-  },
-  {
-   "title": "초고수들, LG전자·SK하이닉스 ‘콕’…코스피 곱버스 발빠르게 차익실현",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9LZF9VUkxWN0lBaG10S3dRT0N1aHlrb1dIZlZhR3Z1SHFscmxfNm9WTDVaYktCT0ZvWGNmY2FyZUEtRUNNUlhFNUpIUy1PSUVxWU4yTzZxTjFIQQ?oc=5",
-   "source": "한국경제",
-   "date": "2026-12-23",
-   "datetime": "2026-12-23 08:53 KST",
-   "signal": {
-    "cls": "flat",
-    "label": "중립",
-    "emoji": "⚪"
-   },
-   "summary": "한국경제는 초고수들이 LG전자·SK하이닉스를 주목하고 코스피 곱버스는 차익실현했다고 전했습니다(제목 기준, 08:53, 원문 미확인). 개인 상위 투자자 매매 동향 기사입니다."
   }
  ]
 }
