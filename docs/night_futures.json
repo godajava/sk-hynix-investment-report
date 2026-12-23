@@ -1,38 +1,38 @@
 {
-  "fetchedAt": "2026-12-23 10:19 KST",
+  "fetchedAt": "2026-12-23 12:38 KST",
   "note": "night_futures=KRX:K2I1!(트레이딩뷰, 20분 지연). 야간 세션(18:00~익일 06:00) 종료 후에는 야간 종가에 해당. 근사 지표이며 투자 판단은 종가 기준.",
   "night_futures": {
     "symbol": "KRX:K2I1!",
     "name": "KOSPI 200 Futures",
-    "last": 802.6,
-    "changePct": 2.18,
-    "change": 17.15,
+    "last": 789.4,
+    "changePct": 0.5,
+    "change": 3.95,
     "open": 782.25,
     "high": 809.25,
     "low": 772.5,
-    "volume": 48844,
+    "volume": 83095,
     "mode": "delayed_streaming_1200",
-    "perfWPct": 5.47,
-    "perf1MPct": 6.62,
-    "updateTime": 1797986782.868073,
-    "updateTimeKST": "12-23 09:46:22"
+    "perfWPct": 3.73,
+    "perf1MPct": 4.87,
+    "updateTime": 1797995181.784703,
+    "updateTimeKST": "12-23 12:06:21"
   },
   "night_futures_next": null,
   "kospi200_cash": {
     "symbol": "KRX:KOSPI200",
     "name": "KOSPI 200 Index",
-    "last": 804.88,
-    "changePct": 1.62,
-    "change": 12.86,
+    "last": 794.76,
+    "changePct": 0.35,
+    "change": 2.74,
     "open": 796.13,
     "high": 814.63,
-    "low": 795.53,
+    "low": 792.23,
     "volume": null,
     "mode": "streaming",
-    "perfWPct": 8.06,
-    "perf1MPct": 9.68,
-    "updateTime": 1797988207.408488,
-    "updateTimeKST": "12-23 10:10:07"
+    "perfWPct": 6.7,
+    "perf1MPct": 8.3,
+    "updateTime": 1797996608.398831,
+    "updateTimeKST": "12-23 12:30:08"
   },
   "sox": {
     "symbol": "NASDAQ:SOX",
@@ -59,12 +59,12 @@
     "open": 24737.41,
     "high": 24793.6,
     "low": 24559.45,
-    "volume": 7149673335,
+    "volume": 7149675502,
     "mode": "delayed_streaming_900",
     "perfWPct": 5.19,
     "perf1MPct": 4.89,
-    "updateTime": 1797987600.66656,
-    "updateTimeKST": "12-23 10:00:00"
+    "updateTime": 1797989231.325554,
+    "updateTimeKST": "12-23 10:27:11"
   },
   "sp500": {
     "symbol": "SP:SPX",
@@ -95,8 +95,8 @@
     "mode": "delayed_streaming_900",
     "perfWPct": 2.18,
     "perf1MPct": 16.3,
-    "updateTime": 1797987409.586874,
-    "updateTimeKST": "12-23 09:56:49"
+    "updateTime": 1797987599.747405,
+    "updateTimeKST": "12-23 09:59:59"
   },
   "nvidia": {
     "symbol": "NASDAQ:NVDA",
@@ -127,88 +127,88 @@
     "mode": "delayed_streaming_900",
     "perfWPct": 3.81,
     "perf1MPct": -5.62,
-    "updateTime": 1797986920.790875,
-    "updateTimeKST": "12-23 09:48:40"
+    "updateTime": 1797987587.130251,
+    "updateTimeKST": "12-23 09:59:47"
   },
   "usdkrw": {
     "symbol": "FX_IDC:USDKRW",
     "name": "U.S. DOLLAR / SOUTH KOREAN WON",
-    "last": 1336.58,
-    "changePct": -0.02,
-    "change": -0.27,
+    "last": 1337.72,
+    "changePct": 0.07,
+    "change": 0.87,
     "open": 1336.82,
     "high": 1340.18,
     "low": 1335.41,
     "volume": 0,
     "mode": "streaming",
-    "perfWPct": -0.23,
-    "perf1MPct": -0.71,
-    "updateTime": 1797988120.257488,
-    "updateTimeKST": "12-23 10:08:40"
+    "perfWPct": -0.15,
+    "perf1MPct": -0.62,
+    "updateTime": 1797996517.908409,
+    "updateTimeKST": "12-23 12:28:37"
   },
   "sk_hynix": {
     "symbol": "KRX:000660",
     "name": "SK hynix Inc.",
-    "last": 1203000.0,
-    "changePct": 1.78,
-    "change": 21000.0,
+    "last": 1185000.0,
+    "changePct": 0.25,
+    "change": 3000.0,
     "open": 1188000.0,
     "high": 1215000.0,
-    "low": 1186000.0,
-    "volume": 438852,
+    "low": 1177000.0,
+    "volume": 847402,
     "mode": "delayed_streaming_1200",
-    "perfWPct": 8.38,
-    "perf1MPct": 11.49,
-    "updateTime": 1797986465.023087,
-    "updateTimeKST": "12-23 09:41:05"
+    "perfWPct": 6.58,
+    "perf1MPct": 9.64,
+    "updateTime": 1797994865.670045,
+    "updateTimeKST": "12-23 12:01:05"
   },
   "samsung": {
     "symbol": "KRX:005930",
     "name": "Samsung Electronics Co., Ltd.",
-    "last": 183700.0,
-    "changePct": 2.68,
-    "change": 4800.0,
+    "last": 180200.0,
+    "changePct": 0.73,
+    "change": 1300.0,
     "open": 180600.0,
     "high": 185700.0,
-    "low": 179900.0,
-    "volume": 5000835,
+    "low": 179200.0,
+    "volume": 8954509,
     "mode": "delayed_streaming_1200",
-    "perfWPct": 9.67,
-    "perf1MPct": 3.43,
-    "updateTime": 1797986465.104647,
-    "updateTimeKST": "12-23 09:41:05"
+    "perfWPct": 7.58,
+    "perf1MPct": 1.46,
+    "updateTime": 1797994865.670045,
+    "updateTimeKST": "12-23 12:01:05"
   },
   "kospi": {
     "symbol": "KRX:KOSPI",
     "name": "KOSPI Composite Index",
-    "last": 5252.38,
-    "changePct": 1.53,
-    "change": 79.34,
+    "last": 5192.46,
+    "changePct": 0.37,
+    "change": 19.05,
     "open": 5200.64,
     "high": 5312.77,
-    "low": 5198.95,
+    "low": 5177.49,
     "volume": null,
     "mode": "streaming",
-    "perfWPct": 7.57,
-    "perf1MPct": 10.94,
-    "updateTime": 1797988610.400486,
-    "updateTimeKST": "12-23 10:16:50"
+    "perfWPct": 6.33,
+    "perf1MPct": 9.66,
+    "updateTime": 1797997010.418083,
+    "updateTimeKST": "12-23 12:36:50"
   },
   "kosdaq": {
     "symbol": "KRX:KOSDAQ",
     "name": "KOSDAQ Composite Index",
-    "last": 742.54,
-    "changePct": -0.23,
-    "change": -1.73,
+    "last": 734.75,
+    "changePct": -1.28,
+    "change": -9.52,
     "open": 745.65,
     "high": 747.13,
-    "low": 740.23,
+    "low": 732.85,
     "volume": null,
     "mode": "streaming",
-    "perfWPct": 1.47,
-    "perf1MPct": 16.95,
-    "updateTime": 1797988610.481316,
-    "updateTimeKST": "12-23 10:16:50"
+    "perfWPct": 0.41,
+    "perf1MPct": 15.72,
+    "updateTime": 1797997010.499011,
+    "updateTimeKST": "12-23 12:36:50"
   },
   "vix": {
     "symbol": "CBOE:VIX",
@@ -239,8 +239,8 @@
     "mode": "delayed_streaming_900",
     "perfWPct": 2.81,
     "perf1MPct": -3.21,
-    "updateTime": 1797986776.909578,
-    "updateTimeKST": "12-23 09:46:16"
+    "updateTime": 1797987599.56625,
+    "updateTimeKST": "12-23 09:59:59"
   },
   "msft": {
     "symbol": "NASDAQ:MSFT",
@@ -255,8 +255,8 @@
     "mode": "delayed_streaming_900",
     "perfWPct": 5.73,
     "perf1MPct": -7.05,
-    "updateTime": 1797987010.483083,
-    "updateTimeKST": "12-23 09:50:10"
+    "updateTime": 1797987599.506202,
+    "updateTimeKST": "12-23 09:59:59"
   },
   "googl": {
     "symbol": "NASDAQ:GOOGL",
@@ -271,8 +271,8 @@
     "mode": "delayed_streaming_900",
     "perfWPct": 7.84,
     "perf1MPct": 5.62,
-    "updateTime": 1797986926.194415,
-    "updateTimeKST": "12-23 09:48:46"
+    "updateTime": 1797987598.477749,
+    "updateTimeKST": "12-23 09:59:58"
   },
   "amzn": {
     "symbol": "NASDAQ:AMZN",
@@ -319,8 +319,8 @@
     "mode": "delayed_streaming_900",
     "perfWPct": 4.38,
     "perf1MPct": 5.87,
-    "updateTime": 1797987598.43746,
-    "updateTimeKST": "12-23 09:59:58"
+    "updateTime": 1797987599.506202,
+    "updateTimeKST": "12-23 09:59:59"
   },
   "avgo": {
     "symbol": "NASDAQ:AVGO",
@@ -335,8 +335,8 @@
     "mode": "delayed_streaming_900",
     "perfWPct": 10.36,
     "perf1MPct": 13.39,
-    "updateTime": 1797987396.706133,
-    "updateTimeKST": "12-23 09:56:36"
+    "updateTime": 1797987599.807711,
+    "updateTimeKST": "12-23 09:59:59"
   },
   "amd": {
     "symbol": "NASDAQ:AMD",
@@ -351,8 +351,8 @@
     "mode": "delayed_streaming_900",
     "perfWPct": 15.84,
     "perf1MPct": 0.83,
-    "updateTime": 1797987078.982918,
-    "updateTimeKST": "12-23 09:51:18"
+    "updateTime": 1797987598.296551,
+    "updateTimeKST": "12-23 09:59:58"
   },
   "qcom": {
     "symbol": "NASDAQ:QCOM",
@@ -388,10 +388,10 @@
   },
   "day_futures_naver": {
     "month": "27.03.",
-    "last": "802.75",
-    "changePct": "2.20",
+    "last": "790.20",
+    "changePct": "0.60",
     "status": "OPEN",
-    "tradedAt": "2026-12-23T09:59:59+09:00"
+    "tradedAt": "2026-12-23T12:17:59+09:00"
   },
   "sox_naver": {
     "last": "9,662.64",
