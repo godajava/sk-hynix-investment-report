@@ -1,137 +1,127 @@
 {
- "fetchedAt": "2026-12-24 15:54 KST",
+ "fetchedAt": "2026-12-24 23:47 KST",
  "query": "SK하이닉스 when:7d",
  "source": "Google News RSS",
  "items": [
   {
-   "title": "SK하이닉스, 르메르디앙호텔 부지 매입…강남 신사옥 짓는다",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBUb3JyZ1dmU043ZUZsWWZOazlFdUhibFZ2Z2dlV2xuZ19PYUQ2SlFxTzZwYUpNYnBQOFJwNFU5T2tLb3ZKZkZKZUpoQkpSNjJ5b0NNWHIzT2VaMlFkcFZWbWswb21IMDBsbGNzdTMxdVk?oc=5",
-   "source": "연합인포맥스",
+   "title": "SK하이닉스, AI에 13조 원 투자…‘제2의 엔비디아’ 될까",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBzRWVnNG9wUzFNUjR6aW5fbG5TbFBnc3RlOHVJMTRrWUxHekF6dGl3clRDd0NVYkYzektzSW1LMVF5STFQMVdVQUZNT2UwaUxqR1B6aWM0OHpmM0E?oc=5",
+   "source": "KBS 뉴스",
    "date": "2026-12-24",
-   "datetime": "2026-12-24 15:37 KST",
+   "datetime": "2026-12-24 21:25 KST",
    "signal": {
     "cls": "flat",
     "label": "중립",
     "emoji": "⚪"
-   },
-   "summary": "연합인포맥스는 SK하이닉스가 르메르디앙호텔 부지를 매입해 강남 신사옥을 짓는다고 전했습니다(제목 기준, 원문 미확인). 금액·일정은 확인하지 못했고 주가·판정과 직접 관련은 낮습니다."
+   }
   },
   {
-   "title": "반도체로 벌고 투자로 불린다⋯SK하이닉스, AI에 13.4조 베팅",
-   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9PeEM1TXppWEExcG1xMlBMMjVxMkRGbmg4WGgwSmRid2pKOUY1Ung0NDZJVFNIM1hwWkJHOG96RkR6VEM2c2xSTXdNSQ?oc=5",
-   "source": "아이뉴스24",
+   "title": "[기업] SK하이닉스 서울 강남 부지 매입...\"신사옥 추진\"",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9YaS1MbEFTLUJSSU4wOXF6MmpERHpoZklBUTI3NjNuUWtEQS1tSHpyNWRBNGF5WDV5NU9OV0g2OTRFcjItYzN5THFkTUJTck5xNVdTSW5XMmpkRUxpUWdyQ0JzanI0bjRpUzNiQ1I3NHl1TkdQcnc?oc=5",
+   "source": "YTN",
    "date": "2026-12-24",
-   "datetime": "2026-12-24 15:01 KST",
+   "datetime": "2026-12-24 18:21 KST",
    "signal": {
     "cls": "flat",
     "label": "중립",
     "emoji": "⚪"
-   },
-   "summary": "아이뉴스24는 SK하이닉스가 AI 분야에 13.4조원을 투자한다고 전했습니다(제목 기준, 원문 미확인). 본업 수익을 AI·반도체 펀드 출자로 굴린다는 내용으로 이날 동일 건 보도가 이어졌습니다."
+   }
   },
   {
-   "title": "SK하이닉스 ”AI 생태계 키운다“…13.4조원 AI·반도체 펀드에 출자",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBvUXRTREhtYTBPd1VzSVBLY3VBVG1sSFFhY1Jpcndza0d3MGlITmJQWTY3NnlqOGFYYXlvRkdVeVJmUlZEVnd1ck1xNm9fNTd3RmVaQQ?oc=5",
-   "source": "JTBC",
+   "title": "메모리로 번 돈 다시 AI에 베팅…SK하이닉스, 13조4000억 펀드 출자",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE91Zm5TelA4cTZiQlNCUlg5XzFrMTE1WU9yQktMSEhwaXhsdjU0elJDQ0tEQnRKQjNkUmR0MUR3cmo0dE1ydHBRemhTLVFiLV9iT1JDRnR3?oc=5",
+   "source": "중앙일보",
    "date": "2026-12-24",
-   "datetime": "2026-12-24 14:49 KST",
+   "datetime": "2026-12-24 17:31 KST",
    "signal": {
     "cls": "flat",
     "label": "중립",
     "emoji": "⚪"
-   },
-   "summary": "JTBC는 SK하이닉스가 13.4조원 규모 AI·반도체 펀드에 출자한다고 전했습니다(제목 기준, 원문 미확인). 생태계 육성 목적으로 소개됐으며 세부 조건은 확인하지 못했습니다."
+   }
   },
   {
-   "title": "SK하이닉스, AI·반도체 펀드에 100억 달러 출자…자금 운용 다각화",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1fTWlxV2xtWmZsdU9MQk4tdzNDZS1qdDBwZUwyeTdHMk4tZ3V3NVgzSDQ5R2xZOExnNjFPaWRmUHN3aU1mY2Z2NzM4bDFJV0JJNGc?oc=5",
-   "source": "더나은미래",
+   "title": "SK하이닉스 강남 신사옥, 개발계획 조정 여부 주목",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE54bzF6TVJDeVR2SHFvb1dQa19WWTdBdE5vVF93NWQzU0w2UXFJWHk2VzVPU2ZUOFcxMm1BQmxxdFZZaFZnRFBHRlowUFBvWHRuV1hETVB6Tms2cnRUX3h4T29PVXo?oc=5",
+   "source": "매일일보",
    "date": "2026-12-24",
-   "datetime": "2026-12-24 13:20 KST",
+   "datetime": "2026-12-24 17:07 KST",
    "signal": {
     "cls": "flat",
     "label": "중립",
     "emoji": "⚪"
-   },
-   "summary": "더나은미래는 SK하이닉스가 AI·반도체 펀드에 100억달러(약 13.4조원)를 출자해 자금 운용을 다각화한다고 전했습니다(제목 기준, 원문 미확인)."
+   }
   },
   {
-   "title": "SK하이닉스, AI 펀드에 13.4조 출자…잉여 현금으로 중장기 투자(종합)",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQUXlhV0dsbDRpbDBtX3d4dk5ZZExOeFg2OS1VSjZ5WVplWXdxMUVENW9oVWJvNGVudXd1WUxIeURTbEJuNVA5bVR0T3VEVXo2WUNyNkFMdGFLMEpKcWRlYjhQQnRPSE9tLXFkQ013WV83c0g4QWJhVXhTbUhTV05QT2k3YzM?oc=5",
-   "source": "글로벌이코노믹",
-   "date": "2026-12-24",
-   "datetime": "2026-12-24 10:45 KST",
-   "signal": {
-    "cls": "flat",
-    "label": "중립",
-    "emoji": "⚪"
-   },
-   "summary": "글로벌이코노믹은 SK하이닉스가 잉여 현금으로 AI 펀드에 13.4조원을 출자한다고 전했습니다(제목 기준, 원문 미확인). 중장기 투자 성격이며 주주환원 영향은 확인하지 못했습니다."
-  },
-  {
-   "title": "서울대도 반도체 계약학과 추진⋯삼성전자·SK하이닉스 채용 연계",
-   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1xSHVhV09OdDd6ZGZoRW4tVUtWdXJrU2g1cGlCbGFyb0NmZ2tCc0gwYUZ2N21xdDBMVS1UbkFuVy1RdDNPRmdaTmhzOA?oc=5",
-   "source": "아이뉴스24",
-   "date": "2026-12-24",
-   "datetime": "2026-12-24 10:40 KST",
-   "signal": {
-    "cls": "flat",
-    "label": "중립",
-    "emoji": "⚪"
-   },
-   "summary": "아이뉴스24는 서울대가 삼성전자·SK하이닉스 채용과 연계한 반도체 계약학과를 추진한다고 전했습니다(제목 기준, 원문 미확인). 인력 수급 관련 소식으로 주가 영향은 낮습니다."
-  },
-  {
-   "title": "SK하이닉스, 여유자금 13조 AI 주식에 투자한다",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE05Tl91aGxEdWxYWnRuV0lmNG9pbG44a2d6U0RQMWlBbktJYTdGcDlqWTBFblZHUFduNFNFNzZTb2M5NWFWRjRkY21MSHBKMnNmUTAtMmtHY1BKOWhLV1lVdlhEWndNYmxGU0pLVA?oc=5",
-   "source": "비즈워치",
-   "date": "2026-12-24",
-   "datetime": "2026-12-24 10:30 KST",
-   "signal": {
-    "cls": "flat",
-    "label": "중립",
-    "emoji": "⚪"
-   },
-   "summary": "비즈워치는 SK하이닉스가 여유자금 13조원을 AI 관련 주식에 투자한다고 전했습니다(제목 기준, 원문 미확인). 투자 대상·비중은 확인하지 못했습니다."
-  },
-  {
-   "title": "SK하이닉스, AI·반도체 펀드에 13조 베팅…내 배당금 줄어들까?",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE04QndPUUducVNPdHI1YmNNVDl4SHU1RE9Xb3VmbTQ5dV9NRVRaQkYwNVVwQUtfWU1FMEJEWm5HN3JkNGF5TGtxR09FcWtLOWpmaVlZdWpzLVVVNTlqVEVj?oc=5",
+   "title": "SK하이닉스, 'SK' 두 글자 쓰는 데 내년 6532억 낸다",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9jZVlDbGZFOUZ2bDJKQXd6TUNyWEtvTTNrMVRXS1pBRmZBTzdLdDZhNnBPalRrbTFrWjFhWTN6QTlEWFBPQzFydjFVb3JRalVNSnNmd0RzaU9ZbGJYczdJ?oc=5",
    "source": "조세일보",
    "date": "2026-12-24",
-   "datetime": "2026-12-24 10:05 KST",
+   "datetime": "2026-12-24 16:47 KST",
    "signal": {
     "cls": "flat",
     "label": "중립",
     "emoji": "⚪"
-   },
-   "summary": "조세일보는 SK하이닉스의 AI·반도체 펀드 13조원 출자가 배당에 미칠 영향을 다뤘습니다(제목 기준, 원문 미확인). 배당 감소 여부는 확인하지 못했습니다."
+   }
   },
   {
-   "title": "SK하이닉스, 13조4000억 현금 투자…AI산업 장기성장·투자수익 제고",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9GOFp2dmNIejRQVGZ6eS1COUs4cS16UDlDU3FsQmY4VXMyRm5TRWFnSFdTVmtkSEVMbDNmaVhPUUdfdzRmMWluNFJQWnM3Wlg3Y3B2cm9Bb0trdEtncjRRSmRTNE1hZ0tzaE9lV1o0R1g?oc=5",
-   "source": "신아일보",
+   "title": "SK하이닉스, AI·반도체 펀드에 내년 100억 달러 출자",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBEMFRrX3FWMmJRVURzYl85WjBnMmpsQnZBOV9CUFktOFFMUk11UGpYdEt6em04MHc2MkJoa0UwaDlaRjMySFo3dEk1RzNDeVR1OUxVbzk0MGdCcVhENC1haWsyYmNhc2FQanJwRkRzekg3ZjhlbXfSAWZBVV95cUxQcDAwaFVqcXFtUnRNS185MzBNYWdpeG5VOXdXcUJDSE1ncXpMdGVfUzctcXhSWjM1VExNbzFNcXNIQS1GdEgzNG1EYk9kUXl5cHhmT3VySHhDa1Y2aTV5ZjRqNGdQN0E?oc=5",
+   "source": "동아일보",
    "date": "2026-12-24",
-   "datetime": "2026-12-24 09:40 KST",
+   "datetime": "2026-12-24 16:43 KST",
+   "signal": {
+    "cls": "flat",
+    "label": "중립",
+    "emoji": "⚪"
+   }
+  },
+  {
+   "title": "[특징주] 삼전·닉스, 트럼프 반도체 수출통제 제동에 상승 마감(종합)",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE43Y2MwRnF1Wlp4Y3ZFRmFDdnJKRDFjcDA4X3h3aF94eFRzMXQxREFyR0xYSmlpYnJXX05MUEx6OXhjYkVnbXdOVHEwSGRpN193UHdJb2QtclR2cWvSAWBBVV95cUxNT3gzaC1RYXFCeXI2Nl9jSkk1Ym92MTNwZm9SR1lhMUFsTVZuejlZM2dNMEdDQWZ0QXlOdEFfTlZsWUN6b3JtNDkzZ3JDUzc1ZGxMYnl0TnRYeUd4RWxRZHk?oc=5",
+   "source": "연합뉴스",
+   "date": "2026-12-24",
+   "datetime": "2026-12-24 16:16 KST",
    "signal": {
     "cls": "up",
     "label": "호재",
     "emoji": "🟢"
-   },
-   "summary": "신아일보는 SK하이닉스가 13조4,000억원 현금을 투자해 AI 산업 성장과 투자수익 제고를 노린다고 전했습니다(제목 기준, 원문 미확인)."
+   }
   },
   {
-   "title": "SK하이닉스, 여윳돈 13조원 AI·반도체에 굴린다(종합)",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1PeDQ0Z2FvV2JicFFuWDQzWFRQSmRibTdCLVZVb2dENlIyU3JDSUhycGVJZS13MDJQbnFISDJzek1pNlAwQkxxaTZ5WTR6ek1UaDhndS10S2VTR2pnX2NjMkV4Q3dJcVUtcDJHR19yZXA?oc=5",
-   "source": "연합인포맥스",
+   "title": "SK하이닉스, 순현금 99조원…AI 호황에 달라진 돈 쓰는 법",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1PbE83UW5IdHZjX1EyVmdVTm94QnlIa2w5RHk5NHFsUExWNUVSaDRjOWNCV0NEZW9CVC12SWdfNkszVUZtS3NYUktsNTFnejZrV0NCVS01ekcwSHNJZmhRQjdza2xPS09ZeXBjVDQ1YWlLYnfSAXdBVV95cUxOR18zYXhYYnU2YXRGRzk5SjM4QmFxaXhuaFBRa3VNU2h0endzbjZqZEZ3S3JXbDM5bGtRdUVQLThjVFdYSUd1M2hZNTVaSUFiQVA5Q1FSa2lqa0ZHd3pJbDNwUWlzRkZ0UEdjTVEtMWVjYjlOekM0Zw?oc=5",
+   "source": "스트레이트뉴스",
    "date": "2026-12-24",
-   "datetime": "2026-12-24 08:46 KST",
+   "datetime": "2026-12-24 16:06 KST",
    "signal": {
     "cls": "flat",
     "label": "중립",
     "emoji": "⚪"
-   },
-   "summary": "연합인포맥스는 SK하이닉스가 여윳돈 13조원을 AI·반도체에 투자한다고 전했습니다(제목 기준, 원문 미확인). 동일 건의 종합 보도입니다."
+   }
+  },
+  {
+   "title": "SK하이닉스, 강남 르메르디앙 부지 샀다… 1.3조 신용공여 현대건설 숨통",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQaEpaZXpCS2Q0MVRjWGVqSGpvcy1XX1dfUEtfYUZ6WFBIbjZVTHpHdHQ2dm5GeDdfN3NWY0QzOVJqbWM4WndObTkwTUpNTExZdEVqSndPMmdIQ3FkZWRfU1dySEg5dXBwTTNuVmdGQ0dZMGNycUUtSUE1bWFmWmp0N2puSC3SAZgBQVVfeXFMTmJZWmNseGRoak9VSVpVWU1LdEhxVDA2aTFXc1Qya3BfclZUMUVjQnhhY1laQkhhRW9MT3I0YzhYNVJzdklxT09lUXh2V0dxdlJSczFLdWNEV1NRbzZZUW5CVDJnNWpsWVNuSllIV0VmSzhVMVBCVlpNdTdpb0hLQl92NzlZeWh1LUZ2UEhGOHVkY0pzMV9Sdlk?oc=5",
+   "source": "Chosunbiz",
+   "date": "2026-12-24",
+   "datetime": "2026-12-24 15:47 KST",
+   "signal": {
+    "cls": "flat",
+    "label": "중립",
+    "emoji": "⚪"
+   }
+  },
+  {
+   "title": "SK하이닉스, 강남에 신사옥 짓는다…11년 만 복귀 추진",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5HazlZQXF5NEt3RkZITF94S0xRRG0wS2liWERORF94LWpsRkRZdUZDRG12SmNXdlJJWDNaUXhsZ3oyZFh0YS1BSjZHY2RzWVBkeEHSAVNBVV95cUxPVWJ3RFJ6VThfVDRMbFlYRlhLcFZOSlNialk0c3liLTFSbGJtc3BucVJWbVdhcFRyNWs1VFlRU1VmZnQ0LVNjZFdpeUx2dWFLd2oyYw?oc=5",
+   "source": "서울경제",
+   "date": "2026-12-24",
+   "datetime": "2026-12-24 15:06 KST",
+   "signal": {
+    "cls": "flat",
+    "label": "중립",
+    "emoji": "⚪"
+   }
   }
  ]
 }
