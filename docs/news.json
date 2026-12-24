@@ -1,137 +1,127 @@
 {
- "fetchedAt": "2026-12-23 23:50 KST",
+ "fetchedAt": "2026-12-24 15:54 KST",
  "query": "SK하이닉스 when:7d",
  "source": "Google News RSS",
  "items": [
   {
-   "title": "SK하이닉스, 서울 강남 옛 르메르디앙호텔 부지 인수…사옥 건립 추진",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOTG1nd2FBYWZyVmY5ZnlhR0xnbkdJZHEzdnlNYWNVT0kxZkN2dTlSR0pzdUliSjNfRlpIU0djMjJmUUZ0Mlh3Wlg1Yl9hUWFVZHlycjZLZDJXck5rVkc1N1hhbnRCUU9hRmY0TERDeE1qM1RpazdTR0FiczcwVFdJYWpTQQ?oc=5",
-   "source": "조선일보",
-   "date": "2026-12-23",
-   "datetime": "2026-12-23 20:18 KST",
+   "title": "SK하이닉스, 르메르디앙호텔 부지 매입…강남 신사옥 짓는다",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBUb3JyZ1dmU043ZUZsWWZOazlFdUhibFZ2Z2dlV2xuZ19PYUQ2SlFxTzZwYUpNYnBQOFJwNFU5T2tLb3ZKZkZKZUpoQkpSNjJ5b0NNWHIzT2VaMlFkcFZWbWswb21IMDBsbGNzdTMxdVk?oc=5",
+   "source": "연합인포맥스",
+   "date": "2026-12-24",
+   "datetime": "2026-12-24 15:37 KST",
+   "signal": {
+    "cls": "flat",
+    "label": "중립",
+    "emoji": "⚪"
+   }
+  },
+  {
+   "title": "반도체로 벌고 투자로 불린다⋯SK하이닉스, AI에 13.4조 베팅",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9PeEM1TXppWEExcG1xMlBMMjVxMkRGbmg4WGgwSmRid2pKOUY1Ung0NDZJVFNIM1hwWkJHOG96RkR6VEM2c2xSTXdNSQ?oc=5",
+   "source": "아이뉴스24",
+   "date": "2026-12-24",
+   "datetime": "2026-12-24 15:01 KST",
+   "signal": {
+    "cls": "flat",
+    "label": "중립",
+    "emoji": "⚪"
+   }
+  },
+  {
+   "title": "SK하이닉스 ”AI 생태계 키운다“…13.4조원 AI·반도체 펀드에 출자",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBvUXRTREhtYTBPd1VzSVBLY3VBVG1sSFFhY1Jpcndza0d3MGlITmJQWTY3NnlqOGFYYXlvRkdVeVJmUlZEVnd1ck1xNm9fNTd3RmVaQQ?oc=5",
+   "source": "JTBC",
+   "date": "2026-12-24",
+   "datetime": "2026-12-24 14:49 KST",
+   "signal": {
+    "cls": "flat",
+    "label": "중립",
+    "emoji": "⚪"
+   }
+  },
+  {
+   "title": "SK하이닉스, AI·반도체 펀드에 100억 달러 출자…자금 운용 다각화",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1fTWlxV2xtWmZsdU9MQk4tdzNDZS1qdDBwZUwyeTdHMk4tZ3V3NVgzSDQ5R2xZOExnNjFPaWRmUHN3aU1mY2Z2NzM4bDFJV0JJNGc?oc=5",
+   "source": "더나은미래",
+   "date": "2026-12-24",
+   "datetime": "2026-12-24 13:20 KST",
+   "signal": {
+    "cls": "flat",
+    "label": "중립",
+    "emoji": "⚪"
+   }
+  },
+  {
+   "title": "SK하이닉스, AI 펀드에 13.4조 출자…잉여 현금으로 중장기 투자(종합)",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQUXlhV0dsbDRpbDBtX3d4dk5ZZExOeFg2OS1VSjZ5WVplWXdxMUVENW9oVWJvNGVudXd1WUxIeURTbEJuNVA5bVR0T3VEVXo2WUNyNkFMdGFLMEpKcWRlYjhQQnRPSE9tLXFkQ013WV83c0g4QWJhVXhTbUhTV05QT2k3YzM?oc=5",
+   "source": "글로벌이코노믹",
+   "date": "2026-12-24",
+   "datetime": "2026-12-24 10:45 KST",
+   "signal": {
+    "cls": "flat",
+    "label": "중립",
+    "emoji": "⚪"
+   }
+  },
+  {
+   "title": "서울대도 반도체 계약학과 추진⋯삼성전자·SK하이닉스 채용 연계",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1xSHVhV09OdDd6ZGZoRW4tVUtWdXJrU2g1cGlCbGFyb0NmZ2tCc0gwYUZ2N21xdDBMVS1UbkFuVy1RdDNPRmdaTmhzOA?oc=5",
+   "source": "아이뉴스24",
+   "date": "2026-12-24",
+   "datetime": "2026-12-24 10:40 KST",
+   "signal": {
+    "cls": "flat",
+    "label": "중립",
+    "emoji": "⚪"
+   }
+  },
+  {
+   "title": "SK하이닉스, 여유자금 13조 AI 주식에 투자한다",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE05Tl91aGxEdWxYWnRuV0lmNG9pbG44a2d6U0RQMWlBbktJYTdGcDlqWTBFblZHUFduNFNFNzZTb2M5NWFWRjRkY21MSHBKMnNmUTAtMmtHY1BKOWhLV1lVdlhEWndNYmxGU0pLVA?oc=5",
+   "source": "비즈워치",
+   "date": "2026-12-24",
+   "datetime": "2026-12-24 10:30 KST",
+   "signal": {
+    "cls": "flat",
+    "label": "중립",
+    "emoji": "⚪"
+   }
+  },
+  {
+   "title": "SK하이닉스, AI·반도체 펀드에 13조 베팅…내 배당금 줄어들까?",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE04QndPUUducVNPdHI1YmNNVDl4SHU1RE9Xb3VmbTQ5dV9NRVRaQkYwNVVwQUtfWU1FMEJEWm5HN3JkNGF5TGtxR09FcWtLOWpmaVlZdWpzLVVVNTlqVEVj?oc=5",
+   "source": "조세일보",
+   "date": "2026-12-24",
+   "datetime": "2026-12-24 10:05 KST",
+   "signal": {
+    "cls": "flat",
+    "label": "중립",
+    "emoji": "⚪"
+   }
+  },
+  {
+   "title": "SK하이닉스, 13조4000억 현금 투자…AI산업 장기성장·투자수익 제고",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9GOFp2dmNIejRQVGZ6eS1COUs4cS16UDlDU3FsQmY4VXMyRm5TRWFnSFdTVmtkSEVMbDNmaVhPUUdfdzRmMWluNFJQWnM3Wlg3Y3B2cm9Bb0trdEtncjRRSmRTNE1hZ0tzaE9lV1o0R1g?oc=5",
+   "source": "신아일보",
+   "date": "2026-12-24",
+   "datetime": "2026-12-24 09:40 KST",
    "signal": {
     "cls": "up",
     "label": "호재",
     "emoji": "🟢"
-   },
-   "summary": "조선일보는 SK하이닉스가 서울 강남 옛 르메르디앙호텔 부지를 인수해 사옥 건립을 추진한다고 전했습니다(제목 기준, 원문 미확인). 뉴스톱의 강남 신사옥 매입 보도와 같은 건으로 보이며 금액·일정은 확인하지 못했습니다."
+   }
   },
   {
-   "title": "SK그룹, 서민금융 지원에 800억 원 출연…SK하이닉스 720억 원 부담",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9iMXlWUjdsTk9OUmE0S1l4NGJwMXN5VG9EbkptcjVvSF9RMjluLW5sZ3JVb0M3ajhPcHRJMlRQUC1nMTRCNkxBS3ZZYlFzNDhhMUpUZWYxbUZwQkhzNlpNb21kWl91NVFXeGxqaUtvOXp5Q0V2SHfSAWZBVV95cUxNUEdtSGJDeFJGUDRvT2V0dmthMUY2VUtyTVhtWkJ2Vlo4TjhHQU5TWVJhUllVWXdYQV81WjZvTHU3U09EY2RvSnRkbFRCM29kZGtzZlJNRHFscXpkZ0ItZlVmaUdtdnc?oc=5",
-   "source": "동아일보",
-   "date": "2026-12-23",
-   "datetime": "2026-12-23 17:42 KST",
+   "title": "SK하이닉스, 여윳돈 13조원 AI·반도체에 굴린다(종합)",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1PeDQ0Z2FvV2JicFFuWDQzWFRQSmRibTdCLVZVb2dENlIyU3JDSUhycGVJZS13MDJQbnFISDJzek1pNlAwQkxxaTZ5WTR6ek1UaDhndS10S2VTR2pnX2NjMkV4Q3dJcVUtcDJHR19yZXA?oc=5",
+   "source": "연합인포맥스",
+   "date": "2026-12-24",
+   "datetime": "2026-12-24 08:46 KST",
    "signal": {
     "cls": "flat",
     "label": "중립",
     "emoji": "⚪"
-   },
-   "summary": "동아일보는 SK그룹이 서민금융 지원에 800억원을 출연하며 이 중 SK하이닉스가 720억원을 부담한다고 전했습니다(제목 기준, 원문 미확인). 일회성 사회공헌 비용으로 실적·판정과 직접 관련은 낮습니다."
-  },
-  {
-   "title": "SK하이닉스, SK하이이엔지에 이천 수처리센터 임대 연장…연간 임대료 1000억 육박",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9wWlIzTjRqdUY0bVBxQ05keTRMYld0NFN2cEd1ZjJjZV94WW5BV2lJVy1vbzBKT1NPRmt4NFlSRkF6RHRscDVNVXlKUzVYMkd0YTB4NG96ZHBuaENLVHYzUmxXTQ?oc=5",
-   "source": "더구루",
-   "date": "2026-12-23",
-   "datetime": "2026-12-23 17:01 KST",
-   "signal": {
-    "cls": "flat",
-    "label": "중립",
-    "emoji": "⚪"
-   },
-   "summary": "더구루는 SK하이닉스가 SK하이이엔지에 이천 수처리센터 임대를 연장하며 연간 임대료가 1,000억원에 육박한다고 전했습니다(제목 기준, 원문 미확인). 비용 구조 관련 보도이며 규모 대비 실적 영향은 확인하지 못했습니다."
-  },
-  {
-   "title": "‘18만전자’ 회복…SK하이닉스는 장중 상승분 반납하고 소폭 하락",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9zcW9fOEg5M3JLNGRjRlZhc0hoaWc0ZmloRkh4NkxzdTg3c3poSmpHZVRpQ3NBUGNtQmktMFJ1bXNQUXg5Um9QSDEzQm0zVFd5VUtyWWhxaHhjUG9wYWVGRDRTaVYxR28?oc=5",
-   "source": "강원도민일보",
-   "date": "2026-12-23",
-   "datetime": "2026-12-23 16:07 KST",
-   "signal": {
-    "cls": "up",
-    "label": "호재",
-    "emoji": "🟢"
-   },
-   "summary": "강원도민일보는 삼성전자가 18만전자를 회복한 반면 SK하이닉스는 장중 상승분을 반납하고 소폭 하락했다고 전했습니다(제목 기준, 16:07). 12/23 종가는 117.7만(-0.42%)이었습니다."
-  },
-  {
-   "title": "[경제 PICK] 삼성전자, 결국 SK하이닉스 앞지르나…내년 HBM 세계 1위 뒤집힐 판",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0tYTF2LWs4NjljaW16WFVmcWVtbHVBWEZ1R0wxM1R4UGRmMks1dGwteExEQU5ycGV4YmFiY3pmNDhlMFZXRVNBeE1lUmlDSUUtdTEwSTdFUjQ0cDU2NDFZOGdMUmNUNXJpSW9vNndR?oc=5",
-   "source": "데일리25",
-   "date": "2026-12-23",
-   "datetime": "2026-12-23 16:07 KST",
-   "signal": {
-    "cls": "flat",
-    "label": "중립",
-    "emoji": "⚪"
-   },
-   "summary": "데일리25는 삼성전자가 내년 HBM 세계 1위 자리를 뒤집을 수 있다는 전망을 다뤘습니다(제목 기준, 원문 미확인). 업황 경쟁 구도에 관한 매체 해석이며 수치는 확인하지 못했습니다."
-  },
-  {
-   "title": "SK하이닉스, 내년 SK실트론 웨이퍼 4500억원어치 매입",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA3dFgyUVJpR0dxeW5iMlgzR180T2RoOUFqQUk5Z1FvcFIya2xJdHAzRVBjbzVLbkFTRG82N2IzSW55a3E1a0lMMzM2eTJ3UV9KMVQ3NDhfeUJNb0lvMkpONg?oc=5",
-   "source": "아시아경제",
-   "date": "2026-12-23",
-   "datetime": "2026-12-23 16:07 KST",
-   "signal": {
-    "cls": "flat",
-    "label": "중립",
-    "emoji": "⚪"
-   },
-   "summary": "아시아경제는 SK하이닉스가 내년 SK실트론 웨이퍼를 4,500억원어치 매입한다고 전했습니다(제목 기준, 원문 미확인). 전날 뉴스핌의 구매 36% 확대 보도와 이어지는 공급망 소식입니다."
-  },
-  {
-   "title": "용인 SK하이닉스 건설현장서 40대 노동자 머리 끼임 사고 '중상'",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE82eEhvUmtWTk5Zb2trZW5McjdGaldjdWJCMEZRdF81X3ZFNTVLQ1YtcGYzUDNHdFE3cWs3RXNxWmtTRE1GY3lYNnRQOVlsR256TmlvN0lzYUpHWHNfb2lGOQ?oc=5",
-   "source": "KBC광주방송",
-   "date": "2026-12-23",
-   "datetime": "2026-12-23 15:40 KST",
-   "signal": {
-    "cls": "flat",
-    "label": "중립",
-    "emoji": "⚪"
-   },
-   "summary": "용인 SK하이닉스 건설현장에서 40대 노동자가 머리 끼임으로 중상을 입었다는 사고 보도입니다(제목 기준, 원문 미확인). 안전·공기 차질 여부는 확인되지 않았으며 주가·판정과 직접 관련은 낮습니다."
-  },
-  {
-   "title": "SK하이닉스, 강남 신사옥 매입…삼성전자와 이웃사촌",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1sYkZENnNXVXZzal8wUjBNY0tKUXRuMmhra3ZUME4zbmp5ZXA0N1NIcEVRMmF0T3AwcTNBQlRvUmNjSU15WjhSaTF3cUhKaTRPTmdudkxVWjRtbmJveUE?oc=5",
-   "source": "뉴스톱",
-   "date": "2026-12-23",
-   "datetime": "2026-12-23 15:40 KST",
-   "signal": {
-    "cls": "flat",
-    "label": "중립",
-    "emoji": "⚪"
-   },
-   "summary": "뉴스톱은 SK하이닉스가 강남 신사옥을 매입해 삼성전자와 이웃이 된다고 전했습니다(제목 기준, 원문 미확인). 르메르디앙호텔 부지 인수 보도와 같은 건으로 보입니다."
-  },
-  {
-   "title": "삼성전자는 28일ㆍSK하이닉스는 내년…‘선배당 후기준일’ 변경에 달라진 배당 공식",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1ZQ05Pb3lGVld4dmZ2aFBFS2pOUGtHa0lYSTY0XzRPMXRoRTFEX1M2N0VySzF6Z1VHazFtVDY4T3M1eVEtaFdCbmNsYVlVYmM2UzB0RzFaMElLTGRmaTlrUTJEQno?oc=5",
-   "source": "매일일보",
-   "date": "2026-12-23",
-   "datetime": "2026-12-23 15:36 KST",
-   "signal": {
-    "cls": "flat",
-    "label": "중립",
-    "emoji": "⚪"
-   },
-   "summary": "매일일보는 선배당 후기준일 제도 변경으로 삼성전자는 28일, SK하이닉스는 내년부터 배당 공식이 달라진다고 전했습니다(제목 기준, 원문 미확인). 배당 일정 관련 보도이며 실적 판정과는 무관합니다."
-  },
-  {
-   "title": "[곽노정 2기 시험대③] SK하이닉스…차기 대표 후보 3인",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBlcEdWbkNaa1lUNWVIVFlPaHdTQ05yYk9Fc2RtQncyZHdVWkl5RFY4R1lxemF0OEJZeElWVUhJRGJIX1VUYUlTNE4wUUJRYm81T1VvN0NTVUV0eW1qRUl6NGZ0dnNrUExI?oc=5",
-   "source": "자본시장뉴스",
-   "date": "2026-12-23",
-   "datetime": "2026-12-23 15:00 KST",
-   "signal": {
-    "cls": "flat",
-    "label": "중립",
-    "emoji": "⚪"
-   },
-   "summary": "곽노정 대표 2기 시험대 시리즈 3편으로 차기 대표 후보 3인을 다룬 자본시장뉴스 기사입니다(제목 기준, 원문 미확인). 경영진 교체 관련 수치·확정 사실은 확인하지 못했습니다."
+   }
   }
  ]
 }
