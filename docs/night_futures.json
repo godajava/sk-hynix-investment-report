@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-25 10:16 KST",
+  "fetchedAt": "2026-12-25 12:21 KST",
   "note": "night_futures=KRX:K2I1!(트레이딩뷰, 20분 지연). 야간 세션(18:00~익일 06:00) 종료 후에는 야간 종가에 해당. 근사 지표이며 투자 판단은 종가 기준.",
   "night_futures": {
     "symbol": "KRX:K2I1!",
@@ -133,18 +133,18 @@
   "usdkrw": {
     "symbol": "FX_IDC:USDKRW",
     "name": "U.S. DOLLAR / SOUTH KOREAN WON",
-    "last": 1332.99,
-    "changePct": -0.02,
-    "change": -0.23,
+    "last": 1333.12,
+    "changePct": -0.01,
+    "change": -0.1,
     "open": 1333.43,
-    "high": 1334.24,
-    "low": 1332.99,
+    "high": 1334.78,
+    "low": 1333.12,
     "volume": 0,
     "mode": "streaming",
-    "perfWPct": -0.53,
-    "perf1MPct": -0.55,
-    "updateTime": 1798160622.391879,
-    "updateTimeKST": "12-25 10:03:42"
+    "perfWPct": -0.52,
+    "perf1MPct": -0.54,
+    "updateTime": 1798167840.381041,
+    "updateTimeKST": "12-25 12:04:00"
   },
   "sk_hynix": {
     "symbol": "KRX:000660",
