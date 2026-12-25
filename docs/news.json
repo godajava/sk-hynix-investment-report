@@ -1,14 +1,98 @@
 {
- "fetchedAt": "2026-12-24 23:47 KST",
+ "fetchedAt": "2026-12-25 23:43 KST",
  "query": "SK하이닉스 when:7d",
  "source": "Google News RSS",
  "items": [
+  {
+   "title": "삼성 반도체 기술 빼내 SK하이닉스에 시연…로펌 대표 구속기소",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE55Sk1uQmZyVWxxby1TVkIzbjlPWnYyZGR0a0dUNVFEQy1lQld5YkQ3SUQtelRKSzRxZWZVZk5FR3ZTSW1wRU5HWGgybmN2SG5pWktKUlFPSkdaZFgwMndqNWlDS3lfWXJ4RUxBOThoQVlkd1VZOWc?oc=5",
+   "source": "동아일보",
+   "date": "2026-12-25",
+   "datetime": "2026-12-25 15:19 KST",
+   "signal": {
+    "cls": "flat",
+    "label": "중립",
+    "emoji": "⚪"
+   }
+  },
+  {
+   "title": "반도체로 번 돈 다시 AI에 베팅 … 외신도 SK하이닉스 '13조원 투자' 주목",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9Zd3NMcWRlTUVrQXo5M2FOcjgzQlpZTUEyNlFuVTgxMlQzVHJvS01fNTkwRDNhYzJwaWdVRGM4T0NvQm5vMkpnLTJVcHViUEl3UWtPNFJNU1JwRVBYcDRiSnotQ3Y1Y2piekVEakNyVHpLakVnRm5ndTdlQdIBgAFBVV95cUxPNFVac0NiTXpidlVBQUxhNGxSWDQ3eXhZVTFmckVTa0pVV2dZclI5LTZQOW5haHdOY0lTcGdaVnY5clpNTWJUcTJwVWNnN2lmRUJENHVIZVJqSVdMcEEzUVczNUNpeWt1UzlfSUpzOTRsa3hOV2ZDcVJuUU82QUFoMA?oc=5",
+   "source": "뉴데일리 경제",
+   "date": "2026-12-25",
+   "datetime": "2026-12-25 13:49 KST",
+   "signal": {
+    "cls": "flat",
+    "label": "중립",
+    "emoji": "⚪"
+   }
+  },
+  {
+   "title": "삼성전자·SK하이닉스 외국인 1.1조 팔 때 기관 2.3조 샀다…반등 신호일까",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA0MzBSSHNxVWttSC1kOWZEMFlzZ0V6cnV3U2k2NzdOQWhBZkVuejNaWXd1aENhbXF4aEx6S3R4RVNMQlJLX3FWQUZ6bUtiRjA2UEw1SkJLTS1GdDRSX2hxRDJsbjYtWUJOTFhVVm1R?oc=5",
+   "source": "데일리25",
+   "date": "2026-12-25",
+   "datetime": "2026-12-25 10:00 KST",
+   "signal": {
+    "cls": "up",
+    "label": "호재",
+    "emoji": "🟢"
+   }
+  },
+  {
+   "title": "삼성전자는 팔고 SK하이닉스는 샀다…반도체 투톱 경영진의 엇갈린 선택",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB3ZVBsdno2dXhHVzRGeFFHSDcwaW8zNlBZMFNhekU2eVZZN0R4WU5TSXBwSmZmTUNlRXBQVmtQTUZEcENYc1NsY0Q4TF9MYzVxcDZ2QXBVdlE3UQ?oc=5",
+   "source": "한국경제",
+   "date": "2026-12-25",
+   "datetime": "2026-12-25 09:04 KST",
+   "signal": {
+    "cls": "up",
+    "label": "호재",
+    "emoji": "🟢"
+   }
+  },
+  {
+   "title": "“산타는 언제쯤 올까”…고점 대비 반토막 난 삼성전자·SK하이닉스",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1BdFRCOHRZN0ZWdlVWNzVPcG81c04yX1kzWFJ0Zmd4WlRMb2JuZUtad1cxdGhhOTNEbDlHNFhUT085ZzFJV2Q1NjliRGZRT0NIcnR0UmxFbnMtVEUzZnBNOVRic2o?oc=5",
+   "source": "디지털데일리",
+   "date": "2026-12-25",
+   "datetime": "2026-12-25 09:00 KST",
+   "signal": {
+    "cls": "flat",
+    "label": "중립",
+    "emoji": "⚪"
+   }
+  },
+  {
+   "title": "SK하이닉스, 美웨스트라피엣 HBM 공장 대기질 허가 초안 공개",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9YOHRHUk9uOEE2MXVoWG05QWRwSGNGTVNXREpCSUJqZVdtXzJDeUZpb1RjREVtQkRLRW8yaVdva1RGMjFrLXdBLXl4bExaMno4N2s2RDh1ckV5XzB1TUhyUXJlaw?oc=5",
+   "source": "더구루",
+   "date": "2026-12-25",
+   "datetime": "2026-12-25 08:01 KST",
+   "signal": {
+    "cls": "flat",
+    "label": "중립",
+    "emoji": "⚪"
+   }
+  },
   {
    "title": "SK하이닉스, AI에 13조 원 투자…‘제2의 엔비디아’ 될까",
    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBzRWVnNG9wUzFNUjR6aW5fbG5TbFBnc3RlOHVJMTRrWUxHekF6dGl3clRDd0NVYkYzektzSW1LMVF5STFQMVdVQUZNT2UwaUxqR1B6aWM0OHpmM0E?oc=5",
    "source": "KBS 뉴스",
    "date": "2026-12-24",
    "datetime": "2026-12-24 21:25 KST",
+   "signal": {
+    "cls": "flat",
+    "label": "중립",
+    "emoji": "⚪"
+   }
+  },
+  {
+   "title": "삼성전자·SK하이닉스 ‘50조 배당’…다음주 증시 돈의 흐름 바뀌나",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5FT1JzdUZUZ25aNEJ1NTdpTG9aN0MxREVtNkEzMGp2OHotdTJuclZMYjlZNEFnaWdJTG83WXB5dXNUdlYwdzFOQVZxa1gyZk1QY2NNYTBONk1vZw?oc=5",
+   "source": "경북매일",
+   "date": "2026-12-24",
+   "datetime": "2026-12-24 18:48 KST",
    "signal": {
     "cls": "flat",
     "label": "중립",
@@ -28,95 +112,11 @@
    }
   },
   {
-   "title": "메모리로 번 돈 다시 AI에 베팅…SK하이닉스, 13조4000억 펀드 출자",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE91Zm5TelA4cTZiQlNCUlg5XzFrMTE1WU9yQktMSEhwaXhsdjU0elJDQ0tEQnRKQjNkUmR0MUR3cmo0dE1ydHBRemhTLVFiLV9iT1JDRnR3?oc=5",
-   "source": "중앙일보",
+   "title": "최태원의 ‘선제적 인재 투자’…SK하이닉스, 서울대에 반도체 계약학과 추진",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9Gb0F5UGVqYXNLeGotNU81bHdyZG5wcTNrMTQ2akg5RUlLQ1NXYUJfdXVrMDA2aDVoZk1MSnpRQW9ZZHlYSEEza3ptUDctb2lBNllISDJxTUU5eE1pUTIzM1BvV1JwMHpDYjhQSU9ZSjVqdw?oc=5",
+   "source": "한양경제",
    "date": "2026-12-24",
-   "datetime": "2026-12-24 17:31 KST",
-   "signal": {
-    "cls": "flat",
-    "label": "중립",
-    "emoji": "⚪"
-   }
-  },
-  {
-   "title": "SK하이닉스 강남 신사옥, 개발계획 조정 여부 주목",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE54bzF6TVJDeVR2SHFvb1dQa19WWTdBdE5vVF93NWQzU0w2UXFJWHk2VzVPU2ZUOFcxMm1BQmxxdFZZaFZnRFBHRlowUFBvWHRuV1hETVB6Tms2cnRUX3h4T29PVXo?oc=5",
-   "source": "매일일보",
-   "date": "2026-12-24",
-   "datetime": "2026-12-24 17:07 KST",
-   "signal": {
-    "cls": "flat",
-    "label": "중립",
-    "emoji": "⚪"
-   }
-  },
-  {
-   "title": "SK하이닉스, 'SK' 두 글자 쓰는 데 내년 6532억 낸다",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9jZVlDbGZFOUZ2bDJKQXd6TUNyWEtvTTNrMVRXS1pBRmZBTzdLdDZhNnBPalRrbTFrWjFhWTN6QTlEWFBPQzFydjFVb3JRalVNSnNmd0RzaU9ZbGJYczdJ?oc=5",
-   "source": "조세일보",
-   "date": "2026-12-24",
-   "datetime": "2026-12-24 16:47 KST",
-   "signal": {
-    "cls": "flat",
-    "label": "중립",
-    "emoji": "⚪"
-   }
-  },
-  {
-   "title": "SK하이닉스, AI·반도체 펀드에 내년 100억 달러 출자",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBEMFRrX3FWMmJRVURzYl85WjBnMmpsQnZBOV9CUFktOFFMUk11UGpYdEt6em04MHc2MkJoa0UwaDlaRjMySFo3dEk1RzNDeVR1OUxVbzk0MGdCcVhENC1haWsyYmNhc2FQanJwRkRzekg3ZjhlbXfSAWZBVV95cUxQcDAwaFVqcXFtUnRNS185MzBNYWdpeG5VOXdXcUJDSE1ncXpMdGVfUzctcXhSWjM1VExNbzFNcXNIQS1GdEgzNG1EYk9kUXl5cHhmT3VySHhDa1Y2aTV5ZjRqNGdQN0E?oc=5",
-   "source": "동아일보",
-   "date": "2026-12-24",
-   "datetime": "2026-12-24 16:43 KST",
-   "signal": {
-    "cls": "flat",
-    "label": "중립",
-    "emoji": "⚪"
-   }
-  },
-  {
-   "title": "[특징주] 삼전·닉스, 트럼프 반도체 수출통제 제동에 상승 마감(종합)",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE43Y2MwRnF1Wlp4Y3ZFRmFDdnJKRDFjcDA4X3h3aF94eFRzMXQxREFyR0xYSmlpYnJXX05MUEx6OXhjYkVnbXdOVHEwSGRpN193UHdJb2QtclR2cWvSAWBBVV95cUxNT3gzaC1RYXFCeXI2Nl9jSkk1Ym92MTNwZm9SR1lhMUFsTVZuejlZM2dNMEdDQWZ0QXlOdEFfTlZsWUN6b3JtNDkzZ3JDUzc1ZGxMYnl0TnRYeUd4RWxRZHk?oc=5",
-   "source": "연합뉴스",
-   "date": "2026-12-24",
-   "datetime": "2026-12-24 16:16 KST",
-   "signal": {
-    "cls": "up",
-    "label": "호재",
-    "emoji": "🟢"
-   }
-  },
-  {
-   "title": "SK하이닉스, 순현금 99조원…AI 호황에 달라진 돈 쓰는 법",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1PbE83UW5IdHZjX1EyVmdVTm94QnlIa2w5RHk5NHFsUExWNUVSaDRjOWNCV0NEZW9CVC12SWdfNkszVUZtS3NYUktsNTFnejZrV0NCVS01ekcwSHNJZmhRQjdza2xPS09ZeXBjVDQ1YWlLYnfSAXdBVV95cUxOR18zYXhYYnU2YXRGRzk5SjM4QmFxaXhuaFBRa3VNU2h0endzbjZqZEZ3S3JXbDM5bGtRdUVQLThjVFdYSUd1M2hZNTVaSUFiQVA5Q1FSa2lqa0ZHd3pJbDNwUWlzRkZ0UEdjTVEtMWVjYjlOekM0Zw?oc=5",
-   "source": "스트레이트뉴스",
-   "date": "2026-12-24",
-   "datetime": "2026-12-24 16:06 KST",
-   "signal": {
-    "cls": "flat",
-    "label": "중립",
-    "emoji": "⚪"
-   }
-  },
-  {
-   "title": "SK하이닉스, 강남 르메르디앙 부지 샀다… 1.3조 신용공여 현대건설 숨통",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQaEpaZXpCS2Q0MVRjWGVqSGpvcy1XX1dfUEtfYUZ6WFBIbjZVTHpHdHQ2dm5GeDdfN3NWY0QzOVJqbWM4WndObTkwTUpNTExZdEVqSndPMmdIQ3FkZWRfU1dySEg5dXBwTTNuVmdGQ0dZMGNycUUtSUE1bWFmWmp0N2puSC3SAZgBQVVfeXFMTmJZWmNseGRoak9VSVpVWU1LdEhxVDA2aTFXc1Qya3BfclZUMUVjQnhhY1laQkhhRW9MT3I0YzhYNVJzdklxT09lUXh2V0dxdlJSczFLdWNEV1NRbzZZUW5CVDJnNWpsWVNuSllIV0VmSzhVMVBCVlpNdTdpb0hLQl92NzlZeWh1LUZ2UEhGOHVkY0pzMV9Sdlk?oc=5",
-   "source": "Chosunbiz",
-   "date": "2026-12-24",
-   "datetime": "2026-12-24 15:47 KST",
-   "signal": {
-    "cls": "flat",
-    "label": "중립",
-    "emoji": "⚪"
-   }
-  },
-  {
-   "title": "SK하이닉스, 강남에 신사옥 짓는다…11년 만 복귀 추진",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5HazlZQXF5NEt3RkZITF94S0xRRG0wS2liWERORF94LWpsRkRZdUZDRG12SmNXdlJJWDNaUXhsZ3oyZFh0YS1BSjZHY2RzWVBkeEHSAVNBVV95cUxPVWJ3RFJ6VThfVDRMbFlYRlhLcFZOSlNialk0c3liLTFSbGJtc3BucVJWbVdhcFRyNWs1VFlRU1VmZnQ0LVNjZFdpeUx2dWFLd2oyYw?oc=5",
-   "source": "서울경제",
-   "date": "2026-12-24",
-   "datetime": "2026-12-24 15:06 KST",
+   "datetime": "2026-12-24 18:08 KST",
    "signal": {
     "cls": "flat",
     "label": "중립",
