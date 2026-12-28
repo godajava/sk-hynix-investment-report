@@ -1,50 +1,26 @@
 {
- "fetchedAt": "2026-12-25 23:43 KST",
+ "fetchedAt": "2026-12-28 09:05 KST",
  "query": "SK하이닉스 when:7d",
  "source": "Google News RSS",
  "items": [
   {
-   "title": "삼성 반도체 기술 빼내 SK하이닉스에 시연…로펌 대표 구속기소",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE55Sk1uQmZyVWxxby1TVkIzbjlPWnYyZGR0a0dUNVFEQy1lQld5YkQ3SUQtelRKSzRxZWZVZk5FR3ZTSW1wRU5HWGgybmN2SG5pWktKUlFPSkdaZFgwMndqNWlDS3lfWXJ4RUxBOThoQVlkd1VZOWc?oc=5",
-   "source": "동아일보",
-   "date": "2026-12-25",
-   "datetime": "2026-12-25 15:19 KST",
-   "signal": {
-    "cls": "flat",
-    "label": "중립",
-    "emoji": "⚪"
-   }
-  },
-  {
-   "title": "반도체로 번 돈 다시 AI에 베팅 … 외신도 SK하이닉스 '13조원 투자' 주목",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9Zd3NMcWRlTUVrQXo5M2FOcjgzQlpZTUEyNlFuVTgxMlQzVHJvS01fNTkwRDNhYzJwaWdVRGM4T0NvQm5vMkpnLTJVcHViUEl3UWtPNFJNU1JwRVBYcDRiSnotQ3Y1Y2piekVEakNyVHpLakVnRm5ndTdlQdIBgAFBVV95cUxPNFVac0NiTXpidlVBQUxhNGxSWDQ3eXhZVTFmckVTa0pVV2dZclI5LTZQOW5haHdOY0lTcGdaVnY5clpNTWJUcTJwVWNnN2lmRUJENHVIZVJqSVdMcEEzUVczNUNpeWt1UzlfSUpzOTRsa3hOV2ZDcVJuUU82QUFoMA?oc=5",
-   "source": "뉴데일리 경제",
-   "date": "2026-12-25",
-   "datetime": "2026-12-25 13:49 KST",
-   "signal": {
-    "cls": "flat",
-    "label": "중립",
-    "emoji": "⚪"
-   }
-  },
-  {
-   "title": "삼성전자·SK하이닉스 외국인 1.1조 팔 때 기관 2.3조 샀다…반등 신호일까",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA0MzBSSHNxVWttSC1kOWZEMFlzZ0V6cnV3U2k2NzdOQWhBZkVuejNaWXd1aENhbXF4aEx6S3R4RVNMQlJLX3FWQUZ6bUtiRjA2UEw1SkJLTS1GdDRSX2hxRDJsbjYtWUJOTFhVVm1R?oc=5",
-   "source": "데일리25",
-   "date": "2026-12-25",
-   "datetime": "2026-12-25 10:00 KST",
-   "signal": {
-    "cls": "up",
-    "label": "호재",
-    "emoji": "🟢"
-   }
-  },
-  {
-   "title": "삼성전자는 팔고 SK하이닉스는 샀다…반도체 투톱 경영진의 엇갈린 선택",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB3ZVBsdno2dXhHVzRGeFFHSDcwaW8zNlBZMFNhekU2eVZZN0R4WU5TSXBwSmZmTUNlRXBQVmtQTUZEcENYc1NsY0Q4TF9MYzVxcDZ2QXBVdlE3UQ?oc=5",
+   "title": "美·中 반도체 갈등에도...\" SK하이닉스 주가 더 빠지기 어렵다\"",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5CVjU5VmQtTWVJTjhiNXZTR2lkTm1BdWllS20xb05iS2xTd3JzMXBReHFCOUREZzJRbmVWb3BOSjlIX1NkM0NJWVlSTkNwbUdkQzNOQ093bVRoZw?oc=5",
    "source": "한국경제",
-   "date": "2026-12-25",
-   "datetime": "2026-12-25 09:04 KST",
+   "date": "2026-12-28",
+   "datetime": "2026-12-28 08:53 KST",
+   "signal": {
+    "cls": "flat",
+    "label": "중립",
+    "emoji": "⚪"
+   }
+  },
+  {
+   "title": "SK하이닉스, HBM4E 세계 최초 양산…삼성 추격에 맞불",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBEYThwTTBTdDh4a1JtUDhYLWxoekNrbjdCakUzTjZ3M0JnazF4RndTWTFjY0twTUU3UEJ5VjJxMGxaaVBpc2ZXbkV5RjFrNEhJUVZJaTJUQmUxYXYxVm5WWlZIVjVXNloyV3djLQ?oc=5",
+   "source": "비즈워치",
+   "date": "2026-12-28",
+   "datetime": "2026-12-28 08:43 KST",
    "signal": {
     "cls": "up",
     "label": "호재",
@@ -52,11 +28,11 @@
    }
   },
   {
-   "title": "“산타는 언제쯤 올까”…고점 대비 반토막 난 삼성전자·SK하이닉스",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1BdFRCOHRZN0ZWdlVWNzVPcG81c04yX1kzWFJ0Zmd4WlRMb2JuZUtad1cxdGhhOTNEbDlHNFhUT085ZzFJV2Q1NjliRGZRT0NIcnR0UmxFbnMtVEUzZnBNOVRic2o?oc=5",
-   "source": "디지털데일리",
-   "date": "2026-12-25",
-   "datetime": "2026-12-25 09:00 KST",
+   "title": "[모닝 리포트] \"SK하이닉스, 메모리값 내려도 낙폭 제한적'",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5wakZVbkZqMGRDTmNaOWs0bzY1ZXRFMVNvU0xyd2R4cThkcjhiMTU3ZXpKbGJMTXRuYV9xYmg4VU9PeHJPM3F1d1VlaDFIZ2lpZmJoM29vY1BJWFdm?oc=5",
+   "source": "뉴스핌",
+   "date": "2026-12-28",
+   "datetime": "2026-12-28 08:40 KST",
    "signal": {
     "cls": "flat",
     "label": "중립",
@@ -64,11 +40,11 @@
    }
   },
   {
-   "title": "SK하이닉스, 美웨스트라피엣 HBM 공장 대기질 허가 초안 공개",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9YOHRHUk9uOEE2MXVoWG05QWRwSGNGTVNXREpCSUJqZVdtXzJDeUZpb1RjREVtQkRLRW8yaVdva1RGMjFrLXdBLXl4bExaMno4N2s2RDh1ckV5XzB1TUhyUXJlaw?oc=5",
-   "source": "더구루",
-   "date": "2026-12-25",
-   "datetime": "2026-12-25 08:01 KST",
+   "title": "[2026 재계결산②] SK, 하이닉스 초호황·에너지 계열사는 재편",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9RYkJvVks0VGhYSF9NU2tZLTIyanphakZFX0tMN0t5cUlTakV6bTJDTVFfOGEwS3lVUFNXOWdDMzNzMmZsaVFuc05KZ0x4dUdnVXFUdmtUZW5UTmdDWnRKN0FJU0loM2JFaHF2Zjlyd1M?oc=5",
+   "source": "연합인포맥스",
+   "date": "2026-12-28",
+   "datetime": "2026-12-28 08:08 KST",
    "signal": {
     "cls": "flat",
     "label": "중립",
@@ -76,11 +52,11 @@
    }
   },
   {
-   "title": "SK하이닉스, AI에 13조 원 투자…‘제2의 엔비디아’ 될까",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBzRWVnNG9wUzFNUjR6aW5fbG5TbFBnc3RlOHVJMTRrWUxHekF6dGl3clRDd0NVYkYzektzSW1LMVF5STFQMVdVQUZNT2UwaUxqR1B6aWM0OHpmM0E?oc=5",
-   "source": "KBS 뉴스",
-   "date": "2026-12-24",
-   "datetime": "2026-12-24 21:25 KST",
+   "title": "\"SK하이닉스, 미중 갈등에 메모리 공급 제약 가능성\"-하나",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE80bkw1RFFTdlk2YmE4VGp2QU9EZExyRVpzc0dQM1NIc1QwdTBjNURrOEdwVnV2ZWhuSU5mbmFKcmp3bEVfMi05RWJLS3RWRTlzQVcwVVRZLXZKdw?oc=5",
+   "source": "한국경제",
+   "date": "2026-12-28",
+   "datetime": "2026-12-28 07:48 KST",
    "signal": {
     "cls": "flat",
     "label": "중립",
@@ -88,11 +64,11 @@
    }
   },
   {
-   "title": "삼성전자·SK하이닉스 ‘50조 배당’…다음주 증시 돈의 흐름 바뀌나",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5FT1JzdUZUZ25aNEJ1NTdpTG9aN0MxREVtNkEzMGp2OHotdTJuclZMYjlZNEFnaWdJTG83WXB5dXNUdlYwdzFOQVZxa1gyZk1QY2NNYTBONk1vZw?oc=5",
-   "source": "경북매일",
-   "date": "2026-12-24",
-   "datetime": "2026-12-24 18:48 KST",
+   "title": "하나證 “SK하이닉스, 4분기 무난한 실적… 미·중 갈등·출하 변수 예의주시”",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPNVRwbUF3Vy02dVQzd1hJcHdPSmpDSXE0ajh6UnA0azZqaXRocGk3bm9CbzhsRUQ0Qk90dV9Rell2Q0pJV2FFZmJkMHl5TXZHTUdWZVZUOXVSSElrS1g0WHVwQlRGaXMwTkk1bFFoU0xYa200bE82b25GNk5MLXE1RTg4LU9TLWIx0gGcAUFVX3lxTFBWQndnWFJodmRNblNMOEtZT3ZVWWs1ZXZnb1JpQ3RCNVRPTWw5R09kMEJWb3JTRXJka1FQUmtjTmZoQnNFR3g2MFFiZTNsNjRYRnVHdy1aWjB6cFI4U1F6SjJGcFFyUHk1Rkl6clc0TE5zc3ZqX3JsZUhsdGJ0czFkcEJ2S1J0UUlFUEl6TFkzUlV0NjNUU0YxdzV4Zw?oc=5",
+   "source": "Chosunbiz",
+   "date": "2026-12-28",
+   "datetime": "2026-12-28 07:33 KST",
    "signal": {
     "cls": "flat",
     "label": "중립",
@@ -100,23 +76,47 @@
    }
   },
   {
-   "title": "[기업] SK하이닉스 서울 강남 부지 매입...\"신사옥 추진\"",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9YaS1MbEFTLUJSSU4wOXF6MmpERHpoZklBUTI3NjNuUWtEQS1tSHpyNWRBNGF5WDV5NU9OV0g2OTRFcjItYzN5THFkTUJTck5xNVdTSW5XMmpkRUxpUWdyQ0JzanI0bjRpUzNiQ1I3NHl1TkdQcnc?oc=5",
-   "source": "YTN",
-   "date": "2026-12-24",
-   "datetime": "2026-12-24 18:21 KST",
+   "title": "[그래픽] SK하이닉스 HBM4E 8단 양산",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5oaFFjUloxa3BSaFlaRlRlTGpELWdrZko4eTJuX2lCbkhOb291bFFBYzZ6c3BMU0JvbFp6MTQ2UzFuNTVyVE9BcG5zNUZsUm5Bc3VPMmt4Y0FUQXPSAWBBVV95cUxNSEllWFRHbms1N21PaHg3MEtLaTBhQTVoR0xCUzBaekVtcV82WnhHTWVoTFFDRkh3OXBLNzJIbWN6ZG9xbXFKb2xXMHNoNW9GcG5saFZYYVNFcTM3ejZYVEE?oc=5",
+   "source": "연합뉴스",
+   "date": "2026-12-27",
+   "datetime": "2026-12-27 21:54 KST",
    "signal": {
-    "cls": "flat",
-    "label": "중립",
-    "emoji": "⚪"
+    "cls": "up",
+    "label": "호재",
+    "emoji": "🟢"
    }
   },
   {
-   "title": "최태원의 ‘선제적 인재 투자’…SK하이닉스, 서울대에 반도체 계약학과 추진",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9Gb0F5UGVqYXNLeGotNU81bHdyZG5wcTNrMTQ2akg5RUlLQ1NXYUJfdXVrMDA2aDVoZk1MSnpRQW9ZZHlYSEEza3ptUDctb2lBNllISDJxTUU5eE1pUTIzM1BvV1JwMHpDYjhQSU9ZSjVqdw?oc=5",
-   "source": "한양경제",
-   "date": "2026-12-24",
-   "datetime": "2026-12-24 18:08 KST",
+   "title": "SK하이닉스, 차세대 AI 메모리 ‘HBM4E’ 조기 양산…핀당 16Gbps 이상 구현",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1ydlVXa2VPV0xjb1AteDRHWnVnbHBtRVJzV1hrNVhTeFB3cnROOVZ1aTR6emNPYzFxcDRIWWdaQm9zdmxHcThXQk1oZ1p0QldQU2NRZ1hnRkQ3bEhrLTJlcU12aDNWaGM?oc=5",
+   "source": "인공지능신문",
+   "date": "2026-12-27",
+   "datetime": "2026-12-27 19:00 KST",
+   "signal": {
+    "cls": "up",
+    "label": "호재",
+    "emoji": "🟢"
+   }
+  },
+  {
+   "title": "SK하이닉스, 7세대 고대역폭메모리 ‘HBM4E’ 세계 첫 양산",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5zVGJkZTNoZmlyanJjU1RSOFlNVVpSejFZM3JFZVNaczJqQzVPVi1la0JvVUZzR3prSVV6cm5iSDJyTXdzYm9STmhPTzNjRWR4YzNiU1FSaGp1MERNeTZ2T0VDZUJkaGRybEdMaDRaWE14TDh5?oc=5",
+   "source": "부산일보",
+   "date": "2026-12-27",
+   "datetime": "2026-12-27 18:11 KST",
+   "signal": {
+    "cls": "up",
+    "label": "호재",
+    "emoji": "🟢"
+   }
+  },
+  {
+   "title": "\"1위 못 뺏겨\"…SK하이닉스, HBM 속도전",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE56a25UOHRPbFRvWWFIb21RS0t1eTJGc0xlczdneklnVkJGVmYwd1R1SEZsaTRGaTdYME5EQlMxb2NDazBXSDdabkw3YjllY2Y4ejlfLXpYaHlzQQ?oc=5",
+   "source": "한국경제",
+   "date": "2026-12-27",
+   "datetime": "2026-12-27 17:02 KST",
    "signal": {
     "cls": "flat",
     "label": "중립",
