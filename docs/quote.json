@@ -1,67 +1,59 @@
 {
  "symbol": "000660.KS",
- "price": 1134000.0,
- "previousClose": 1178000.0,
+ "price": 1172000.0,
+ "previousClose": 1134000.0,
  "previousCloseSource": "yahoo-daily+tradingview-ok",
- "change": -44000,
- "changePercent": -3.74,
- "marketTime": "2026-12-28 15:30 KST",
- "fetchedAt": "2026-12-29 02:41 KST",
+ "change": 38000,
+ "changePercent": 3.35,
+ "marketTime": "2026-12-29 09:13 KST",
+ "fetchedAt": "2026-12-29 09:33 KST",
  "days": [
-  {
-   "date": "2026-12-24",
-   "open": 1201000.0,
-   "high": 1208000.0,
-   "low": 1171000.0,
-   "close": 1178000.0,
-   "volume": 1819439
-  },
   {
    "date": "2026-12-28",
    "open": 1148000.0,
    "high": 1165000.0,
    "low": 1125000.0,
    "close": 1134000.0,
-   "volume": 1793232,
-   "synthetic": true
+   "volume": 2756098
+  },
+  {
+   "date": "2026-12-29",
+   "open": 1154000.0,
+   "high": 1174000.0,
+   "low": 1154000.0,
+   "close": 1172000.0,
+   "volume": 257275
   }
  ],
  "indicators": {
   "macd": {
-   "macd": -20268,
-   "signal": -18297,
-   "hist": -1971,
+   "macd": -20243,
+   "signal": -18686,
+   "hist": -1557,
    "read": "하락 모멘텀 (MACD < 시그널)"
   },
   "atr": {
-   "value": 78112,
-   "pct": 6.9,
-   "read": "일 평균 변동폭 6.9% — 변동성 매우 큼"
+   "value": 75389,
+   "pct": 6.4,
+   "read": "일 평균 변동폭 6.4% — 변동성 매우 큼"
   },
   "adx": {
-   "adx": 10.1,
-   "pdi": 21.0,
-   "ndi": 26.4,
+   "adx": 10.0,
+   "pdi": 21.1,
+   "ndi": 25.4,
    "read": "추세 약함(횡보) · -DI 우위(하락)"
   },
   "kdj": {
-   "k": 37.7,
-   "d": 42.6,
-   "j": 27.9,
+   "k": 39.4,
+   "d": 41.5,
+   "j": 35.1,
    "read": "중립 구간 · K < D (단기 하락 우위)"
   },
   "volume": {
-   "today": 1793232,
-   "ma20": 3346119,
-   "ratio": 0.54,
-   "read": "20일 평균 대비 0.5배 — 감소"
+   "today": 257275,
+   "ma20": 3332210,
+   "ratio": 0.08,
+   "read": "20일 평균 대비 0.1배 — 감소"
   }
- },
- "repairedDays": [
-  "2026-12-28"
- ],
- "warnings": [
-  "야후 일봉 종가 None 건너뜀: 2026-12-28",
-  "야후 일봉 누락일 복원(5분봉 집계): 2026-12-28"
- ]
+ }
 }

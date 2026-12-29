@@ -464,9 +464,14 @@
    {
     "date": "12/28",
     "close": 1134000
+   },
+   {
+    "date": "12/29",
+    "close": 1172000.0,
+    "intraday": true
    }
   ],
-  "current": 1134000
+  "current": 1172000.0
  },
  "target_prices": {
   "title": "증권사 목표주가 vs 현재가",
