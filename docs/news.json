@@ -1,8 +1,68 @@
 {
- "fetchedAt": "2026-12-29 15:53 KST",
+ "fetchedAt": "2026-12-30 00:44 KST",
  "query": "SK하이닉스 when:7d",
  "source": "Google News RSS",
  "items": [
+  {
+   "title": "[2026 결산] 삼성전자·SK하이닉스, 韓 기업사 새로 쓴 한 해…메모리가 바꾼 AI 패권①",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9FMEY5T3FnT19taWpOM3FueUZFMmJ2aVV0QmtsN095UlJEMXJtYWJIRjFuOXNsZm1DVFE5SWZjaFBGTm1lcFR5NldtbFl1OGM5SFQzV0dtSGxlXy12T2RSSG1ORmYwTjV2?oc=5",
+   "source": "녹색경제신문",
+   "date": "2026-12-29",
+   "datetime": "2026-12-29 22:54 KST",
+   "signal": {
+    "cls": "flat",
+    "label": "중립",
+    "emoji": "⚪"
+   }
+  },
+  {
+   "title": "SK하이닉스, 7세대 HBM4E 양산 개시...차세대 AI 메모리 경쟁 격화",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQcVRlNXBYMUZsVkRoSWZfNnAyRmJaQ0xZMjgxX3dqRmpkZ2JrWFE1N1JGcnZjRC1Kamd5TXhDNTBnNW1zS2Y0RlZ2eWtaYlNyNWtvSlpXcTJmWmk0Mk9VdzZJNWRfZWF0OUc0LTNHRk9JQzZFZnc4Wm5CMk83ZlVFbWJvbw?oc=5",
+   "source": "조선일보",
+   "date": "2026-12-29",
+   "datetime": "2026-12-29 18:23 KST",
+   "signal": {
+    "cls": "down",
+    "label": "악재",
+    "emoji": "🔴"
+   }
+  },
+  {
+   "title": "고용시장에도 반도체 훈풍…SK하이닉스, LG전자 국민연금 가입자 수 추월·격차 확대",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBlOWtQWXItSlZlVnplN3BXNzFvMmhSdmtjTmE0NjljdExzbWpranFDQ05BTzJQTDh2a0Y2aHlGMzJURW1ZX2tFMTNNYkZyUjVCVldxazdUMjI0dXZmLVNnTE80LVpBc2pfMTNnMDE3SnlVVWvSAXdBVV95cUxNTzB2bTQzWk9LdUxfT3psQWlILXhuWGcxZE40SGZmVGo5MjRZamNGSm11czBjTzV1ekhiNHFTekp4NDlEcUVfcV9pcTNjNGNXRkg0UUN5Qkx5ZXUwUi03UnVtV2pZYUUzQ2haQ05XUTJYNURqZ3RXSQ?oc=5",
+   "source": "스트레이트뉴스",
+   "date": "2026-12-29",
+   "datetime": "2026-12-29 17:03 KST",
+   "signal": {
+    "cls": "up",
+    "label": "호재",
+    "emoji": "🟢"
+   }
+  },
+  {
+   "title": "[2026년 국내 10대뉴스] 반도체 초호황… 삼성전자·SK하이닉스 최대 실적",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1PTXBXdHZCSmJPNVMxLVhpZ3NIdmR5R0Vud3NPTFFKbkxUN05UMUtxZU04cEcyckVpcnVnWnFTdU54ZWRBOVpVa2ktdE5hZw?oc=5",
+   "source": "전자신문",
+   "date": "2026-12-29",
+   "datetime": "2026-12-29 17:00 KST",
+   "signal": {
+    "cls": "up",
+    "label": "호재",
+    "emoji": "🟢"
+   }
+  },
+  {
+   "title": "SK하이닉스, 180조 자금 집행 시험대…26.8조 AI 베팅은 ‘묘수’인가 ‘자충수’인가",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9DNFowUmZQdkJUMFVGa255RHFtYnExdzdpb21pcE5vSE9wTGpTNVlOZG1HVTk2T0NaMmM1UURvcVZDQlM5MlBvRzFneGpJTWxiRXhVVjNWM2Q4VnZSekJ1dGVLUUNja3dZemlDZmlfSQ?oc=5",
+   "source": "뉴스퀘스트",
+   "date": "2026-12-29",
+   "datetime": "2026-12-29 16:38 KST",
+   "signal": {
+    "cls": "flat",
+    "label": "중립",
+    "emoji": "⚪"
+   }
+  },
   {
    "title": "[글로벌 이슈K] 美 칩통제법 역설…삼성·SK하이닉스, 中 주문 감소 변수",
    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBiVE42cWFiTFRtc0Y5MVlBa0tZTGFlUHJYeGxrY2NUYm4yckxGWE5UblM1cnpkUkNLV0FSekpDS3J4U1BkLXV1RHJsd3ZaY1diWkt1NHM1YmlIVFRt?oc=5",
@@ -67,71 +127,6 @@
     "emoji": "🟢"
    },
    "summary": "뉴스핌은 12/28 급락한 반도체주가 12/29 반등해 삼성전자·SK하이닉스가 강세라고 전했습니다(제목 기준, 원문 미확인). 12/29 종가 SK하이닉스 115.7만(+2.03%)과 방향이 일치합니다."
-  },
-  {
-   "title": "NH證 “SK스퀘어, 주주환원 확대 매력…SK하이닉스 연동성에 목표가 하향”",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNd0piRFpfM1B2Wl81czROTElPWG9nS3R0bnczRUhiQ0x5Wm5qN1lEZlFZZUJBalFzTklRN2dld0lNRXpYa0VlV1pSZUpta3oxcTRMbkFQNFdVMDRIZzV1MTVhUURwR29Hd3RydG9lNWotcndPcTd4MVd5bXRfQ1ptMDNXZmFfWThB0gGcAUFVX3lxTE9nd0xWQzNIdktZUm1MdFMzeEh6c01TcTR5WEpMVWRrVVRVeGIzbGQybE5Vdm82bDFXYkY3NHdMOThNWkpnSmliN2VQUkNoNTM4dlpnNFVhYTVESElFV2JVWnNOVHZkNVo3QXdMaVZTempJUDFBUHlSYWxqZ1VNVlVYcks3WWxsOEJJX2RxLTJnb0lZYlR6R3FZbFNQWA?oc=5",
-   "source": "Chosunbiz",
-   "date": "2026-12-29",
-   "datetime": "2026-12-29 08:48 KST",
-   "signal": {
-    "cls": "up",
-    "label": "호재",
-    "emoji": "🟢"
-   },
-   "summary": "조선은 NH투자증권이 SK스퀘어의 주주환원 확대 매력을 평가하면서도 SK하이닉스 연동성을 이유로 목표가를 낮췄다고 전했습니다(제목 기준, 원문 미확인). SK하이닉스 목표가 변경은 아니며 지주사 기사입니다."
-  },
-  {
-   "title": "삼성전자·SK하이닉스, 호남 반도체 입주협약 내달 7일 추진",
-   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE8zcjJRT0NSYUtMVl9ZODdVdURwMFplZGZzUmhxNW1CVmFQUmhndF9TczNsY0pwOVdFb2Q2dlozNmNkZnJMZ05DR2Etdw?oc=5",
-   "source": "아이뉴스24",
-   "date": "2026-12-29",
-   "datetime": "2026-12-29 06:00 KST",
-   "signal": {
-    "cls": "flat",
-    "label": "중립",
-    "emoji": "⚪"
-   },
-   "summary": "아이뉴스24는 삼성전자·SK하이닉스가 호남 반도체 입주협약을 다음 달 7일 추진한다고 전했습니다(제목 기준, 원문 미확인). 중장기 투자 일정 재료로 판정과 직접 관련은 낮습니다."
-  },
-  {
-   "title": "[증시 PICK] 삼성전자·SK하이닉스 85조원 사들였던 개미들…최근 5거래일간 3조원 팔았다",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE91Z01RaXVFNkZlU2l1YzdONVJfUkRFX2lEZlBWNVdXd2dXN3F6Smp4YjlfNTZGaDdHc0ZUVlAtREg1dUp4MnpJeXdiOW1XOEpsZXg4eUpwQ1ZtRXI5SmZmVVVrN1BZeXlLajJsTGN3?oc=5",
-   "source": "데일리25",
-   "date": "2026-12-29",
-   "datetime": "2026-12-29 02:50 KST",
-   "signal": {
-    "cls": "flat",
-    "label": "중립",
-    "emoji": "⚪"
-   },
-   "summary": "데일리25는 개인투자자가 삼성전자·SK하이닉스를 85조원어치 사들였다가 최근 5거래일간 3조원을 팔았다고 전했습니다(제목 기준, 원문 미확인). 12/29 개인 순매수 전환 보도와 구분해 보아야 합니다."
-  },
-  {
-   "title": "SK하이닉스, HBM4E 8단부터 양산…고객 선점에 승부수",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB4c3JTS1E0Z2IzeFBHaVl3QzFwanhDaS1SNDZjd0VNbXUtZkp5SXFWQUZpanhFRkU3Tmc2azE5YnFnTmxyQ2ZiNmVCdWVHZnhQMVNIYlljaTNlYVZQRm1kSVlib0trVi12?oc=5",
-   "source": "녹색경제신문",
-   "date": "2026-12-28",
-   "datetime": "2026-12-28 21:27 KST",
-   "signal": {
-    "cls": "up",
-    "label": "호재",
-    "emoji": "🟢"
-   },
-   "summary": "녹색경제신문은 SK하이닉스가 HBM4E를 8단부터 양산해 고객 선점에 승부수를 던졌다고 전했습니다(제목 기준, 원문 미확인). 12/27~12/28 HBM4E 양산 개시 보도의 후속 기사입니다."
-  },
-  {
-   "title": "[헬로스톡] 12/28 주목할 종목 : SK하이닉스·현대차·한전KPS·브릴스",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1FMWV5Yk1hQ0U1eEhlbGFXeXZDVUJuZVA4elFZdV9sb2p1YzRGOUpPeUVXcWFpaTNPOU90VWFXS3IwZzVrY19acW9Ka0NjMWpfa1V2ZjVTY3Q0b0Z4Ukt3?oc=5",
-   "source": "헬로티",
-   "date": "2026-12-28",
-   "datetime": "2026-12-28 17:43 KST",
-   "signal": {
-    "cls": "flat",
-    "label": "중립",
-    "emoji": "⚪"
-   },
-   "summary": "헬로티는 12/28 주목할 종목에 SK하이닉스를 포함했습니다(제목 기준, 원문 미확인). 단순 종목 소개성 기사로 판정과 직접 관련은 낮습니다."
   }
  ]
 }
