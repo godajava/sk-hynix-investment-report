@@ -5,8 +5,8 @@
  "previousCloseSource": "yahoo-daily+tradingview-ok",
  "change": 23000,
  "changePercent": 2.03,
- "marketTime": "2026-12-29 15:08 KST",
- "fetchedAt": "2026-12-29 15:28 KST",
+ "marketTime": "2026-12-29 15:30 KST",
+ "fetchedAt": "2026-12-29 15:53 KST",
  "days": [
   {
    "date": "2026-12-28",
@@ -22,7 +22,7 @@
    "high": 1183000.0,
    "low": 1151000.0,
    "close": 1157000.0,
-   "volume": 1855396
+   "volume": 2325069
   }
  ],
  "indicators": {
@@ -50,10 +50,10 @@
    "read": "중립 구간 · K < D (단기 하락 우위)"
   },
   "volume": {
-   "today": 1855396,
+   "today": 2325069,
    "ma20": 3332210,
-   "ratio": 0.56,
-   "read": "20일 평균 대비 0.6배 — 감소"
+   "ratio": 0.7,
+   "read": "20일 평균 대비 0.7배 — 감소"
   }
  }
 }

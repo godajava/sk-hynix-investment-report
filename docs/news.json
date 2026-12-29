@@ -1,8 +1,104 @@
 {
- "fetchedAt": "2026-12-29 02:41 KST",
+ "fetchedAt": "2026-12-29 15:53 KST",
  "query": "SK하이닉스 when:7d",
  "source": "Google News RSS",
  "items": [
+  {
+   "title": "[글로벌 이슈K] 美 칩통제법 역설…삼성·SK하이닉스, 中 주문 감소 변수",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBiVE42cWFiTFRtc0Y5MVlBa0tZTGFlUHJYeGxrY2NUYm4yckxGWE5UblM1cnpkUkNLV0FSekpDS3J4U1BkLXV1RHJsd3ZaY1diWkt1NHM1YmlIVFRt?oc=5",
+   "source": "뉴스핌",
+   "date": "2026-12-29",
+   "datetime": "2026-12-29 14:21 KST",
+   "signal": {
+    "cls": "flat",
+    "label": "중립",
+    "emoji": "⚪"
+   }
+  },
+  {
+   "title": "엔비디아 쏠림 줄고 ASIC 늘자 HBM 경쟁 공식 바꾼 SK하이닉스",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQSm8tVndOeTlfeEtySWFoSHdTTFVabzVacEJfNFNHcXlWZEFoTzVwXzlKcy16dmxERUYzbUlYNElNeEhrcnJZemk2c0sycmVqNXBvNU93cF92UjVrS1RxZ2FpeEdKdFlxNWN1SFNuM05neS1SN2YwUG1jSXdzMks3bWEyWWg?oc=5",
+   "source": "글로벌이코노믹",
+   "date": "2026-12-29",
+   "datetime": "2026-12-29 14:05 KST",
+   "signal": {
+    "cls": "flat",
+    "label": "중립",
+    "emoji": "⚪"
+   }
+  },
+  {
+   "title": "[단독]SK하이닉스, 청주 HBM 후공정 또 확장…HBM4E 대응 채비",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1MU2M1UEJjZVF3aHN5bHF4YXp6M0tNblNXX1ZodWdPM2pyeHVkbUJ6a1pjbVc2bkstTlByRDVnQlA1Sm1XbzNubE1BbWtwa0p2QUkxaWtzMGcwYV9MelMyaXVGRGJ5ZHU00gFsQVVfeXFMT1d1TFRTZEk5MzhiWUktQy0tRVNNdEctQVc2ejdkX19HQWJNZkNXUW9td19RS2xHQVVVWnFEOWROTFpjd2daOW1tLXRGOWdhLWQ2d0hBWlR5LXN2RUVqRlU1d0p0TTNBZXI5VkpT?oc=5",
+   "source": "블로터",
+   "date": "2026-12-29",
+   "datetime": "2026-12-29 13:49 KST",
+   "signal": {
+    "cls": "flat",
+    "label": "중립",
+    "emoji": "⚪"
+   }
+  },
+  {
+   "title": "명지대 하상렬 연구팀, SK하이닉스 ‘웨이퍼 본딩 산학연구센터’ 선정",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8wU0FneEdidmoyZWoySnR0UURKNlN3ZUxCMWtsdGtySEV1WHJXdDdkSERnbkxyckVEYlJjQVpwRzlTeUNzY3REdm1QQmFINHpacjNFRkh3?oc=5",
+   "source": "중앙일보",
+   "date": "2026-12-29",
+   "datetime": "2026-12-29 11:25 KST",
+   "signal": {
+    "cls": "flat",
+    "label": "중립",
+    "emoji": "⚪"
+   }
+  },
+  {
+   "title": "[특징주] 전날 급락한 반도체株 반등…삼성전자·SK하이닉스 강세",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1RekpKOUl6NTRSSVpYTE9pUG5JLU5jSnhyTnpib1hQanNkRzRnNHlKbHhlajJ0RUlBUDVHVW94WnFWb05ya3cyQUZCbXNhQ1owRldvZXoxRXNYZkdD?oc=5",
+   "source": "뉴스핌",
+   "date": "2026-12-29",
+   "datetime": "2026-12-29 09:55 KST",
+   "signal": {
+    "cls": "up",
+    "label": "호재",
+    "emoji": "🟢"
+   }
+  },
+  {
+   "title": "NH證 “SK스퀘어, 주주환원 확대 매력…SK하이닉스 연동성에 목표가 하향”",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNd0piRFpfM1B2Wl81czROTElPWG9nS3R0bnczRUhiQ0x5Wm5qN1lEZlFZZUJBalFzTklRN2dld0lNRXpYa0VlV1pSZUpta3oxcTRMbkFQNFdVMDRIZzV1MTVhUURwR29Hd3RydG9lNWotcndPcTd4MVd5bXRfQ1ptMDNXZmFfWThB0gGcAUFVX3lxTE9nd0xWQzNIdktZUm1MdFMzeEh6c01TcTR5WEpMVWRrVVRVeGIzbGQybE5Vdm82bDFXYkY3NHdMOThNWkpnSmliN2VQUkNoNTM4dlpnNFVhYTVESElFV2JVWnNOVHZkNVo3QXdMaVZTempJUDFBUHlSYWxqZ1VNVlVYcks3WWxsOEJJX2RxLTJnb0lZYlR6R3FZbFNQWA?oc=5",
+   "source": "Chosunbiz",
+   "date": "2026-12-29",
+   "datetime": "2026-12-29 08:48 KST",
+   "signal": {
+    "cls": "up",
+    "label": "호재",
+    "emoji": "🟢"
+   }
+  },
+  {
+   "title": "삼성전자·SK하이닉스, 호남 반도체 입주협약 내달 7일 추진",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE8zcjJRT0NSYUtMVl9ZODdVdURwMFplZGZzUmhxNW1CVmFQUmhndF9TczNsY0pwOVdFb2Q2dlozNmNkZnJMZ05DR2Etdw?oc=5",
+   "source": "아이뉴스24",
+   "date": "2026-12-29",
+   "datetime": "2026-12-29 06:00 KST",
+   "signal": {
+    "cls": "flat",
+    "label": "중립",
+    "emoji": "⚪"
+   }
+  },
+  {
+   "title": "[증시 PICK] 삼성전자·SK하이닉스 85조원 사들였던 개미들…최근 5거래일간 3조원 팔았다",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE91Z01RaXVFNkZlU2l1YzdONVJfUkRFX2lEZlBWNVdXd2dXN3F6Smp4YjlfNTZGaDdHc0ZUVlAtREg1dUp4MnpJeXdiOW1XOEpsZXg4eUpwQ1ZtRXI5SmZmVVVrN1BZeXlLajJsTGN3?oc=5",
+   "source": "데일리25",
+   "date": "2026-12-29",
+   "datetime": "2026-12-29 02:50 KST",
+   "signal": {
+    "cls": "flat",
+    "label": "중립",
+    "emoji": "⚪"
+   }
+  },
   {
    "title": "SK하이닉스, HBM4E 8단부터 양산…고객 선점에 승부수",
    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB4c3JTS1E0Z2IzeFBHaVl3QzFwanhDaS1SNDZjd0VNbXUtZkp5SXFWQUZpanhFRkU3Tmc2azE5YnFnTmxyQ2ZiNmVCdWVHZnhQMVNIYlljaTNlYVZQRm1kSVlib0trVi12?oc=5",
@@ -17,19 +113,6 @@
    "summary": "녹색경제신문은 SK하이닉스가 HBM4E를 8단부터 양산해 고객 선점에 승부수를 던졌다고 전했습니다(제목 기준, 원문 미확인). 12/27~12/28 HBM4E 양산 개시 보도의 후속 기사입니다."
   },
   {
-   "title": "삼성전자·SK하이닉스 반도체 팹 입주협약식 다음달 7일",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5wMWZYdExSdWppR1ZXRFF1VGdNbTFNaVJPckxzWnl0aEdaVi1fVHhkNkNUNGJuYVpuQkdvN0dhMm9KWVlpcmdwSHFMbzYyWF9IZTByYnJxaVZNOUpXYzRGZg?oc=5",
-   "source": "KBC광주방송",
-   "date": "2026-12-28",
-   "datetime": "2026-12-28 21:17 KST",
-   "signal": {
-    "cls": "flat",
-    "label": "중립",
-    "emoji": "⚪"
-   },
-   "summary": "KBC광주방송은 삼성전자·SK하이닉스 반도체 팹 입주협약식이 다음 달 7일 열린다고 전했습니다(제목 기준, 지역·세부 내용 확인 불가). 중장기 투자 일정 재료로 오늘 주가·판정과 직접 관련은 낮습니다."
-  },
-  {
    "title": "[헬로스톡] 12/28 주목할 종목 : SK하이닉스·현대차·한전KPS·브릴스",
    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1FMWV5Yk1hQ0U1eEhlbGFXeXZDVUJuZVA4elFZdV9sb2p1YzRGOUpPeUVXcWFpaTNPOU90VWFXS3IwZzVrY19acW9Ka0NjMWpfa1V2ZjVTY3Q0b0Z4Ukt3?oc=5",
    "source": "헬로티",
@@ -41,97 +124,6 @@
     "emoji": "⚪"
    },
    "summary": "헬로티는 12/28 주목할 종목에 SK하이닉스를 포함했습니다(제목 기준, 원문 미확인). 단순 종목 소개성 기사로 판정과 직접 관련은 낮습니다."
-  },
-  {
-   "title": "CFO 신설한 SK하이닉스, 자금 운용 힘 싣는다…펀드 투자로 신호탄",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE53Q3lZOWFSS1RkUVdTalNfQzRtR3A3TlZoRjE2SnIySHBqR2tCUGJNcEktaGgxb3U1WGlSdi1iR0RxWnJRUUhRc2FSSVpnQnFGdE9QV0xZSkRmZHN0QUI0WGpGQURGRFlESWE2eDln?oc=5",
-   "source": "아시아투데이",
-   "date": "2026-12-28",
-   "datetime": "2026-12-28 17:17 KST",
-   "signal": {
-    "cls": "flat",
-    "label": "중립",
-    "emoji": "⚪"
-   },
-   "summary": "아시아투데이는 SK하이닉스가 CFO를 신설하고 펀드 투자로 자금 운용에 힘을 싣는다고 전했습니다(제목 기준, 원문 미확인). 재무·자금 운용 강화 재료로 F1~F5와 직접 연결되지는 않습니다."
-  },
-  {
-   "title": "불붙는 HBM4E 경쟁…심화된 삼성전자·SK하이닉스 주도권 쟁탈전 [반도체레이다]",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBPb2xOSlVHQmNoUEQzTjlkYk1MOWVtWjRrSTVqdTVkVnM4S0didWZRNWRjZlNOMFJEODBjQm1HWU5zSVQ1SWxnMDJLVTd3cWREakdVQ3VNX3d1ZTdHY3RjRUE1d20?oc=5",
-   "source": "디지털데일리",
-   "date": "2026-12-28",
-   "datetime": "2026-12-28 17:16 KST",
-   "signal": {
-    "cls": "flat",
-    "label": "중립",
-    "emoji": "⚪"
-   },
-   "summary": "디지털데일리는 HBM4E를 둘러싼 삼성전자·SK하이닉스의 주도권 경쟁이 심화됐다고 전했습니다(제목 기준, 원문 미확인). 업황·경쟁 구도 재료입니다."
-  },
-  {
-   "title": "하나證, SK하이닉스 목표가 280만원 유지…\"메모리 가격 하락해도 주가 낙폭 제한적\"",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9ueHUySkpOaWpmdkFWZG45UWNBQlpyRXh1TGNvaE56UWtIVVNDaFd6NjlvZU1VUmN2dmdFV3B5QVJnX2xYellvb0RuazJRTnZ0QWNiRmhiLVBQR3VnRkN3bGdILUE?oc=5",
-   "source": "매일일보",
-   "date": "2026-12-28",
-   "datetime": "2026-12-28 17:11 KST",
-   "signal": {
-    "cls": "down",
-    "label": "악재",
-    "emoji": "🔴"
-   },
-   "summary": "매일일보는 하나증권이 12/28 SK하이닉스 목표가 280만원을 유지하며 메모리 가격이 하락해도 주가 낙폭은 제한적이라고 봤다고 전했습니다(검색 요약 기준, 원문 미확인). 4Q 영업이익은 약 99조원(보도에 따라 98.7조원)으로 낮췄고 D램·낸드 출하 증가율은 하향했으며 ASP 상승률은 유지했습니다. 12/28 종가 113.4만 기준 상승 여력은 보도상 약 146.9%입니다."
-  },
-  {
-   "title": "브이엠, SK하이닉스에 454억 규모 반도체 제조장비 공급",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBNU0J0NjIxVHhNdmN0TWJ2NG1kQlVqeGFsUjhFRjZzU195Y1RTQlR4Qi1FZkJVVm9QU0RQYUhOSFpDLUVkRElHVERmdFE1S09RVWduVEhSclhEOXZkUXN2bXB0Sk5qRGNzNWVR?oc=5",
-   "source": "FA저널",
-   "date": "2026-12-28",
-   "datetime": "2026-12-28 17:07 KST",
-   "signal": {
-    "cls": "flat",
-    "label": "중립",
-    "emoji": "⚪"
-   },
-   "summary": "FA저널은 브이엠이 SK하이닉스에 454억 원 규모의 반도체 제조장비를 공급한다고 전했습니다(제목 기준, 원문 미확인). 장비 투자 지속을 시사하는 협력사 수주 공시성 기사입니다."
-  },
-  {
-   "title": "[ETF 시황] 코스피 2% 급락에 SK하이닉스 레버리지 ETF 줄하락",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE54OE94d2dOQU9jc2J2LWRlSjJjTEZ6NE9BdFlTRHZfaHQyX1h1bXFVSE9fd2gxbkc1WXdoRXpXWUZkbFdtcjBfbnAybF9BdG9VUXNWOUZpdkdmVWFK?oc=5",
-   "source": "뉴스핌",
-   "date": "2026-12-28",
-   "datetime": "2026-12-28 16:27 KST",
-   "signal": {
-    "cls": "down",
-    "label": "악재",
-    "emoji": "🔴"
-   },
-   "summary": "뉴스핌은 코스피가 2% 급락하면서 SK하이닉스 레버리지 ETF가 줄하락했다고 전했습니다(제목 기준, 원문 미확인). 12/28 SK하이닉스 -3.74% 하락의 파생 효과를 다룬 시황성 기사입니다."
-  },
-  {
-   "title": "SK하이닉스, 차세대 HBM4E 8단 제품 양산 개시",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNd18xNTNCLVk0VGFud2lPRXVuZTZ5QkNKM0U5OXJoWHc1c2dsWDFCdkpPUTBibERJM1VzNU5YTEExdHlBbzBpUjNVVHZXWW5lTFROeEZ1QTdUTWNISU0wTl9HeTl2SUs5cTYzTGs4VW9iQWVTcU9EbUZQVXhvRC01VEdTOGhUMjN3NDJKNg?oc=5",
-   "source": "YTN 사이언스",
-   "date": "2026-12-28",
-   "datetime": "2026-12-28 16:05 KST",
-   "signal": {
-    "cls": "up",
-    "label": "호재",
-    "emoji": "🟢"
-   },
-   "summary": "YTN 사이언스는 SK하이닉스가 차세대 HBM4E 8단 제품의 양산을 시작했다고 전했습니다(제목 기준, 원문 미확인). 기술 경쟁력·업황 재료이나 12/28 주가는 수출통제 우려와 연말 수급에 하락했습니다."
-  },
-  {
-   "title": "[마감시황] 코스피, 삼성전자·SK하이닉스 약세에 2% 하락…코스닥 강보합",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBFS1N4bENFak94eFBDR1J6S3pCSk5xSm43ai1kTUlfNXhoem5GaW9VTFR6M0xfbVRucy1RRUN0dlpXUDY4U0w3QmZGeUpkTkdJRHRLZ2pDTHlqNTd6?oc=5",
-   "source": "뉴스핌",
-   "date": "2026-12-28",
-   "datetime": "2026-12-28 15:59 KST",
-   "signal": {
-    "cls": "down",
-    "label": "악재",
-    "emoji": "🔴"
-   },
-   "summary": "뉴스핌 마감시황은 12/28 코스피가 삼성전자·SK하이닉스 약세로 2% 하락(5,139.09)하고 코스닥은 강보합이었다고 전했습니다(제목 기준, 원문 미확인). 수치는 quote.json의 코스피 -2.05%와 일치합니다."
   }
  ]
 }
