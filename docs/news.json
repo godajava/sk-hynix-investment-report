@@ -1,8 +1,68 @@
 {
- "fetchedAt": "2026-12-30 00:44 KST",
+ "fetchedAt": "2026-12-30 15:53 KST",
  "query": "SK하이닉스 when:7d",
  "source": "Google News RSS",
  "items": [
+  {
+   "title": "동부건설, SK하이닉스 용인서 3213억 원 수주…올해 반도체 수주 1조 돌파",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9GTzk0NUotb1c1MzQtaDF4XzY3UG5kZ21Gcnk0TGR6MndVQ05ETVM2OWNyN0ZObWZjZVpabzVNMnJHQ1NtejNtNE1ZNm42TTV3?oc=5",
+   "source": "문화일보",
+   "date": "2026-12-30",
+   "datetime": "2026-12-30 15:33 KST",
+   "signal": {
+    "cls": "up",
+    "label": "호재",
+    "emoji": "🟢"
+   }
+  },
+  {
+   "title": "SK하이닉스 14조 배당...내년초 결산배당 15兆 또 있어",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5xTWRUVTF0VjVtODdpd0xhZjBXc3A5eE9wYm5BY29vdFVScFRSUGtTS0swbVExTi1GRzZTWWo0ckp1MEdpX2VuWjZxbkFpVDd5QXFheWhZVWZXX3pqMlE?oc=5",
+   "source": "뉴스톱",
+   "date": "2026-12-30",
+   "datetime": "2026-12-30 12:08 KST",
+   "signal": {
+    "cls": "flat",
+    "label": "중립",
+    "emoji": "⚪"
+   }
+  },
+  {
+   "title": "SK하이닉스, 폐장일 111만 7,000원으로 밀려…장중 3.46% 하락",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1Jd2M0M1JoQkR4aktGNGtkdjJaZFVvb3BSUXJUdGdfTXZQRVE0WFV2VnpsbExGSHFKc1p6YVJfNjFTdEdLdDdZZDdwMXJzTFI4andQT2gyT0xtWkE3Q1RNV2gxU2o1T3M?oc=5",
+   "source": "제민일보",
+   "date": "2026-12-30",
+   "datetime": "2026-12-30 11:01 KST",
+   "signal": {
+    "cls": "down",
+    "label": "악재",
+    "emoji": "🔴"
+   }
+  },
+  {
+   "title": "삼성전자 -29%, 하이닉스 -37%…목표주가 확 떨어뜨렸다 [오늘 나온 보고서]",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE90N0NEOEJvNFNXY2wtSzdrWGtfOUdZTGRCOVFlN1AzVEQtTWlodGF4YXpDcVZPM3lBRnF3NWU4QXE0TGw2OXdhUncxVHliZkpTdmc?oc=5",
+   "source": "매일경제",
+   "date": "2026-12-30",
+   "datetime": "2026-12-30 09:02 KST",
+   "signal": {
+    "cls": "flat",
+    "label": "중립",
+    "emoji": "⚪"
+   }
+  },
+  {
+   "title": "SK하이닉스가 만들어준 177조 NAV…SK스퀘어의 초라한 투자 성적표",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBFdHQ2OF90Znp2QWpVckRsZmpVbUkwS19RTHpNTHRPZEMtbGZwZXlJTW5wb0ZiLU5fYUFLclc1ZlhaV2dCM2dWNWxuQlJ1VTA?oc=5",
+   "source": "딜사이트",
+   "date": "2026-12-30",
+   "datetime": "2026-12-30 06:00 KST",
+   "signal": {
+    "cls": "flat",
+    "label": "중립",
+    "emoji": "⚪"
+   }
+  },
   {
    "title": "[2026 결산] 삼성전자·SK하이닉스, 韓 기업사 새로 쓴 한 해…메모리가 바꾼 AI 패권①",
    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9FMEY5T3FnT19taWpOM3FueUZFMmJ2aVV0QmtsN095UlJEMXJtYWJIRjFuOXNsZm1DVFE5SWZjaFBGTm1lcFR5NldtbFl1OGM5SFQzV0dtSGxlXy12T2RSSG1ORmYwTjV2?oc=5",
@@ -17,17 +77,16 @@
    "summary": "녹색경제신문은 연말 결산 기획으로 삼성전자·SK하이닉스가 메모리 호황으로 韓 기업사를 새로 쓴 한 해를 짚었습니다(제목 기준, 원문 미확인). 올해 업황 회고 성격이라 판정과 직접 관련은 낮습니다."
   },
   {
-   "title": "SK하이닉스, 7세대 HBM4E 양산 개시...차세대 AI 메모리 경쟁 격화",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQcVRlNXBYMUZsVkRoSWZfNnAyRmJaQ0xZMjgxX3dqRmpkZ2JrWFE1N1JGcnZjRC1Kamd5TXhDNTBnNW1zS2Y0RlZ2eWtaYlNyNWtvSlpXcTJmWmk0Mk9VdzZJNWRfZWF0OUc0LTNHRk9JQzZFZnc4Wm5CMk83ZlVFbWJvbw?oc=5",
-   "source": "조선일보",
+   "title": "코스피 5200선 회복에도…외국인, 삼성전자·SK하이닉스 7000억 팔았다",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1FbFZwdmJhM3UxWmExQ0ZLYmJfcnh6WGdCcllOOUtoVmRzVmx0ckxKLWJ2ZWJoWk92MXJFSnNWNlZ2NUN1ZjZNWlhicHgxVTdCSkhMS1lyU3M0eWREYU9DLWtKcU5tVy1T?oc=5",
+   "source": "녹색경제신문",
    "date": "2026-12-29",
-   "datetime": "2026-12-29 18:23 KST",
+   "datetime": "2026-12-29 18:20 KST",
    "signal": {
-    "cls": "down",
-    "label": "악재",
-    "emoji": "🔴"
-   },
-   "summary": "조선일보는 SK하이닉스가 7세대 HBM4E 양산을 시작해 차세대 AI 메모리 경쟁이 격화된다고 전했습니다(제목 기준, 원문 미확인). 신호등 빨강은 '격화' 키워드 영향이며 실제 내용은 양산 개시라는 업황·경쟁 재료입니다."
+    "cls": "up",
+    "label": "호재",
+    "emoji": "🟢"
+   }
   },
   {
    "title": "고용시장에도 반도체 훈풍…SK하이닉스, LG전자 국민연금 가입자 수 추월·격차 확대",
@@ -67,71 +126,6 @@
     "emoji": "⚪"
    },
    "summary": "뉴스퀘스트는 SK하이닉스가 180조원 자금 집행의 시험대에 올랐고 26.8조원 규모 AI 투자가 묘수인지 자충수인지 짚었습니다(제목 기준, 원문 미확인). 대규모 투자 부담과 성과 기대를 함께 다룬 분석 기사입니다."
-  },
-  {
-   "title": "[글로벌 이슈K] 美 칩통제법 역설…삼성·SK하이닉스, 中 주문 감소 변수",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBiVE42cWFiTFRtc0Y5MVlBa0tZTGFlUHJYeGxrY2NUYm4yckxGWE5UblM1cnpkUkNLV0FSekpDS3J4U1BkLXV1RHJsd3ZaY1diWkt1NHM1YmlIVFRt?oc=5",
-   "source": "뉴스핌",
-   "date": "2026-12-29",
-   "datetime": "2026-12-29 14:21 KST",
-   "signal": {
-    "cls": "flat",
-    "label": "중립",
-    "emoji": "⚪"
-   },
-   "summary": "뉴스핌은 美 칩통제법이 오히려 삼성전자·SK하이닉스의 中 주문 감소 변수로 작용할 수 있다고 짚었습니다(제목 기준, 원문 미확인). 12/28~12/29 수출통제 법안 시행 임박·中 공장 장비 허가 12/31 만료 이슈(F4)와 같은 맥락입니다."
-  },
-  {
-   "title": "엔비디아 쏠림 줄고 ASIC 늘자 HBM 경쟁 공식 바꾼 SK하이닉스",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQSm8tVndOeTlfeEtySWFoSHdTTFVabzVacEJfNFNHcXlWZEFoTzVwXzlKcy16dmxERUYzbUlYNElNeEhrcnJZemk2c0sycmVqNXBvNU93cF92UjVrS1RxZ2FpeEdKdFlxNWN1SFNuM05neS1SN2YwUG1jSXdzMks3bWEyWWg?oc=5",
-   "source": "글로벌이코노믹",
-   "date": "2026-12-29",
-   "datetime": "2026-12-29 14:05 KST",
-   "signal": {
-    "cls": "flat",
-    "label": "중립",
-    "emoji": "⚪"
-   },
-   "summary": "글로벌이코노믹은 엔비디아 쏠림이 줄고 ASIC이 늘면서 SK하이닉스가 HBM 경쟁 공식을 바꿨다고 전했습니다(제목 기준, 원문 미확인). 업황·경쟁 구도 재료입니다."
-  },
-  {
-   "title": "[단독]SK하이닉스, 청주 HBM 후공정 또 확장…HBM4E 대응 채비",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1MU2M1UEJjZVF3aHN5bHF4YXp6M0tNblNXX1ZodWdPM2pyeHVkbUJ6a1pjbVc2bkstTlByRDVnQlA1Sm1XbzNubE1BbWtwa0p2QUkxaWtzMGcwYV9MelMyaXVGRGJ5ZHU00gFsQVVfeXFMT1d1TFRTZEk5MzhiWUktQy0tRVNNdEctQVc2ejdkX19HQWJNZkNXUW9td19RS2xHQVVVWnFEOWROTFpjd2daOW1tLXRGOWdhLWQ2d0hBWlR5LXN2RUVqRlU1d0p0TTNBZXI5VkpT?oc=5",
-   "source": "블로터",
-   "date": "2026-12-29",
-   "datetime": "2026-12-29 13:49 KST",
-   "signal": {
-    "cls": "flat",
-    "label": "중립",
-    "emoji": "⚪"
-   },
-   "summary": "블로터 단독은 SK하이닉스가 청주 HBM 후공정을 또 확장해 HBM4E에 대응한다고 전했습니다(제목 기준, 원문 미확인). 설비 투자 지속을 시사하는 재료입니다."
-  },
-  {
-   "title": "명지대 하상렬 연구팀, SK하이닉스 ‘웨이퍼 본딩 산학연구센터’ 선정",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8wU0FneEdidmoyZWoySnR0UURKNlN3ZUxCMWtsdGtySEV1WHJXdDdkSERnbkxyckVEYlJjQVpwRzlTeUNzY3REdm1QQmFINHpacjNFRkh3?oc=5",
-   "source": "중앙일보",
-   "date": "2026-12-29",
-   "datetime": "2026-12-29 11:25 KST",
-   "signal": {
-    "cls": "flat",
-    "label": "중립",
-    "emoji": "⚪"
-   },
-   "summary": "중앙일보는 명지대 하상렬 연구팀이 SK하이닉스 웨이퍼 본딩 산학연구센터에 선정됐다고 전했습니다(제목 기준, 원문 미확인). 판정과 직접 관련은 낮은 산학 협력 기사입니다."
-  },
-  {
-   "title": "[특징주] 전날 급락한 반도체株 반등…삼성전자·SK하이닉스 강세",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1RekpKOUl6NTRSSVpYTE9pUG5JLU5jSnhyTnpib1hQanNkRzRnNHlKbHhlajJ0RUlBUDVHVW94WnFWb05ya3cyQUZCbXNhQ1owRldvZXoxRXNYZkdD?oc=5",
-   "source": "뉴스핌",
-   "date": "2026-12-29",
-   "datetime": "2026-12-29 09:55 KST",
-   "signal": {
-    "cls": "up",
-    "label": "호재",
-    "emoji": "🟢"
-   },
-   "summary": "뉴스핌은 12/28 급락한 반도체주가 12/29 반등해 삼성전자·SK하이닉스가 강세라고 전했습니다(제목 기준, 원문 미확인). 12/29 종가 SK하이닉스 115.7만(+2.03%)과 방향이 일치합니다."
   }
  ]
 }
