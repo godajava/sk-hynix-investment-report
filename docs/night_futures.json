@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-31 10:41 KST",
+  "fetchedAt": "2026-12-31 12:51 KST",
   "note": "night_futures=KRX:K2I1!(트레이딩뷰, 20분 지연). 야간 세션(18:00~익일 06:00) 종료 후에는 야간 종가에 해당. 근사 지표이며 투자 판단은 종가 기준.",
   "night_futures": {
     "symbol": "KRX:K2I1!",
@@ -59,12 +59,12 @@
     "open": 24973.02,
     "high": 24999.65,
     "low": 24565.92,
-    "volume": 7141215711,
+    "volume": 7141254870,
     "mode": "delayed_streaming_900",
     "perfWPct": 0.03,
     "perf1MPct": 1.92,
-    "updateTime": 1798678800.661545,
-    "updateTimeKST": "12-31 10:00:00"
+    "updateTime": 1798680405.419806,
+    "updateTimeKST": "12-31 10:26:45"
   },
   "sp500": {
     "symbol": "SP:SPX",
@@ -133,18 +133,18 @@
   "usdkrw": {
     "symbol": "FX_IDC:USDKRW",
     "name": "U.S. DOLLAR / SOUTH KOREAN WON",
-    "last": 1333.23,
-    "changePct": -0.19,
-    "change": -2.29,
+    "last": 1329.28,
+    "changePct": -0.47,
+    "change": -6.24,
     "open": 1335.33,
     "high": 1335.97,
-    "low": 1331.39,
+    "low": 1328.71,
     "volume": 0,
     "mode": "streaming",
-    "perfWPct": -0.34,
-    "perf1MPct": 0.56,
-    "updateTime": 1798680244.393732,
-    "updateTimeKST": "12-31 10:24:04"
+    "perfWPct": -0.62,
+    "perf1MPct": 0.28,
+    "updateTime": 1798688646.874088,
+    "updateTimeKST": "12-31 12:44:06"
   },
   "sk_hynix": {
     "symbol": "KRX:000660",
