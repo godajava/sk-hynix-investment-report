@@ -1,14 +1,14 @@
 {
- "fetchedAt": "2027-01-01 00:14 KST",
+ "fetchedAt": "2027-01-02 00:46 KST",
  "query": "SK하이닉스 when:7d",
  "source": "Google News RSS",
  "items": [
   {
-   "title": "용인 SK하이닉스 반도체클러스터 건설 현장서 40대 외주 업체 직원 부상",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE50aWllQ3NDOFZBQ0VhMklfenNENUZKM2R5aDlaNDYyTXY0V0JNYVNwbWw2dGpvaU9oZXhBM3BsbldyTHdwZW82ZENQNjVCbXpoaXR0NWdiWGlfT3hwSE1VUEFCMFRGb202YkdoZmlzeE5kNmFqSVgzaNIBeEFVX3lxTE5HVUN6czFWbVIyZEJxbDY4a1VQRzFJdHJnUVhab0dMTVVtV0F3dUg1X3ZDTGdyOWs1Ri10dk9memd6Rkx0NTdKNmxhQm9MVEtpM2EyR1VKOE1vTjNOcllCdXF6dmM5U0lOMjVrVUxwTVM0dWNKamdvVA?oc=5",
-   "source": "MBC 뉴스",
-   "date": "2026-12-31",
-   "datetime": "2026-12-31 21:53 KST",
+   "title": "SK하이닉스 하루 만에 1조 넘게 팔더니…개미들 돌연 '변심' [한경우의 돈 되는 데이터]",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9QY21rQ2pMS2RFeXB1NElSM191Y0d2dzIwSzIxUFhCSTQxa0NDclpNNlctRFlpbmdHWlc2cjVDUE5CdnRhaDJiNjIxSzhBaUlSOVo4amRBWXdjdw?oc=5",
+   "source": "한국경제",
+   "date": "2027-01-01",
+   "datetime": "2027-01-01 17:00 KST",
    "signal": {
     "cls": "flat",
     "label": "중립",
@@ -16,11 +16,71 @@
    }
   },
   {
-   "title": "SK하이닉스, ASML서 9.3조원 규모 DUV 장비 구매",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1pRXR2TEt3UndLZWRBUDZmQ2MyX2p6TVdhbF9NYTVHQlNpUk1ScDBVdlJHbUxpcGVMQzNqTDNHeHlRQ2owMUk3WmhpelRKd1lpRkllMjBXUlFoMmtENVZKeEs4d1F1M3hm?oc=5",
-   "source": "아이티데일리",
+   "title": "삼성·SK하이닉스 中 공장 장비 반입 美 승인 해 넘겨",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1ET1FlN2JEbUZXNUZsZExlVTBQb0g4T3FocFhuS29Od2xnbVhIaXZ5MnpUSDMwTVUwLWJtYVQ3ZU5ScjVkcjJaN2VVLVRRZGVlN0pTU0h6Rm14VXQzMmszTHVuRXI?oc=5",
+   "source": "매일일보",
+   "date": "2027-01-01",
+   "datetime": "2027-01-01 15:18 KST",
+   "signal": {
+    "cls": "flat",
+    "label": "중립",
+    "emoji": "⚪"
+   }
+  },
+  {
+   "title": "SK하이닉스 용인 팹에 용수 공급 시작…하루 최대 26만5000톤",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9RVk5aVGpwdmxKamJWZ3R6cUtPUUtVdjQ1aEpsVjRuVEktR0NVVjNxVnVfbHFXUVhlczBkdUFjdHhkTlVmOXB5QUFqWUxIdmd5MDE2RlZBTUYwQQ?oc=5",
+   "source": "한국경제",
+   "date": "2027-01-01",
+   "datetime": "2027-01-01 14:28 KST",
+   "signal": {
+    "cls": "flat",
+    "label": "중립",
+    "emoji": "⚪"
+   }
+  },
+  {
+   "title": "SK하이닉스 일본 공장설 133일째 미확정…답변 기한만 6개월로 늘렸다",
+   "url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxPTW5GSWV2V0VfOTNDa0o0REVBQWp2Z21TcUdGdVFITDE2TXVYMENJZVV0LVgybUtzN083VHczYW51b29weGo2ZVN6VGplMDlGMjFuUU5UMEhWb2pSZ1ZZYWstQ1h0UkN1R2RlNVduV0VjSUJLVXRFa1V3Z05hQTY1Rzc4SHlKcVktcXIxeHVvOGFsc2tlNUozZ3FIemtNWEUzWVRGVWZBRFFhVk9KUXlQZmFSZmJuNGY0a2d5SmhhbFNDSU1YSGNtRlF2WGVTOVhhdXI5LTU5QjQxWm4weHBSR29vMjBXNEEtbk1wM2dpbkh1UXladXJiVXpIbmVpTU1mTGhYb3RwRms0dXhMSGFkQ2p5X29yV2Jyd0dKU0RfbjZ2RFJsMDZyUGMzRG9iTk0?oc=5",
+   "source": "뉴스필드",
+   "date": "2027-01-01",
+   "datetime": "2027-01-01 12:12 KST",
+   "signal": {
+    "cls": "flat",
+    "label": "중립",
+    "emoji": "⚪"
+   }
+  },
+  {
+   "title": "SK하이닉스 효과?…충북 경제성장률 꼴찌서 전국 1위로",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9wMC1PbFNiVTRTWm9fTlNyLXM3V2p6d1JyZWthWUg4dmY1RGFGTmJaQkJpdGJQXzVwcXVVTzNTc21Dc3FoSzV0dzZyYnNKREpvamV1anlFanVSUQ?oc=5",
+   "source": "농민신문",
+   "date": "2027-01-01",
+   "datetime": "2027-01-01 09:09 KST",
+   "signal": {
+    "cls": "up",
+    "label": "호재",
+    "emoji": "🟢"
+   }
+  },
+  {
+   "title": "[증시 PICK] 삼성전자·SK하이닉스 고점에 산 개미들 어쩌나…본전 찾으려면 각각 106%·160% 올라야",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE54ZXlKQzFYM3hYdHV2dWQyaWltbVUwWS1uRG13ZldUM0RLYVNpVkFEUndpNDFELWZRRTJJZk9jYzF6ZTE0TlVOWDMzaDMwa1pBaW5sQUppTHdiZ0lzR2dsanhHdzNXU3JKVmdXVFFR?oc=5",
+   "source": "데일리25",
+   "date": "2027-01-01",
+   "datetime": "2027-01-01 08:47 KST",
+   "signal": {
+    "cls": "flat",
+    "label": "중립",
+    "emoji": "⚪"
+   }
+  },
+  {
+   "title": "용인 SK하이닉스 반도체클러스터 건설 현장서 40대 외주 업체 직원 부상",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE50aWllQ3NDOFZBQ0VhMklfenNENUZKM2R5aDlaNDYyTXY0V0JNYVNwbWw2dGpvaU9oZXhBM3BsbldyTHdwZW82ZENQNjVCbXpoaXR0NWdiWGlfT3hwSE1VUEFCMFRGb202YkdoZmlzeE5kNmFqSVgzaNIBeEFVX3lxTE5HVUN6czFWbVIyZEJxbDY4a1VQRzFJdHJnUVhab0dMTVVtV0F3dUg1X3ZDTGdyOWs1Ri10dk9memd6Rkx0NTdKNmxhQm9MVEtpM2EyR1VKOE1vTjNOcllCdXF6dmM5U0lOMjVrVUxwTVM0dWNKamdvVA?oc=5",
+   "source": "MBC 뉴스",
    "date": "2026-12-31",
-   "datetime": "2026-12-31 19:21 KST",
+   "datetime": "2026-12-31 21:53 KST",
    "signal": {
     "cls": "flat",
     "label": "중립",
@@ -57,66 +117,6 @@
    "source": "녹색경제신문",
    "date": "2026-12-31",
    "datetime": "2026-12-31 16:10 KST",
-   "signal": {
-    "cls": "flat",
-    "label": "중립",
-    "emoji": "⚪"
-   }
-  },
-  {
-   "title": "SK하이닉스, 여주에 AI 교육 ‘요람’… 이천·안성 등 5개 거점서 8785명 참여",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5KdTBqRU9oMWpQT0xDMXAxNHRCZzRMakxxeHVCeWdhMW5ZZDR6Qko5aU9DLTI1Q3NSckVmR290SnpUeFlEU2VPUWdNVzBlUXh6VFVIU0k1RzBNSjczQlhRV2FrVC1FaUlBbTQ3RE4zZFk1dkpWWkHSAWZBVV95cUxQVGQ3MlNtQ0RmalMyaUtYcnZIcC1KYXg5S2VVWDVURmxJOXRWdzdNRWhFOE1IV3dGa3RNVzlKdXBjSHB2NWJvSXBpeDk1bkJQZ0ctWE95ekVpWGRyVkJCc2FaT3pjRFE?oc=5",
-   "source": "동아일보",
-   "date": "2026-12-31",
-   "datetime": "2026-12-31 15:43 KST",
-   "signal": {
-    "cls": "flat",
-    "label": "중립",
-    "emoji": "⚪"
-   }
-  },
-  {
-   "title": "SK하이닉스, 지역 청소년 AI 교육 앞장…‘행복AI스터디랩’ 8785명 참여",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9YZUY1ZkNDNXU2UGV1TTVkQzZHOC05bWF6bXdGQzM2T0dPQW9NYktLV0otMmg3NXl3a25EdjRhR2dHcmFHd2dBN3VSQ2xuVlFfajM4ZW1rdmpDYUJ3eUcwWUMwMjg?oc=5",
-   "source": "매일일보",
-   "date": "2026-12-31",
-   "datetime": "2026-12-31 13:18 KST",
-   "signal": {
-    "cls": "flat",
-    "label": "중립",
-    "emoji": "⚪"
-   }
-  },
-  {
-   "title": "D램·낸드 가격 상승 공식 '흔들'···삼성전자·SK하이닉스 내년 실적은",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5aN3V1dlRJTm9JWU56cjhGNTNuYzBGWllDaFBaSEhhSC1LY3VsdU1NbTZXTG9scXdUZzhNY04tSXUtc3NfYWswM0Z3d2RZSjVkN3ItVUtoSl9OYXB1V1FoUkpxTXZQRFpreWg1cmlFbVNjd9IBdkFVX3lxTFBINDIwS1U1NDBfS3pKS1FjNUpsUlJ2NFc5RktMWUJHbEstNktOOUtrMmNXT1pvclJWcmlONUg0M3Rya0otVE5Ud0pVSlpWSnQ1bHZ3YUtyQXMwd0I4M2lwMm5TUkRON3JIN0N3QV9PY19tYUhjRGc?oc=5",
-   "source": "시사저널e",
-   "date": "2026-12-31",
-   "datetime": "2026-12-31 10:32 KST",
-   "signal": {
-    "cls": "up",
-    "label": "호재",
-    "emoji": "🟢"
-   }
-  },
-  {
-   "title": "[연말결산 / 10대 그룹②] 최태원의 SK, 하이닉스 최대 실적에도 계열사 매각 나섰다",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBJSkt0MnZMWHFMYWcyUEpjeG45eDR3M2pmaHlHczk2VURQdVNiU0xwVjVfVjBwVVBQcEh1RjFaR1c3dmNOa3FXTkVUN3VMYjVMYm5KTEJBU3FCamtqenczRl93V2ZwdGNp?oc=5",
-   "source": "자본시장뉴스",
-   "date": "2026-12-31",
-   "datetime": "2026-12-31 10:10 KST",
-   "signal": {
-    "cls": "up",
-    "label": "호재",
-    "emoji": "🟢"
-   }
-  },
-  {
-   "title": "SK하이닉스, 2028년 SK서린빌딩 입주…강남 신사옥도 추진",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5iS3pGUmRLTHhnUW11bmJsVEpRZTNvYV8wT1kxN1UzVENFY1czSUJQWEdqSzREYkZQck5aeVgzbWE4Qk90c3BILTMtN18xYThvci1zYndLNnJRSDV0?oc=5",
-   "source": "뉴스핌",
-   "date": "2026-12-31",
-   "datetime": "2026-12-31 09:43 KST",
    "signal": {
     "cls": "flat",
     "label": "중립",
